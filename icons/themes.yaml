@@ -52,7 +52,7 @@
 # ===== Weird: solid organic shapes with cut-out details ===== #
 - id: weird
   name: Weird
-  subtitle: Eerie solid shapes with cut-out details
+  subtitle: Rough petroglyph glyphs, solid with cut-outs
   kind: fill
   grid: 24
   fallback:

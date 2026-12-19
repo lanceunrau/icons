@@ -16,7 +16,7 @@ libraries and their licences, for reference.
 | Modern | `modern` (`smooth` works too) | 24×24 | 1.75, round | every icon | never: Modern is the base set |
 | Classic | `classic` (`elegant` works too) | 24×24 | 1.2, round | a few | Modern shape at 1.2 |
 | Pixel | `pixel` | 12×12 pixel grid, drawn at 24×24 | flat fill | most icons | Modern shape at 2.4, square caps, crisp edges |
-| Weird | `weird` | 24×24 | solid fill with cut-out details | in progress | Modern shape at 2 |
+| Weird | `weird` | 24×24 | rough solid fill with cut-out details (petroglyph style) | every icon | Modern shape at 2 |
 
 Warden, Loadout and Monitor use Modern. Quire offers all four.
 
@@ -137,7 +137,10 @@ Add a file with the same name to that theme's folder:
 - Weird: `icons/weird/<name>.svg`, 24×24, a solid silhouette in `currentColor`
   with details cut out as holes (wind holes the opposite way, so they show
   under the nonzero fill rule). Keep cut-outs at least 1.5 units wide so they
-  read at 16px.
+  read at 16px. The first set was traced from the Modern shapes and roughened;
+  a traced file whose Modern shape came from Lucide keeps a Lucide note at the
+  top. Hand-drawn replacements are welcome: drop the note when nothing of the
+  Lucide shape is left.
 - Pixel: `icons/pixel/<name>.txt`, 12 rows of 12 characters, `#` for a filled
   pixel and `.` for empty. Each pixel is drawn 2×2 on the 24 grid, flat, one
   colour, with a 1-pixel outline style like the rest of the set.

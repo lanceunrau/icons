@@ -171,6 +171,8 @@ function readPixelGrid(file: string, label: string, theme: ThemeDef): string {
 // ---- Theme -> name -> drawing, plus which drawings derive from Lucide ----
 const drawings: Record<string, Record<string, Drawing>> = {};
 const fromLucide = new Set<string>();
+/** Other themes' own drawings traced from a Lucide shape ("<theme>/<name>") */
+const drawnFromLucide = new Set<string>();
 
 for (const theme of themes) {
 	drawings[theme.id] = {};
@@ -194,6 +196,8 @@ for (const theme of themes) {
 			if (svg.lucide && !icon.lucide) problem(`${label}: file says Lucide but manifest has no lucide: field`);
 			if (!svg.lucide && icon.lucide) problem(`${label}: manifest says lucide: ${icon.lucide} but the file has no Lucide note`);
 			if (svg.lucide) fromLucide.add(name);
+		} else if (svg.lucide) {
+			drawnFromLucide.add(label);
 		}
 	}
 }
@@ -268,8 +272,10 @@ for (const theme of themes) {
 	for (const name of Object.keys(icons)) {
 		const { drawing, drawn } = drawingFor(theme.id, name);
 		const rendered = renderIcon(drawing, theme, drawn || Boolean(icons[name].fixed));
-		// ---- Shapes from Lucide (Modern itself, or another theme falling back to it) ----
-		const lucide = fromLucide.has(name) && (theme.id === "modern" || !drawings[theme.id][name]);
+		// ---- Shapes from Lucide (Modern itself, another theme falling back to it, or traced from it) ----
+		const lucide =
+			drawnFromLucide.has(`${theme.id}/${name}`) ||
+			(fromLucide.has(name) && (theme.id === "modern" || !drawings[theme.id][name]));
 		writeFileSync(join(dir, `${name}.svg`), (lucide ? LUCIDE_NOTE : "") + toSvgString(rendered) + "\n");
 		const attrs = Object.entries(rendered.attrs)
 			.map(([k, v]) => `${k}="${v}"`)

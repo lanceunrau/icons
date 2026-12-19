@@ -5,6 +5,7 @@
 // ============================================================================
 
 import { Icon } from "@/package/src/react.tsx";
+import { SwatchPicker } from "./SwatchPicker";
 import { iconNames, manifest, SIZE_MAX, SIZE_MIN, themes, type ThemeId, type ViewSettings } from "@/lib/library";
 
 interface Props {
@@ -69,15 +70,10 @@ export function SizeColour({ view, onChange }: Props) {
 				/>
 				<output>{view.size}px</output>
 			</label>
-			<label className="colour">
+			<div className="colour">
 				<span>Colour</span>
-				<input type="color" value={view.color || "#1f2328"} onChange={(e) => onChange({ color: e.target.value })} />
-			</label>
-			{view.color && (
-				<button type="button" className="link-button" onClick={() => onChange({ color: "" })}>
-					Reset
-				</button>
-			)}
+				<SwatchPicker selected={view.color} label="Icon colour" onPick={(hex) => onChange({ color: hex })} />
+			</div>
 		</div>
 	);
 }
