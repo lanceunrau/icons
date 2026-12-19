@@ -14,7 +14,7 @@ libraries and their licences, for reference.
 | Theme | id | Grid | Stroke | Drawn by | When it hasn't drawn an icon |
 | --- | --- | --- | --- | --- | --- |
 | Modern | `modern` (`smooth` works too) | 24×24 | 1.75, round | every icon | never: Modern is the base set |
-| Elegant | `elegant` | 24×24 | 1.2, round | a few | Modern shape at 1.2 |
+| Classic | `classic` (`elegant` works too) | 24×24 | 1.2, round | a few | Modern shape at 1.2 |
 | Pixel | `pixel` | 16×16 tone grid | filled | about a third | Modern shape at 2.4, square caps, crisp edges |
 | Weird | `weird` | 24×24 | 1.5, round | a few | Modern shape at 1.5 |
 
@@ -133,7 +133,7 @@ everything, fails with a list of problems if something is wrong, and rewrites
 
 Add a file with the same name to that theme's folder:
 
-- Elegant or Weird: `icons/elegant/<name>.svg` or `icons/weird/<name>.svg`, 24×24,
+- Classic or Weird: `icons/classic/<name>.svg` or `icons/weird/<name>.svg`, 24×24,
   stroke 1.2 or 1.5.
 - Pixel: `icons/pixel/<name>.txt`, 16 rows of 16 characters:
 

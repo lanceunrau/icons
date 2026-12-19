@@ -11,7 +11,7 @@ import { resolveIcon } from "./index.ts";
 export interface IconProps {
 	/** Icon name, alias or pinned id ("pixel:sword") */
 	name: string;
-	/** Theme id ("modern", "elegant", "pixel", "weird"; "smooth" works too) */
+	/** Theme id ("modern", "classic", "pixel", "weird"; "smooth" and "elegant" work too) */
 	theme?: string;
 	/** Width and height in px (default 24) */
 	size?: number;

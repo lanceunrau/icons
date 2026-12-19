@@ -21,10 +21,11 @@
   linecap: round
   linejoin: round
 
-# ===== Elegant: fine engraved line ===== #
-- id: elegant
-  name: Elegant
+# ===== Classic: fine engraved line (was Elegant; "elegant" still works) ===== #
+- id: classic
+  name: Classic
   subtitle: Fine engraved line art
+  aliases: [elegant]
   kind: line
   grid: 24
   stroke: 1.2
