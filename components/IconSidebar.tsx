@@ -11,8 +11,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Icon } from "@/package/src/react.tsx";
-import { groupLabel, manifest, marksFor, resolveIcon, themes, type ThemeId, type ViewSettings } from "@/lib/library";
-import { Marks } from "./Marks";
+import { fallbackNote, groupLabel, isFallback, manifest, resolveIcon, themes, type ThemeId, type ViewSettings } from "@/lib/library";
 
 // ----------------------------------------------------------------------------
 //  Copy to clipboard, with a short "Copied" on the button
@@ -133,12 +132,12 @@ export function IconSidebar({ name, view, order, query, onChange }: Props) {
 					<button
 						key={t.id}
 						type="button"
-						className={view.theme === t.id ? "compare-cell on" : "compare-cell"}
+						className={`compare-cell${view.theme === t.id ? " on" : ""}${isFallback(entry, t.id as ThemeId) ? " fallback" : ""}`}
+						title={isFallback(entry, t.id as ThemeId) ? fallbackNote(entry.label, t.id as ThemeId) : undefined}
 						onClick={() => onChange({ theme: t.id as ThemeId })}
 					>
 						<Icon name={name} theme={t.id} size={40} />
 						<span className="compare-name">{t.name}</span>
-						<Marks marks={marksFor(entry, t.id as ThemeId)} long />
 					</button>
 				))}
 			</div>

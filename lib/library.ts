@@ -52,25 +52,18 @@ export function viewQuery(view: ViewSettings, extra: Record<string, string> = {}
 }
 
 // ============================================================================
-//  Marks: what a tile shows besides the icon
+//  Fallbacks: a theme that hasn't drawn an icon shows the Modern shape
 // ============================================================================
 
-export interface Marks {
-	/** The theme hasn't drawn it; it shows the Modern fallback */
-	notDrawn: boolean;
-	/** The Modern drawing is a copy of a Lucide icon */
-	lucide: boolean;
-	/** The Modern drawing is a placeholder for a different thing */
-	standIn: boolean;
+/** True when the theme shows the Modern shape in place of its own drawing */
+export function isFallback(entry: IconEntry, theme: ThemeId): boolean {
+	return !entry.fixed && !entry.themes[theme];
 }
 
-export function marksFor(entry: IconEntry, theme: ThemeId): Marks {
-	const usesModern = theme === "modern" || !entry.themes[theme];
-	return {
-		notDrawn: !entry.fixed && !entry.themes[theme],
-		lucide: usesModern && entry.source === "lucide",
-		standIn: usesModern && entry.standIn !== undefined,
-	};
+/** Tooltip for a faded fallback */
+export function fallbackNote(label: string, theme: ThemeId): string {
+	const name = themes.find((t) => t.id === theme)?.name ?? theme;
+	return `${label}: not drawn in ${name} yet, so this is the Modern shape`;
 }
 
 export function groupLabel(id: string): string {

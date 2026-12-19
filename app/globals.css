@@ -13,7 +13,6 @@
 	--accent: #3b5bdb;
 	--accent-soft: #e7ecff;
 	--warn: #d9480f;
-	--lucide: #7048e8;
 	--shadow: 0 8px 30px rgb(0 0 0 / 0.12);
 	--radius: 10px;
 	--sidebar: 400px;
@@ -32,7 +31,6 @@
 	--accent: #7d97ff;
 	--accent-soft: #22294a;
 	--warn: #ff8a4c;
-	--lucide: #b197fc;
 	--shadow: 0 8px 30px rgb(0 0 0 / 0.5);
 	color-scheme: dark;
 }
@@ -49,7 +47,6 @@
 		--accent: #7d97ff;
 		--accent-soft: #22294a;
 		--warn: #ff8a4c;
-		--lucide: #b197fc;
 		--shadow: 0 8px 30px rgb(0 0 0 / 0.5);
 		color-scheme: dark;
 	}
@@ -738,56 +735,14 @@ input[type="range"]:focus-visible::-moz-range-thumb {
 	white-space: nowrap;
 }
 
-/* ===== Marks ===== */
-.marks {
-	position: absolute;
-	top: 6px;
-	right: 6px;
-	display: inline-flex;
-	gap: 3px;
+/* ===== Fallbacks: the Modern shape, faded, where a theme hasn't drawn it ===== */
+.tile.fallback svg,
+.compare-cell.fallback svg {
+	opacity: 0.32;
 }
 
-.marks.long {
-	position: static;
-	flex-wrap: wrap;
-	justify-content: center;
-}
-
-.mark {
-	display: inline-grid;
-	place-items: center;
-	min-width: 16px;
-	height: 16px;
-	padding: 0 4px;
-	border-radius: 8px;
-	color: #fff;
-	font-size: 10px;
-	font-weight: 700;
-	line-height: 1;
-}
-
-.mark.not-drawn {
-	min-width: 8px;
-	width: 8px;
-	height: 8px;
-	padding: 0;
-	background: var(--warn);
-}
-
-.marks.long .mark,
-.marks.long .mark.not-drawn {
-	width: auto;
-	height: 18px;
-	padding: 0 7px;
-	font-weight: 600;
-}
-
-.mark.stand-in {
-	background: var(--muted);
-}
-
-.mark.lucide {
-	background: var(--lucide);
+.tile.fallback:hover svg {
+	opacity: 0.6;
 }
 
 .empty {

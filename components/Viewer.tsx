@@ -8,10 +8,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useMemo } from "react";
 import { Icon } from "@/package/src/react.tsx";
-import { iconNames, manifest, marksFor, viewQuery } from "@/lib/library";
+import { fallbackNote, iconNames, isFallback, manifest, viewQuery } from "@/lib/library";
 import { SizeColour, ThemeTabs } from "./Controls";
 import { IconSidebar } from "./IconSidebar";
-import { Marks } from "./Marks";
 import { useView } from "./useView";
 
 // ----------------------------------------------------------------------------
@@ -22,8 +21,6 @@ const FILTERS = [
 	{ id: "", label: "All icons" },
 	{ id: "drawn", label: "Drawn in this theme" },
 	{ id: "missing", label: "Not drawn in this theme" },
-	{ id: "lucide", label: "Modern from Lucide" },
-	{ id: "standin", label: "Modern stand-ins" },
 ];
 
 const EXTRA_KEYS = ["q", "group", "filter"];
@@ -57,11 +54,8 @@ export function Viewer() {
 			const e = manifest.icons[n];
 			if (group && e.group !== group) return false;
 			if (words.some((w) => !SEARCH_TEXT[n].includes(w))) return false;
-			const m = marksFor(e, view.theme);
-			if (filter === "drawn") return !m.notDrawn;
-			if (filter === "missing") return m.notDrawn;
-			if (filter === "lucide") return e.source === "lucide";
-			if (filter === "standin") return e.standIn !== undefined;
+			if (filter === "drawn") return !isFallback(e, view.theme);
+			if (filter === "missing") return isFallback(e, view.theme);
 			return true;
 		});
 	}, [q, group, filter, view.theme]);
@@ -110,10 +104,7 @@ export function Viewer() {
 
 				<div className="status">
 					<span>{shown.length} shown</span>
-					<span className="legend">
-						<span className="mark not-drawn" /> not drawn yet <span className="mark stand-in">S</span> stand-in{" "}
-						<span className="mark lucide">L</span> from Lucide
-					</span>
+					<span className="legend">Faded icons aren&apos;t drawn in this theme yet</span>
 				</div>
 
 				{/* ---- Sections ---- */}
@@ -132,19 +123,19 @@ export function Viewer() {
 						>
 							{s.names.map((name) => {
 								const e = manifest.icons[name];
+								const fallback = isFallback(e, view.theme);
 								return (
 									<li key={name}>
 										<Link
 											href={`/icon/${name}${query}`}
 											scroll={false}
-											className={name === selected ? "tile on" : "tile"}
-											title={e.label}
+											className={`tile${name === selected ? " on" : ""}${fallback ? " fallback" : ""}`}
+											title={fallback ? fallbackNote(e.label, view.theme) : e.label}
 											aria-label={view.labels ? undefined : name}
 											aria-current={name === selected ? "true" : undefined}
 										>
 											<Icon name={name} theme={view.theme} size={view.size} />
 											{view.labels && <span className="tile-name">{name}</span>}
-											<Marks marks={marksFor(e, view.theme)} />
 										</Link>
 									</li>
 								);
