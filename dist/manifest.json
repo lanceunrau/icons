@@ -34,14 +34,12 @@
 		{
 			"id": "pixel",
 			"name": "Pixel",
-			"subtitle": "Retro 16x16 pixel art",
+			"subtitle": "Flat retro pixel art",
 			"kind": "pixel",
-			"grid": 16,
+			"grid": 24,
+			"cell": 2,
 			"tones": {
-				"#": 1,
-				"=": 0.7,
-				"+": 0.42,
-				"-": 0.14
+				"#": 1
 			},
 			"fallback": {
 				"stroke": 2.4,
@@ -53,14 +51,13 @@
 		{
 			"id": "weird",
 			"name": "Weird",
-			"subtitle": "Eerie organic line art",
-			"kind": "line",
+			"subtitle": "Eerie solid shapes with cut-out details",
+			"kind": "fill",
 			"grid": 24,
-			"stroke": 1.5,
-			"linecap": "round",
-			"linejoin": "round",
 			"fallback": {
-				"stroke": 1.5
+				"stroke": 2,
+				"linecap": "round",
+				"linejoin": "round"
 			}
 		}
 	],
@@ -192,7 +189,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "anchor"
@@ -206,7 +203,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -219,7 +216,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -234,7 +231,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -263,7 +260,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "atom"
@@ -280,7 +277,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "axe"
@@ -296,7 +293,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "backpack"
@@ -326,7 +323,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -353,7 +350,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "moon"
@@ -367,7 +364,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -384,7 +381,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -402,7 +399,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -435,7 +432,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "book-key"
@@ -451,7 +448,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "book-marked"
@@ -467,7 +464,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "book-open"
@@ -483,7 +480,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "book-user"
@@ -517,7 +514,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -530,7 +527,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -545,7 +542,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "brain"
@@ -572,7 +569,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -587,7 +584,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -632,8 +629,8 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": true,
-				"weird": true
+				"pixel": false,
+				"weird": false
 			},
 			"lucide": "flame-kindling",
 			"standIn": true
@@ -647,7 +644,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -663,7 +660,7 @@
 				"modern": true,
 				"classic": false,
 				"pixel": true,
-				"weird": true
+				"weird": false
 			}
 		},
 		"cat": {
@@ -675,7 +672,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "cat"
@@ -689,7 +686,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -702,7 +699,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -817,7 +814,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -832,7 +829,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -847,7 +844,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -860,7 +857,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -873,7 +870,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -888,7 +885,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "church"
@@ -904,7 +901,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -919,7 +916,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "circuit-board"
@@ -962,7 +959,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -975,7 +972,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -988,7 +985,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1032,7 +1029,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "coins"
@@ -1093,7 +1090,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1106,7 +1103,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1119,7 +1116,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1132,7 +1129,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1147,7 +1144,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "cpu"
@@ -1164,7 +1161,7 @@
 				"modern": true,
 				"classic": true,
 				"pixel": true,
-				"weird": true
+				"weird": false
 			}
 		},
 		"dagger": {
@@ -1176,7 +1173,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "slice",
@@ -1191,7 +1188,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1204,7 +1201,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1235,7 +1232,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1248,7 +1245,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "flame"
@@ -1279,7 +1276,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1311,7 +1308,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "earth"
@@ -1325,7 +1322,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1340,7 +1337,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1353,7 +1350,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1368,7 +1365,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1386,8 +1383,8 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
-				"weird": true
+				"pixel": false,
+				"weird": false
 			}
 		},
 		"factory": {
@@ -1415,7 +1412,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "network"
@@ -1508,7 +1505,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1521,7 +1518,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1536,7 +1533,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "fuel"
@@ -1550,7 +1547,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1580,7 +1577,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "gauge"
@@ -1597,7 +1594,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "gem"
@@ -1613,7 +1610,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -1626,7 +1623,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1675,7 +1672,7 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1690,7 +1687,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1703,7 +1700,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "crosshair",
@@ -1718,7 +1715,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "pickaxe"
@@ -1734,7 +1731,7 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -1798,7 +1795,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -1828,7 +1825,7 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "hourglass"
@@ -1857,7 +1854,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "kanban"
@@ -1873,8 +1870,8 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": true,
-				"weird": true
+				"pixel": false,
+				"weird": false
 			},
 			"lucide": "key"
 		},
@@ -1889,7 +1886,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "keyboard"
@@ -1920,7 +1917,7 @@
 				"modern": true,
 				"classic": true,
 				"pixel": true,
-				"weird": true
+				"weird": false
 			}
 		},
 		"lamp-desk": {
@@ -1966,7 +1963,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1979,7 +1976,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -1994,7 +1991,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "layout-dashboard"
@@ -2010,7 +2007,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "layout-grid"
@@ -2024,7 +2021,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2057,7 +2054,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "library"
@@ -2086,7 +2083,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2196,7 +2193,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "map-pinned"
@@ -2210,7 +2207,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "drama"
@@ -2224,7 +2221,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2272,7 +2269,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2285,7 +2282,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2300,7 +2297,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2316,7 +2313,7 @@
 				"modern": true,
 				"classic": false,
 				"pixel": true,
-				"weird": true
+				"weird": false
 			}
 		},
 		"moon-star": {
@@ -2333,8 +2330,8 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": false,
-				"weird": true
+				"pixel": true,
+				"weird": false
 			}
 		},
 		"more": {
@@ -2346,7 +2343,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2375,7 +2372,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2388,7 +2385,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2403,7 +2400,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2450,7 +2447,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "notebook-pen"
@@ -2467,7 +2464,7 @@
 				"modern": true,
 				"classic": false,
 				"pixel": false,
-				"weird": true
+				"weird": false
 			}
 		},
 		"once": {
@@ -2479,7 +2476,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2492,7 +2489,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "circle-dot",
@@ -2509,7 +2506,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "orbit"
@@ -2523,7 +2520,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "building-2",
@@ -2538,7 +2535,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "bird"
@@ -2552,7 +2549,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "paintbrush"
@@ -2582,7 +2579,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2597,7 +2594,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2610,7 +2607,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "user-round",
@@ -2625,7 +2622,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "user"
@@ -2655,7 +2652,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2683,7 +2680,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2726,7 +2723,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2741,7 +2738,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2754,7 +2751,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -2767,7 +2764,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2785,7 +2782,7 @@
 				"modern": true,
 				"classic": true,
 				"pixel": true,
-				"weird": true
+				"weird": false
 			},
 			"lucide": "feather"
 		},
@@ -2800,7 +2797,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "radar"
@@ -2816,7 +2813,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "radiation"
@@ -2830,7 +2827,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2857,7 +2854,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2870,7 +2867,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2883,7 +2880,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2896,7 +2893,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2909,7 +2906,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "circle"
@@ -2923,7 +2920,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -2968,7 +2965,7 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "rose"
@@ -2984,7 +2981,7 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3029,7 +3026,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3044,7 +3041,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "scroll"
@@ -3060,7 +3057,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "scroll-text"
@@ -3076,7 +3073,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "search"
@@ -3090,7 +3087,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3105,7 +3102,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "shell"
@@ -3121,7 +3118,7 @@
 			"themes": {
 				"modern": true,
 				"classic": true,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -3148,7 +3145,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3163,7 +3160,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "signpost"
@@ -3177,7 +3174,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "sparkles"
@@ -3194,7 +3191,7 @@
 				"modern": true,
 				"classic": false,
 				"pixel": true,
-				"weird": true
+				"weird": false
 			},
 			"lucide": "skull"
 		},
@@ -3207,7 +3204,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "worm",
@@ -3222,7 +3219,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3235,7 +3232,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3248,7 +3245,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3276,7 +3273,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "bug",
@@ -3293,7 +3290,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "sprout"
@@ -3309,7 +3306,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3322,7 +3319,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "wand"
@@ -3371,7 +3368,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "sticky-note"
@@ -3385,7 +3382,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3398,7 +3395,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3413,7 +3410,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3426,7 +3423,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3441,7 +3438,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3456,7 +3453,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -3485,7 +3482,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3498,7 +3495,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3511,7 +3508,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "cpu"
@@ -3527,7 +3524,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "telescope"
@@ -3560,7 +3557,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "terminal"
@@ -3606,7 +3603,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3640,7 +3637,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			},
 			"lucide": "tree-pine"
@@ -3654,7 +3651,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"standIn": "anchor"
@@ -3697,7 +3694,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3725,7 +3722,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -3742,7 +3739,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		},
@@ -3789,7 +3786,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "hammer",
@@ -3804,7 +3801,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3834,8 +3831,8 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
-				"weird": true
+				"pixel": true,
+				"weird": false
 			}
 		},
 		"weather": {
@@ -3847,7 +3844,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": false,
+				"pixel": true,
 				"weird": false
 			}
 		},
@@ -3888,7 +3885,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			},
 			"lucide": "dog",
@@ -3922,7 +3919,7 @@
 			"themes": {
 				"modern": true,
 				"classic": false,
-				"pixel": true,
+				"pixel": false,
 				"weird": false
 			}
 		}

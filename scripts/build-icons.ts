@@ -154,15 +154,18 @@ function readLineSvg(file: string, label: string): { body: string; root: Record<
 }
 
 /** Pixel grid source -> inner markup */
-function readPixelGrid(file: string, label: string, tones: Record<string, number>): string {
+function readPixelGrid(file: string, label: string, theme: ThemeDef): string {
+	const tones = theme.tones ?? { "#": 1 };
+	const cell = theme.cell ?? 1;
+	const size = theme.grid / cell;
 	const rows = readFileSync(file, "utf8").split(/\r?\n/).filter((r) => r.length > 0);
-	if (rows.length !== 16) problem(`${label}: ${rows.length} rows (needs 16)`);
+	if (rows.length !== size) problem(`${label}: ${rows.length} rows (needs ${size})`);
 	rows.forEach((row, i) => {
-		if (row.length !== 16) problem(`${label}: row ${i + 1} is ${row.length} wide (needs 16)`);
+		if (row.length !== size) problem(`${label}: row ${i + 1} is ${row.length} wide (needs ${size})`);
 		const bad = [...row].filter((c) => c !== "." && !(c in tones));
 		if (bad.length) problem(`${label}: row ${i + 1} has unknown characters "${bad.join("")}"`);
 	});
-	return pixelGridToBody(rows, tones);
+	return pixelGridToBody(rows, tones, cell);
 }
 
 // ---- Theme -> name -> drawing, plus which drawings derive from Lucide ----
@@ -176,7 +179,7 @@ for (const theme of themes) {
 		const icon = source.icons[name];
 		if (!icon) continue;
 		if (theme.kind === "pixel") {
-			drawings[theme.id][name] = { body: readPixelGrid(file, label, theme.tones ?? {}) };
+			drawings[theme.id][name] = { body: readPixelGrid(file, label, theme) };
 			continue;
 		}
 		const svg = readLineSvg(file, label);
@@ -378,22 +381,26 @@ for (const theme of themes) {
 		const label = `${theme.id}/${name}`;
 		const parts = toParts(drawing.body, label, xamlWarnings);
 		const pixel = theme.kind === "pixel" && drawn;
+		const solid = theme.kind === "fill" && drawn;
 		const fb = drawn ? undefined : theme.fallback;
 		const stroke = fb?.stroke ?? theme.stroke ?? 1.75;
 		const cap = { round: "Round", square: "Square", butt: "Flat" }[fb?.linecap ?? theme.linecap ?? "round"];
 		const join = { round: "Round", miter: "Miter", bevel: "Bevel" }[fb?.linejoin ?? theme.linejoin ?? "round"];
-		const size = pixel ? 16 : 24;
+		const size = theme.grid;
 
 		// ---- Geometry: the stroked parts (line themes) or every part (pixel) ----
-		const geo = parts.filter((p) => pixel || p.stroked).map((p) => p.d).join(" ");
-		if (geo) lines.push(`  <Geometry x:Key="icon.${name}">${xmlEscape(geo)}</Geometry>`);
+		// ---- Solid shapes need the nonzero rule (F1) so their cut-outs show ----
+		const geo = parts.filter((p) => pixel || solid || p.stroked).map((p) => p.d).join(" ");
+		if (geo) lines.push(`  <Geometry x:Key="icon.${name}">${solid ? "F1 " : ""}${xmlEscape(geo)}</Geometry>`);
 
 		// ---- DrawingImage: each part painted with IconBrush ----
 		lines.push(`  <DrawingImage x:Key="icon.${name}.image"><DrawingImage.Drawing><DrawingGroup>`);
 		lines.push(`    <GeometryDrawing Brush="Transparent" Geometry="M 0 0 H ${size} V ${size} H 0 Z"/>`);
 		for (const p of parts) {
 			const data = xmlEscape(p.d);
-			if (pixel) {
+			if (solid) {
+				lines.push(`    <GeometryDrawing Brush="{DynamicResource IconBrush}" Geometry="F1 ${data}"/>`);
+			} else if (pixel) {
 				const op = p.opacity !== undefined ? ` Opacity="${p.opacity}"` : "";
 				lines.push(`    <DrawingGroup${op}><GeometryDrawing Brush="{DynamicResource IconBrush}" Geometry="${data}"/></DrawingGroup>`);
 			} else if (p.filled && !p.stroked) {

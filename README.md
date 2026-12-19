@@ -15,8 +15,8 @@ libraries and their licences, for reference.
 | --- | --- | --- | --- | --- | --- |
 | Modern | `modern` (`smooth` works too) | 24×24 | 1.75, round | every icon | never: Modern is the base set |
 | Classic | `classic` (`elegant` works too) | 24×24 | 1.2, round | a few | Modern shape at 1.2 |
-| Pixel | `pixel` | 16×16 tone grid | filled | about a third | Modern shape at 2.4, square caps, crisp edges |
-| Weird | `weird` | 24×24 | 1.5, round | a few | Modern shape at 1.5 |
+| Pixel | `pixel` | 12×12 pixel grid, drawn at 24×24 | flat fill | most icons | Modern shape at 2.4, square caps, crisp edges |
+| Weird | `weird` | 24×24 | solid fill with cut-out details | in progress | Modern shape at 2 |
 
 Warden, Loadout and Monitor use Modern. Quire offers all four.
 
@@ -105,8 +105,8 @@ Each icon comes two ways:
       StrokeEndLineCap="Round" StrokeLineJoin="Round" Stretch="None"/>
 ```
 
-`icon.<name>.image` keeps filled details (a bird's eye, the dots in `more`) and
-pixel tones; the `Geometry` holds the stroked parts only. Brand logos aren't in
+`icon.<name>.image` keeps filled details (a bird's eye, the dots in `more`),
+pixel art and Weird's solid shapes; the `Geometry` holds the stroked parts only. Brand logos aren't in
 the XAML; use their SVGs.
 
 ---
@@ -133,19 +133,14 @@ everything, fails with a list of problems if something is wrong, and rewrites
 
 Add a file with the same name to that theme's folder:
 
-- Classic or Weird: `icons/classic/<name>.svg` or `icons/weird/<name>.svg`, 24×24,
-  stroke 1.2 or 1.5.
-- Pixel: `icons/pixel/<name>.txt`, 16 rows of 16 characters:
-
-  | Char | Tone | Opacity of currentColor |
-  | --- | --- | --- |
-  | `#` | ink / outline | 1 |
-  | `=` | shade | 0.7 |
-  | `+` | base fill | 0.42 |
-  | `-` | highlight | 0.14 |
-  | `.` | empty | 0 |
-
-  Light comes from the top left; shade the bottom right.
+- Classic: `icons/classic/<name>.svg`, 24×24, stroke 1.2, round caps.
+- Weird: `icons/weird/<name>.svg`, 24×24, a solid silhouette in `currentColor`
+  with details cut out as holes (wind holes the opposite way, so they show
+  under the nonzero fill rule). Keep cut-outs at least 1.5 units wide so they
+  read at 16px.
+- Pixel: `icons/pixel/<name>.txt`, 12 rows of 12 characters, `#` for a filled
+  pixel and `.` for empty. Each pixel is drawn 2×2 on the 24 grid, flat, one
+  colour, with a 1-pixel outline style like the rest of the set.
 
 The manifest needs no change: which themes draw an icon is read from the files.
 

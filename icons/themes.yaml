@@ -1,9 +1,9 @@
 # ============================================================================
 #  Themes
 # ----------------------------------------------------------------------------
-#  Every theme draws the same icon names in its own style. Line themes are SVG
-#  files on a 24x24 grid in icons/<id>/<name>.svg; the pixel theme is 16x16
-#  tone grids in icons/pixel/<name>.txt.
+#  Every theme draws the same icon names in its own style. Line and fill
+#  themes are SVG files on a 24x24 grid in icons/<id>/<name>.svg; the pixel
+#  theme is 12x12 text grids in icons/pixel/<name>.txt (# filled, . empty).
 #
 #  fallback: how a theme draws an icon it has no file for. Every fallback is
 #  the Modern drawing, restroked with the values given here, so no icon is
@@ -34,31 +34,28 @@
   fallback:
     stroke: 1.2
 
-# ===== Pixel: 16x16 sprites, tones are opacities of currentColor ===== #
+# ===== Pixel: flat one-colour pixel art, 12x12 cells drawn on the 24 grid ===== #
 - id: pixel
   name: Pixel
-  subtitle: Retro 16x16 pixel art
+  subtitle: Flat retro pixel art
   kind: pixel
-  grid: 16
+  grid: 24
+  cell: 2
   tones:
     "#": 1
-    "=": 0.7
-    "+": 0.42
-    "-": 0.14
   fallback:
     stroke: 2.4
     linecap: square
     linejoin: miter
     shapeRendering: crispEdges
 
-# ===== Weird: soft round organic line ===== #
+# ===== Weird: solid organic shapes with cut-out details ===== #
 - id: weird
   name: Weird
-  subtitle: Eerie organic line art
-  kind: line
+  subtitle: Eerie solid shapes with cut-out details
+  kind: fill
   grid: 24
-  stroke: 1.5
-  linecap: round
-  linejoin: round
   fallback:
-    stroke: 1.5
+    stroke: 2
+    linecap: round
+    linejoin: round

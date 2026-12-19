@@ -20,13 +20,18 @@ export interface RenderedIcon {
 
 /** Attributes for a theme's own drawing (drawn) or its fallback (not drawn) */
 export function rootAttrs(theme: ThemeDef, drawn: boolean): Record<string, string> {
-	// ---- Pixel art: filled 16x16 grid ----
+	// ---- Pixel art: a filled grid, square pixels ----
 	if (theme.kind === "pixel" && drawn) {
 		return {
-			viewBox: "0 0 16 16",
+			viewBox: `0 0 ${theme.grid} ${theme.grid}`,
 			fill: "currentColor",
 			"shape-rendering": "crispEdges",
 		};
+	}
+
+	// ---- Solid shapes: cut-outs are holes wound the other way (nonzero) ----
+	if (theme.kind === "fill" && drawn) {
+		return { viewBox: `0 0 ${theme.grid} ${theme.grid}`, fill: "currentColor" };
 	}
 
 	// ---- Line art: the theme's own stroke, or its fallback rule ----
@@ -75,8 +80,8 @@ export function toSvgString(icon: RenderedIcon, size?: number): string {
 //  Pixel grids -> SVG markup
 // ----------------------------------------------------------------------------
 
-/** One path per tone; each row's runs of a tone become rectangles */
-export function pixelGridToBody(grid: string[], tones: Record<string, number>): string {
+/** One path per tone; each row's runs of a tone become rectangles of cell x cell units */
+export function pixelGridToBody(grid: string[], tones: Record<string, number>, cell = 1): string {
 	const runs: Record<string, string[]> = {};
 	grid.forEach((row, y) => {
 		let start = -1;
@@ -85,7 +90,7 @@ export function pixelGridToBody(grid: string[], tones: Record<string, number>): 
 			const ch = x < row.length ? row[x] : ".";
 			const t = ch in tones ? ch : "";
 			if (t === tone) continue;
-			if (tone) (runs[tone] ??= []).push(`M${start} ${y}h${x - start}v1h-${x - start}z`);
+			if (tone) (runs[tone] ??= []).push(`M${start * cell} ${y * cell}h${(x - start) * cell}v${cell}h-${(x - start) * cell}z`);
 			start = x;
 			tone = t;
 		}

@@ -18,8 +18,10 @@ at icons.lanceunrau.com. A solo project; these rules are for any Claude session.
 - Every icon needs a Modern drawing (`icons/modern/<name>.svg`, 24×24, stroke
   1.75, round caps, `currentColor`). Other themes are optional: a missing one
   falls back to the Modern shape at that theme's fallback stroke.
-- Pixel art stays as editable 16×16 text grids (`# = + - .`). Never commit
-  pixel art as SVG.
+- Pixel art stays as editable 12×12 text grids (`#` filled, `.` empty). Never
+  commit pixel art as SVG.
+- Weird icons are solid silhouettes with cut-out holes (`fill`, nonzero rule),
+  not strokes.
 - Which themes draw an icon is read from the files, never written in the
   manifest.
 - Don't edit `dist/` or `package/src/generated/` by hand: `npm run icons`

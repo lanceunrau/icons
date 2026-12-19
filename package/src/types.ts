@@ -6,7 +6,8 @@
 //  Themes
 // ----------------------------------------------------------------------------
 
-export type ThemeKind = "line" | "pixel";
+/** line: stroked SVG; fill: solid SVG shapes; pixel: text grids */
+export type ThemeKind = "line" | "fill" | "pixel";
 
 /** How a theme draws an icon it has no file for: the Modern shape, restroked */
 export interface ThemeFallback {
@@ -23,8 +24,10 @@ export interface ThemeDef {
 	/** Other ids accepted for this theme (Quire stored Modern as "smooth") */
 	aliases?: string[];
 	kind: ThemeKind;
-	/** Drawing grid: 24 for line themes, 16 for pixel */
+	/** Drawing grid in SVG units (24) */
 	grid: number;
+	/** Pixel theme: units per grid character (2: a 12x12 text grid drawn at 24) */
+	cell?: number;
 	/** Line themes: stroke width of their own drawings */
 	stroke?: number;
 	linecap?: "round" | "square" | "butt";

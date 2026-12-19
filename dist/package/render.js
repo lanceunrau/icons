@@ -9,13 +9,17 @@
 // ----------------------------------------------------------------------------
 /** Attributes for a theme's own drawing (drawn) or its fallback (not drawn) */
 export function rootAttrs(theme, drawn) {
-    // ---- Pixel art: filled 16x16 grid ----
+    // ---- Pixel art: a filled grid, square pixels ----
     if (theme.kind === "pixel" && drawn) {
         return {
-            viewBox: "0 0 16 16",
+            viewBox: `0 0 ${theme.grid} ${theme.grid}`,
             fill: "currentColor",
             "shape-rendering": "crispEdges",
         };
+    }
+    // ---- Solid shapes: cut-outs are holes wound the other way (nonzero) ----
+    if (theme.kind === "fill" && drawn) {
+        return { viewBox: `0 0 ${theme.grid} ${theme.grid}`, fill: "currentColor" };
     }
     // ---- Line art: the theme's own stroke, or its fallback rule ----
     const fb = drawn ? undefined : theme.fallback;
@@ -59,8 +63,8 @@ export function toSvgString(icon, size) {
 // ----------------------------------------------------------------------------
 //  Pixel grids -> SVG markup
 // ----------------------------------------------------------------------------
-/** One path per tone; each row's runs of a tone become rectangles */
-export function pixelGridToBody(grid, tones) {
+/** One path per tone; each row's runs of a tone become rectangles of cell x cell units */
+export function pixelGridToBody(grid, tones, cell = 1) {
     const runs = {};
     grid.forEach((row, y) => {
         let start = -1;
@@ -71,7 +75,7 @@ export function pixelGridToBody(grid, tones) {
             if (t === tone)
                 continue;
             if (tone)
-                (runs[tone] ??= []).push(`M${start} ${y}h${x - start}v1h-${x - start}z`);
+                (runs[tone] ??= []).push(`M${start * cell} ${y * cell}h${(x - start) * cell}v${cell}h-${(x - start) * cell}z`);
             start = x;
             tone = t;
         }
