@@ -222,11 +222,9 @@ icons:
   chess-rook:
     label: Rook
     group: chess
-    lucide: chess-rook
   chessboard:
     label: Board
     group: chess
-    lucide: grid-3x3
   chevron-down:
     label: Chevron down
     group: interface
@@ -250,7 +248,6 @@ icons:
     label: Chapel
     group: places
     tags: [places]
-    lucide: church
   circle:
     label: Circle
     group: interface
@@ -259,11 +256,9 @@ icons:
     label: Circuit
     group: scifi
     tags: [sci-fi and cyberpunk]
-    lucide: circuit-board
   city:
     label: City
     group: places
-    lucide: building-2
   clock:
     label: Clock
     group: time
@@ -288,7 +283,6 @@ icons:
   coin:
     label: Coin
     group: fantasy
-    lucide: coins
   comet:
     label: Comet
     group: weather
@@ -298,12 +292,10 @@ icons:
     label: Compass
     group: places
     tags: [places]
-    lucide: compass
   contact:
     label: Contact card
     group: people
     tags: [boards and lore]
-    lucide: contact
   copy:
     label: Copy
     group: interface
@@ -320,7 +312,6 @@ icons:
     label: Chip
     group: scifi
     tags: [sci-fi and cyberpunk]
-    lucide: cpu
   crown:
     label: Crown
     group: characters
@@ -352,7 +343,6 @@ icons:
     label: Theatre masks
     group: people
     tags: [boards and lore, masks]
-    lucide: drama
   drop:
     label: Drop
     group: weather
@@ -369,7 +359,6 @@ icons:
     label: Earth
     group: places
     tags: [places]
-    lucide: earth
   edit:
     label: Edit
     group: interface
@@ -397,7 +386,6 @@ icons:
     label: Factory
     group: industry
     tags: [dieselpunk]
-    lucide: factory
   fairy:
     label: Fairy
     group: characters
@@ -405,12 +393,10 @@ icons:
   family-tree:
     label: Family tree
     group: charts
-    lucide: network
   fence:
     label: Fence
     group: industry
     tags: [western]
-    lucide: fence
   film:
     label: Film
     group: free-time
@@ -423,7 +409,6 @@ icons:
     label: Flame
     group: fantasy
     tags: [fantasy and gothic]
-    lucide: flame
   fleur-de-lis:
     label: Fleur-de-lis
     group: fantasy
@@ -439,7 +424,6 @@ icons:
     label: Fuel can
     group: industry
     tags: [dieselpunk]
-    lucide: fuel
   fullscreen:
     label: Full screen
     group: interface
@@ -451,12 +435,10 @@ icons:
     label: Gauge
     group: industry
     tags: [dieselpunk]
-    lucide: gauge
   gem:
     label: Crystal
     group: fantasy
     tags: [fantasy and gothic, gem]
-    lucide: gem
   ghost:
     label: Ghost
     group: creatures
@@ -468,7 +450,6 @@ icons:
     label: Fork
     group: charts
     tags: [trees and links]
-    lucide: git-fork
   globe:
     label: Globe
     group: work
@@ -507,7 +488,6 @@ icons:
     label: Bond
     group: people
     tags: [trees and links]
-    lucide: heart-handshake
   helm:
     label: Helm
     group: characters
@@ -517,7 +497,6 @@ icons:
     label: History
     group: time
     tags: [time]
-    lucide: history
   home:
     label: Home
     group: people
@@ -532,7 +511,6 @@ icons:
     label: Hourglass
     group: fantasy
     tags: [time]
-    lucide: hourglass
   inhale:
     label: Breathe in
     group: body
@@ -540,17 +518,14 @@ icons:
     label: Columns
     group: writing
     tags: [boards and lore]
-    lucide: kanban
   key:
     label: Key
     group: fantasy
     tags: [fantasy and gothic]
-    lucide: key
   keyboard:
     label: Typewriter keys
     group: devices
     tags: [noir]
-    lucide: keyboard
   knight:
     label: Knight
     group: characters
@@ -563,13 +538,11 @@ icons:
     label: Desk lamp
     group: industry
     tags: [noir]
-    lucide: lamp-desk
   landmark:
     label: Landmark
     group: places
     aliases: [public-domain]
     tags: [places]
-    lucide: landmark
   laptop:
     label: Laptop
     group: devices
@@ -580,12 +553,10 @@ icons:
     label: Dashboard
     group: writing
     tags: [writing]
-    lucide: layout-dashboard
   layout-grid:
     label: Grid
     group: writing
     tags: [boards and lore]
-    lucide: layout-grid
   leaf:
     label: Leaf
     group: nature
@@ -594,12 +565,10 @@ icons:
     group: writing
     aliases: [mail]
     tags: [writing]
-    lucide: mail
   library:
     label: Library
     group: writing
     tags: [writing]
-    lucide: library
   lighthouse:
     label: Lighthouse
     group: places
@@ -629,7 +598,6 @@ icons:
     label: Map
     group: places
     tags: [places]
-    lucide: map
   map-pin:
     label: Map pin
     group: places
@@ -639,7 +607,6 @@ icons:
     label: Pinned map
     group: places
     tags: [places]
-    lucide: map-pinned
   mask:
     label: Mask
     group: people
@@ -656,7 +623,6 @@ icons:
     label: Milestone
     group: charts
     tags: [time]
-    lucide: milestone
   minus:
     label: Minus
     group: interface
@@ -684,7 +650,6 @@ icons:
     label: Mountain
     group: places
     tags: [places]
-    lucide: mountain
   move:
     label: Move
     group: interface
@@ -699,17 +664,14 @@ icons:
     label: Tree chart
     group: charts
     tags: [trees and links]
-    lucide: network
   newspaper:
     label: Newspaper
     group: industry
     tags: [noir]
-    lucide: newspaper
   notebook-pen:
     label: Notebook
     group: writing
     tags: [writing]
-    lucide: notebook-pen
   octopus:
     label: Octopus
     group: creatures
@@ -726,7 +688,6 @@ icons:
     label: Orbit
     group: scifi
     tags: [sci-fi and cyberpunk]
-    lucide: orbit
   orc:
     label: Orc
     group: characters
@@ -743,7 +704,6 @@ icons:
   paintbrush:
     label: Paintbrush
     group: free-time
-    lucide: paintbrush
   palette:
     label: Palette
     group: free-time
@@ -768,7 +728,6 @@ icons:
     label: Pickaxe
     group: industry
     tags: [western]
-    lucide: pickaxe
   pigeon:
     label: Wood pigeon
     group: sound
@@ -805,17 +764,14 @@ icons:
     group: writing
     aliases: [feather]
     tags: [writing]
-    lucide: feather
   radar:
     label: Radar
     group: scifi
     tags: [sci-fi and cyberpunk]
-    lucide: radar
   radiation:
     label: Radiation
     group: scifi
     tags: [dieselpunk]
-    lucide: radiation
   rain:
     label: Rain
     group: weather
@@ -854,7 +810,6 @@ icons:
     label: Rose
     group: nature
     tags: [romance]
-    lucide: rose
   rose-window:
     label: Rose window
     group: places
@@ -863,12 +818,10 @@ icons:
     label: Route
     group: charts
     tags: [time]
-    lucide: route
   satellite:
     label: Satellite
     group: scifi
     tags: [sci-fi and cyberpunk]
-    lucide: satellite
   schedule:
     label: Schedule
     group: interface
@@ -876,17 +829,14 @@ icons:
     label: Scroll
     group: fantasy
     tags: [writing]
-    lucide: scroll
   scroll-text:
     label: Written scroll
     group: writing
     tags: [writing]
-    lucide: scroll-text
   search:
     label: Magnifying glass
     group: interface
     tags: [noir]
-    lucide: search
   send:
     label: Send
     group: interface
@@ -894,7 +844,6 @@ icons:
     label: Shell
     group: nature
     tags: [eldritch]
-    lucide: shell
   shield:
     label: Shield
     group: weapons
@@ -902,7 +851,6 @@ icons:
   ship:
     label: Ship
     group: places
-    lucide: ship
   shuffle:
     label: Shuffle
     group: interface
@@ -910,7 +858,6 @@ icons:
     label: Signpost
     group: places
     tags: [places]
-    lucide: signpost
   skill-tree:
     label: Skill tree
     group: charts
@@ -919,7 +866,6 @@ icons:
     label: Skull
     group: characters
     tags: [fantasy and gothic]
-    lucide: skull
   snake:
     label: Serpent
     group: creatures
@@ -947,7 +893,6 @@ icons:
     label: Sprout
     group: nature
     tags: [trees and links]
-    lucide: sprout
   squiggle:
     label: Squiggle
     group: sound
@@ -960,7 +905,6 @@ icons:
     label: Star
     group: weather
     tags: [pixel star, sheriff star, western]
-    lucide: star
   starship:
     label: Starship
     group: scifi
@@ -970,7 +914,6 @@ icons:
     label: Sticky note
     group: writing
     tags: [boards and lore]
-    lucide: sticky-note
   stop:
     label: Stop
     group: interface
@@ -996,7 +939,6 @@ icons:
     label: Crossed swords
     group: fantasy
     tags: [fantasy and gothic]
-    lucide: swords
   tablet:
     label: Tablet
     group: devices
@@ -1011,17 +953,14 @@ icons:
     label: Telescope
     group: scifi
     tags: [sci-fi and cyberpunk]
-    lucide: telescope
   tent:
     label: Camp
     group: places
     tags: [places, tent]
-    lucide: tent
   terminal:
     label: Terminal
     group: devices
     tags: [sci-fi and cyberpunk]
-    lucide: terminal
   tower:
     label: Tower
     group: places
@@ -1040,12 +979,10 @@ icons:
     group: nature
     aliases: [tree-deciduous]
     tags: [forest, trees and links]
-    lucide: tree-deciduous
   tree-pine:
     label: Pine
     group: nature
     tags: [trees and links]
-    lucide: tree-pine
   trident:
     label: Trident
     group: weapons
@@ -1061,7 +998,6 @@ icons:
     label: Truck
     group: industry
     tags: [dieselpunk]
-    lucide: truck
   tv:
     label: TV
     group: devices
@@ -1081,7 +1017,6 @@ icons:
     label: Masquerade mask
     group: people
     tags: [boards and lore]
-    lucide: venetian-mask
   wand:
     label: Wand
     group: fantasy
@@ -1123,7 +1058,6 @@ icons:
     label: Flow chart
     group: charts
     tags: [trees and links]
-    lucide: workflow
   wrench:
     label: Wrench
     group: industry

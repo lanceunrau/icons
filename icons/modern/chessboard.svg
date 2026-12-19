@@ -1,8 +1,5 @@
-<!-- Shape from Lucide 1.88.0 ("grid-3x3"), ISC licence: see icons/LICENSE-lucide.txt -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-	<rect width="18" height="18" x="3" y="3" rx="2"/>
-	<path d="M3 9h18"/>
-	<path d="M3 15h18"/>
-	<path d="M9 3v18"/>
-	<path d="M15 3v18"/>
+	<rect x="3.5" y="3.5" width="17" height="17" rx="2"/>
+	<path d="M12 3.5v17M3.5 12h17"/>
+	<path d="M5.5 3.5H12V12H3.5V5.5a2 2 0 0 1 2-2ZM12 12h8.5v6.5a2 2 0 0 1-2 2H12Z" fill="currentColor" stroke="none"/>
 </svg>

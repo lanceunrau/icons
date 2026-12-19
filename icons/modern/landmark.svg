@@ -1,9 +1,6 @@
-<!-- Shape from Lucide 1.88.0 ("landmark"), ISC licence: see icons/LICENSE-lucide.txt -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-	<path d="M10 18v-7"/>
-	<path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/>
-	<path d="M14 18v-7"/>
-	<path d="M18 18v-7"/>
-	<path d="M3 22h18"/>
-	<path d="M6 18v-7"/>
+	<path d="M3 21h18M4.5 18h15"/>
+	<path d="M12 2.5 3.5 7.5h17Z"/>
+	<path d="M4.5 10h15"/>
+	<path d="M6.5 10v8M10 10v8M14 10v8M17.5 10v8"/>
 </svg>

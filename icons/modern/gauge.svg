@@ -1,5 +1,7 @@
-<!-- Shape from Lucide 1.88.0 ("gauge"), ISC licence: see icons/LICENSE-lucide.txt -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-	<path d="m12 14 4-4"/>
-	<path d="M3.34 19a10 10 0 1 1 17.32 0"/>
+	<path d="M2.5 17a9.5 9.5 0 0 1 19 0"/>
+	<path d="M12 17l4-5"/>
+	<circle cx="12" cy="17" r="1.5"/>
+	<path d="M5.6 10.6l1 1M12 7.5V9M18.4 10.6l-1 1"/>
+	<path d="M2.5 20.5h19"/>
 </svg>

@@ -239,7 +239,7 @@
 			"group": "scifi",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
@@ -758,28 +758,26 @@
 			"group": "chess",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "chess-rook"
+			}
 		},
 		"chessboard": {
 			"label": "Board",
 			"group": "chess",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "grid-3x3"
+			}
 		},
 		"chevron-down": {
 			"label": "Chevron down",
@@ -861,14 +859,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "church"
+			}
 		},
 		"circle": {
 			"label": "Circle",
@@ -892,28 +889,26 @@
 			"tags": [
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "circuit-board"
+			}
 		},
 		"city": {
 			"label": "City",
 			"group": "places",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "building-2"
+			}
 		},
 		"clock": {
 			"label": "Clock",
@@ -1005,14 +1000,13 @@
 			"group": "fantasy",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "coins"
+			}
 		},
 		"comet": {
 			"label": "Comet",
@@ -1036,14 +1030,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": true,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "compass"
+			}
 		},
 		"contact": {
 			"label": "Contact card",
@@ -1052,14 +1045,13 @@
 			"tags": [
 				"boards and lore"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "contact"
+			}
 		},
 		"copy": {
 			"label": "Copy",
@@ -1120,14 +1112,13 @@
 			"tags": [
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "cpu"
+			}
 		},
 		"crown": {
 			"label": "Crown",
@@ -1221,7 +1212,7 @@
 			"group": "creatures",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
@@ -1238,14 +1229,13 @@
 				"boards and lore",
 				"masks"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "drama"
+			}
 		},
 		"drop": {
 			"label": "Drop",
@@ -1300,14 +1290,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "earth"
+			}
 		},
 		"edit": {
 			"label": "Edit",
@@ -1406,14 +1395,13 @@
 			"tags": [
 				"dieselpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "factory"
+			}
 		},
 		"fairy": {
 			"label": "Fairy",
@@ -1436,14 +1424,13 @@
 			"group": "charts",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "network"
+			}
 		},
 		"fence": {
 			"label": "Fence",
@@ -1452,14 +1439,13 @@
 			"tags": [
 				"western"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "fence"
+			}
 		},
 		"film": {
 			"label": "Film",
@@ -1498,14 +1484,13 @@
 			"tags": [
 				"fantasy and gothic"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "flame"
+			}
 		},
 		"fleur-de-lis": {
 			"label": "Fleur-de-lis",
@@ -1557,14 +1542,13 @@
 			"tags": [
 				"dieselpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "fuel"
+			}
 		},
 		"fullscreen": {
 			"label": "Full screen",
@@ -1601,14 +1585,13 @@
 			"tags": [
 				"dieselpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "gauge"
+			}
 		},
 		"gem": {
 			"label": "Crystal",
@@ -1618,14 +1601,13 @@
 				"fantasy and gothic",
 				"gem"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "gem"
+			}
 		},
 		"ghost": {
 			"label": "Ghost",
@@ -1662,14 +1644,13 @@
 			"tags": [
 				"trees and links"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "git-fork"
+			}
 		},
 		"globe": {
 			"label": "Globe",
@@ -1755,7 +1736,7 @@
 			"group": "weapons",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
@@ -1802,14 +1783,13 @@
 			"tags": [
 				"trees and links"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "heart-handshake"
+			}
 		},
 		"helm": {
 			"label": "Helm",
@@ -1833,14 +1813,13 @@
 			"tags": [
 				"time"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "history"
+			}
 		},
 		"home": {
 			"label": "Home",
@@ -1881,14 +1860,13 @@
 			"tags": [
 				"time"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": true,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "hourglass"
+			}
 		},
 		"inhale": {
 			"label": "Breathe in",
@@ -1910,14 +1888,13 @@
 			"tags": [
 				"boards and lore"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "kanban"
+			}
 		},
 		"key": {
 			"label": "Key",
@@ -1926,14 +1903,13 @@
 			"tags": [
 				"fantasy and gothic"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": true,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "key"
+			}
 		},
 		"keyboard": {
 			"label": "Typewriter keys",
@@ -1942,14 +1918,13 @@
 			"tags": [
 				"noir"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "keyboard"
+			}
 		},
 		"knight": {
 			"label": "Knight",
@@ -1988,14 +1963,13 @@
 			"tags": [
 				"noir"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "lamp-desk"
+			}
 		},
 		"landmark": {
 			"label": "Landmark",
@@ -2006,14 +1980,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "landmark"
+			}
 		},
 		"laptop": {
 			"label": "Laptop",
@@ -2048,14 +2021,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "layout-dashboard"
+			}
 		},
 		"layout-grid": {
 			"label": "Grid",
@@ -2064,14 +2036,13 @@
 			"tags": [
 				"boards and lore"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "layout-grid"
+			}
 		},
 		"leaf": {
 			"label": "Leaf",
@@ -2095,14 +2066,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "mail"
+			}
 		},
 		"library": {
 			"label": "Library",
@@ -2111,14 +2081,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "library"
+			}
 		},
 		"lighthouse": {
 			"label": "Lighthouse",
@@ -2214,14 +2183,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "map"
+			}
 		},
 		"map-pin": {
 			"label": "Map pin",
@@ -2250,21 +2218,20 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "map-pinned"
+			}
 		},
 		"mask": {
 			"label": "Mask",
 			"group": "people",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
@@ -2310,14 +2277,13 @@
 			"tags": [
 				"time"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "milestone"
+			}
 		},
 		"minus": {
 			"label": "Minus",
@@ -2415,14 +2381,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "mountain"
+			}
 		},
 		"move": {
 			"label": "Move",
@@ -2472,14 +2437,13 @@
 			"tags": [
 				"trees and links"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "network"
+			}
 		},
 		"newspaper": {
 			"label": "Newspaper",
@@ -2488,14 +2452,13 @@
 			"tags": [
 				"noir"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "newspaper"
+			}
 		},
 		"notebook-pen": {
 			"label": "Notebook",
@@ -2504,14 +2467,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "notebook-pen"
+			}
 		},
 		"octopus": {
 			"label": "Octopus",
@@ -2563,14 +2525,13 @@
 			"tags": [
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "orbit"
+			}
 		},
 		"orc": {
 			"label": "Orc",
@@ -2622,14 +2583,13 @@
 			"group": "free-time",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "paintbrush"
+			}
 		},
 		"palette": {
 			"label": "Palette",
@@ -2711,14 +2671,13 @@
 			"tags": [
 				"western"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "pickaxe"
+			}
 		},
 		"pigeon": {
 			"label": "Wood pigeon",
@@ -2854,14 +2813,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": true,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "feather"
+			}
 		},
 		"radar": {
 			"label": "Radar",
@@ -2870,14 +2828,13 @@
 			"tags": [
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "radar"
+			}
 		},
 		"radiation": {
 			"label": "Radiation",
@@ -2886,14 +2843,13 @@
 			"tags": [
 				"dieselpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "radiation"
+			}
 		},
 		"rain": {
 			"label": "Rain",
@@ -3038,14 +2994,13 @@
 			"tags": [
 				"romance"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": true,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "rose"
+			}
 		},
 		"rose-window": {
 			"label": "Rose window",
@@ -3069,14 +3024,13 @@
 			"tags": [
 				"time"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "route"
+			}
 		},
 		"satellite": {
 			"label": "Satellite",
@@ -3085,14 +3039,13 @@
 			"tags": [
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "satellite"
+			}
 		},
 		"schedule": {
 			"label": "Schedule",
@@ -3114,14 +3067,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "scroll"
+			}
 		},
 		"scroll-text": {
 			"label": "Written scroll",
@@ -3130,14 +3082,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "scroll-text"
+			}
 		},
 		"search": {
 			"label": "Magnifying glass",
@@ -3146,14 +3097,13 @@
 			"tags": [
 				"noir"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "search"
+			}
 		},
 		"send": {
 			"label": "Send",
@@ -3175,14 +3125,13 @@
 			"tags": [
 				"eldritch"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "shell"
+			}
 		},
 		"shield": {
 			"label": "Shield",
@@ -3204,14 +3153,13 @@
 			"group": "places",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "ship"
+			}
 		},
 		"shuffle": {
 			"label": "Shuffle",
@@ -3233,14 +3181,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "signpost"
+			}
 		},
 		"skill-tree": {
 			"label": "Skill tree",
@@ -3263,14 +3210,13 @@
 			"tags": [
 				"fantasy and gothic"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "skull"
+			}
 		},
 		"snake": {
 			"label": "Serpent",
@@ -3363,14 +3309,13 @@
 			"tags": [
 				"trees and links"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "sprout"
+			}
 		},
 		"squiggle": {
 			"label": "Squiggle",
@@ -3410,14 +3355,13 @@
 				"sheriff star",
 				"western"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "star"
+			}
 		},
 		"starship": {
 			"label": "Starship",
@@ -3441,14 +3385,13 @@
 			"tags": [
 				"boards and lore"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "sticky-note"
+			}
 		},
 		"stop": {
 			"label": "Stop",
@@ -3541,14 +3484,13 @@
 			"tags": [
 				"fantasy and gothic"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "swords"
+			}
 		},
 		"tablet": {
 			"label": "Tablet",
@@ -3581,7 +3523,7 @@
 			"group": "charts",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
@@ -3597,14 +3539,13 @@
 			"tags": [
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "telescope"
+			}
 		},
 		"tent": {
 			"label": "Camp",
@@ -3614,14 +3555,13 @@
 				"places",
 				"tent"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "tent"
+			}
 		},
 		"terminal": {
 			"label": "Terminal",
@@ -3630,21 +3570,20 @@
 			"tags": [
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "terminal"
+			}
 		},
 		"tower": {
 			"label": "Tower",
 			"group": "places",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
@@ -3696,14 +3635,13 @@
 				"forest",
 				"trees and links"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "tree-deciduous"
+			}
 		},
 		"tree-pine": {
 			"label": "Pine",
@@ -3712,14 +3650,13 @@
 			"tags": [
 				"trees and links"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "tree-pine"
+			}
 		},
 		"trident": {
 			"label": "Trident",
@@ -3771,14 +3708,13 @@
 			"tags": [
 				"dieselpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "truck"
+			}
 		},
 		"tv": {
 			"label": "TV",
@@ -3845,14 +3781,13 @@
 			"tags": [
 				"boards and lore"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "venetian-mask"
+			}
 		},
 		"wand": {
 			"label": "Wand",
@@ -3995,14 +3930,13 @@
 			"tags": [
 				"trees and links"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "workflow"
+			}
 		},
 		"wrench": {
 			"label": "Wrench",

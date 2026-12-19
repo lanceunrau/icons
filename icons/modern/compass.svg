@@ -1,5 +1,5 @@
-<!-- Shape from Lucide 1.88.0 ("compass"), ISC licence: see icons/LICENSE-lucide.txt -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-	<circle cx="12" cy="12" r="10"/>
-	<path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/>
+	<circle cx="12" cy="12" r="9"/>
+	<path d="M15.5 8.5 13.2 13.2 8.5 15.5l2.3-4.7Z"/>
+	<path d="M12 3v1.5M12 19.5V21M3 12h1.5M19.5 12H21"/>
 </svg>
