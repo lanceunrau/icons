@@ -1,14 +1,16 @@
 "use client";
 
 // ============================================================================
-//  Viewer: the grid of every icon
+//  Viewer: every icon, in one section per group, with the icon sidebar
 // ============================================================================
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useMemo } from "react";
 import { Icon } from "@/package/src/react.tsx";
 import { iconNames, manifest, marksFor, viewQuery } from "@/lib/library";
-import { SizeColour, ThemeSwitch } from "./Controls";
+import { SizeColour, ThemeTabs } from "./Controls";
+import { IconSidebar } from "./IconSidebar";
 import { Marks } from "./Marks";
 import { useView } from "./useView";
 
@@ -34,9 +36,19 @@ const SEARCH_TEXT = Object.fromEntries(
 	}),
 );
 
+// ----------------------------------------------------------------------------
+//  Viewer
+// ----------------------------------------------------------------------------
+
 export function Viewer() {
 	const { view, extra, update } = useView(EXTRA_KEYS);
 	const { q, group, filter } = extra;
+
+	// ---- The open icon comes from the URL: /icon/<name> ----
+	const pathname = usePathname();
+	const openName = /^\/icon\/([^/]+)$/.exec(pathname)?.[1];
+	const selected = openName && manifest.icons[openName] ? openName : undefined;
+	const query = viewQuery(view, extra);
 
 	// ---- Search words, then group, then filter ----
 	const shown = useMemo(() => {
@@ -54,68 +66,89 @@ export function Viewer() {
 		});
 	}, [q, group, filter, view.theme]);
 
-	const drawnCount = iconNames.filter((n) => manifest.icons[n].themes[view.theme]).length;
+	// ---- One section per group, in the manifest's group order ----
+	const sections = useMemo(
+		() =>
+			manifest.groups
+				.map((g) => ({ ...g, names: shown.filter((n) => manifest.icons[n].group === g.id) }))
+				.filter((g) => g.names.length > 0),
+		[shown],
+	);
 
 	return (
-		<div className="viewer">
-			{/* ---- Toolbar ---- */}
-			<div className="toolbar">
-				<input
-					type="search"
-					className="search"
-					placeholder={`Search ${iconNames.length} icons`}
-					value={q}
-					onChange={(e) => update({}, { q: e.target.value })}
-					autoFocus
-				/>
-				<ThemeSwitch view={view} onChange={update} />
-				<SizeColour view={view} onChange={update} />
+		<div className={selected ? "viewer with-sidebar" : "viewer"}>
+			<div className="viewer-main">
+				{/* ---- Theme tabs ---- */}
+				<ThemeTabs view={view} onChange={update} />
+
+				{/* ---- Search, size, colour, group, filter ---- */}
+				<div className="toolbar">
+					<input
+						type="search"
+						className="search"
+						placeholder={`Search ${iconNames.length} icons`}
+						value={q}
+						onChange={(e) => update({}, { q: e.target.value })}
+					/>
+					<select value={group} onChange={(e) => update({}, { group: e.target.value })} aria-label="Group">
+						<option value="">All groups</option>
+						{manifest.groups.map((g) => (
+							<option key={g.id} value={g.id}>
+								{g.label}
+							</option>
+						))}
+					</select>
+					<select value={filter} onChange={(e) => update({}, { filter: e.target.value })} aria-label="Filter">
+						{FILTERS.map((f) => (
+							<option key={f.id} value={f.id}>
+								{f.label}
+							</option>
+						))}
+					</select>
+					<SizeColour view={view} onChange={update} />
+				</div>
+
+				<div className="status">
+					<span>{shown.length} shown</span>
+					<span className="legend">
+						<span className="mark not-drawn" /> not drawn yet <span className="mark stand-in">S</span> stand-in{" "}
+						<span className="mark lucide">L</span> from Lucide
+					</span>
+				</div>
+
+				{/* ---- Sections ---- */}
+				{sections.length === 0 && <p className="empty">No icons match.</p>}
+				{sections.map((s) => (
+					<section key={s.id} className="group-section" aria-labelledby={`group-${s.id}`}>
+						<h2 id={`group-${s.id}`}>
+							{s.label} <span className="group-count">{s.names.length}</span>
+						</h2>
+						<ul className="grid" style={{ color: view.color || undefined, ["--tile" as string]: `${Math.max(96, view.size + 48)}px` }}>
+							{s.names.map((name) => {
+								const e = manifest.icons[name];
+								return (
+									<li key={name}>
+										<Link
+											href={`/icon/${name}${query}`}
+											scroll={false}
+											className={name === selected ? "tile on" : "tile"}
+											title={e.label}
+											aria-current={name === selected ? "true" : undefined}
+										>
+											<Icon name={name} theme={view.theme} size={view.size} />
+											<span className="tile-name">{name}</span>
+											<Marks marks={marksFor(e, view.theme)} />
+										</Link>
+									</li>
+								);
+							})}
+						</ul>
+					</section>
+				))}
 			</div>
 
-			<div className="filters">
-				<select value={group} onChange={(e) => update({}, { group: e.target.value })} aria-label="Group">
-					<option value="">All groups</option>
-					{manifest.groups.map((g) => (
-						<option key={g.id} value={g.id}>
-							{g.label}
-						</option>
-					))}
-				</select>
-				<select value={filter} onChange={(e) => update({}, { filter: e.target.value })} aria-label="Filter">
-					{FILTERS.map((f) => (
-						<option key={f.id} value={f.id}>
-							{f.label}
-						</option>
-					))}
-				</select>
-				<span className="count">
-					{shown.length} shown · {drawnCount} of {iconNames.length} drawn in this theme
-				</span>
-				<span className="legend">
-					<span className="mark not-drawn" /> not drawn yet <span className="mark stand-in">S</span> stand-in{" "}
-					<span className="mark lucide">L</span> from Lucide
-				</span>
-			</div>
-
-			{/* ---- Grid ---- */}
-			{shown.length === 0 ? (
-				<p className="empty">No icons match.</p>
-			) : (
-				<ul className="grid" style={{ color: view.color || undefined, ["--tile" as string]: `${Math.max(96, view.size + 48)}px` }}>
-					{shown.map((name) => {
-						const e = manifest.icons[name];
-						return (
-							<li key={name}>
-								<Link href={`/icon/${name}${viewQuery(view)}`} className="tile" title={e.label}>
-									<Icon name={name} theme={view.theme} size={view.size} />
-									<span className="tile-name">{name}</span>
-									<Marks marks={marksFor(e, view.theme)} />
-								</Link>
-							</li>
-						);
-					})}
-				</ul>
-			)}
+			{/* ---- Right-hand sidebar for the open icon ---- */}
+			{selected && <IconSidebar name={selected} view={view} order={(shown as string[]).includes(selected) ? shown : iconNames} query={query} onChange={update} />}
 		</div>
 	);
 }

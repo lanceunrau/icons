@@ -1,11 +1,12 @@
 // ============================================================================
 //  One icon: /icon/<name>, generated for every name at build time
+// ----------------------------------------------------------------------------
+//  The viewer layout reads the name from the URL and opens the sidebar; this
+//  page only gives each icon its own title and a 404 for unknown names.
 // ============================================================================
 
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
-import { IconDetail } from "@/components/IconDetail";
 import { iconNames, manifest } from "@/lib/library";
 
 export const dynamicParams = false;
@@ -25,9 +26,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function IconPage({ params }: Props) {
 	const { name } = await params;
 	if (!manifest.icons[name]) notFound();
-	return (
-		<Suspense>
-			<IconDetail name={name} />
-		</Suspense>
-	);
+	return null;
 }

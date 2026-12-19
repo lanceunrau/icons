@@ -4,9 +4,12 @@ The shared icon library for Warden, Loadout, Monitor and Quire. Every icon has
 one name (`sword`, `bell`, `chevron-right`), and each **theme** draws that name
 in its own style. An app picks a theme and every icon follows it.
 
-Viewer: **[icons.lanceunrau.com](https://icons.lanceunrau.com)**. Search, switch
-theme, compare an icon across themes, copy or download it. Each icon has its own
-page at `/icon/<name>`.
+Viewer: **[icons.lanceunrau.com](https://icons.lanceunrau.com)**. Icons are shown
+in one section per group; the theme tabs at the top redraw every icon, and a
+switch in the header picks light or dark. Clicking an icon opens it in a
+right-hand sidebar (its own shareable URL, `/icon/<name>`) to compare it across
+themes, preview sizes, copy it or download it. The footer lists other icon
+libraries and their licences, for reference.
 
 | Theme | id | Grid | Stroke | Drawn by | When it hasn't drawn an icon |
 | --- | --- | --- | --- | --- | --- |

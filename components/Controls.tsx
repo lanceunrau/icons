@@ -1,10 +1,11 @@
 "use client";
 
 // ============================================================================
-//  Controls: theme switch, size slider, colour picker
+//  Controls: theme tabs, size slider, colour picker
 // ============================================================================
 
-import { SIZE_MAX, SIZE_MIN, themes, type ThemeId, type ViewSettings } from "@/lib/library";
+import { Icon } from "@/package/src/react.tsx";
+import { iconNames, manifest, SIZE_MAX, SIZE_MIN, themes, type ThemeId, type ViewSettings } from "@/lib/library";
 
 interface Props {
 	view: ViewSettings;
@@ -12,25 +13,39 @@ interface Props {
 }
 
 // ----------------------------------------------------------------------------
-//  Theme switch
+//  Theme tabs: one large tab per theme, with a sample icon in its style
 // ----------------------------------------------------------------------------
 
-export function ThemeSwitch({ view, onChange }: Props) {
+/** Drawn by every theme, so each tab shows the theme's own style */
+const SAMPLE_ICON = "crown";
+
+export function ThemeTabs({ view, onChange }: Props) {
 	return (
-		<div className="segmented" role="radiogroup" aria-label="Theme">
-			{themes.map((t) => (
-				<button
-					key={t.id}
-					type="button"
-					role="radio"
-					aria-checked={view.theme === t.id}
-					className={view.theme === t.id ? "on" : ""}
-					title={t.subtitle}
-					onClick={() => onChange({ theme: t.id as ThemeId })}
-				>
-					{t.name}
-				</button>
-			))}
+		<div className="theme-tabs" role="tablist" aria-label="Theme">
+			{themes.map((t) => {
+				const drawn = iconNames.filter((n) => manifest.icons[n].themes[t.id]).length;
+				return (
+					<button
+						key={t.id}
+						type="button"
+						role="tab"
+						aria-selected={view.theme === t.id}
+						className={view.theme === t.id ? "theme-tab on" : "theme-tab"}
+						onClick={() => onChange({ theme: t.id as ThemeId })}
+					>
+						<span className="theme-tab-icon">
+							<Icon name={SAMPLE_ICON} theme={t.id} size={32} />
+						</span>
+						<span className="theme-tab-text">
+							<span className="theme-tab-name">{t.name}</span>
+							<span className="theme-tab-sub">{t.subtitle}</span>
+							<span className="theme-tab-count">
+								{drawn} of {iconNames.length} drawn
+							</span>
+						</span>
+					</button>
+				);
+			})}
 		</div>
 	);
 }
