@@ -1,0 +1,3952 @@
+{
+	"version": "0.1.0",
+	"fallback": "apps",
+	"themes": [
+		{
+			"id": "modern",
+			"name": "Modern",
+			"subtitle": "Clean modern line icons",
+			"aliases": [
+				"smooth"
+			],
+			"kind": "line",
+			"grid": 24,
+			"stroke": 1.75,
+			"linecap": "round",
+			"linejoin": "round"
+		},
+		{
+			"id": "elegant",
+			"name": "Elegant",
+			"subtitle": "Fine engraved line art",
+			"kind": "line",
+			"grid": 24,
+			"stroke": 1.2,
+			"linecap": "round",
+			"linejoin": "round",
+			"fallback": {
+				"stroke": 1.2
+			}
+		},
+		{
+			"id": "pixel",
+			"name": "Pixel",
+			"subtitle": "Retro 16x16 pixel art",
+			"kind": "pixel",
+			"grid": 16,
+			"tones": {
+				"#": 1,
+				"=": 0.7,
+				"+": 0.42,
+				"-": 0.14
+			},
+			"fallback": {
+				"stroke": 2.4,
+				"linecap": "square",
+				"linejoin": "miter",
+				"shapeRendering": "crispEdges"
+			}
+		},
+		{
+			"id": "weird",
+			"name": "Weird",
+			"subtitle": "Eerie organic line art",
+			"kind": "line",
+			"grid": 24,
+			"stroke": 1.5,
+			"linecap": "round",
+			"linejoin": "round",
+			"fallback": {
+				"stroke": 1.5
+			}
+		}
+	],
+	"groups": [
+		{
+			"id": "interface",
+			"label": "Interface"
+		},
+		{
+			"id": "things",
+			"label": "Lists and things"
+		},
+		{
+			"id": "devices",
+			"label": "Devices"
+		},
+		{
+			"id": "work",
+			"label": "Work and learning"
+		},
+		{
+			"id": "writing",
+			"label": "Writing"
+		},
+		{
+			"id": "time",
+			"label": "Time"
+		},
+		{
+			"id": "charts",
+			"label": "Charts and links"
+		},
+		{
+			"id": "people",
+			"label": "People"
+		},
+		{
+			"id": "body",
+			"label": "Breaks and body"
+		},
+		{
+			"id": "free-time",
+			"label": "Free time"
+		},
+		{
+			"id": "nature",
+			"label": "Nature"
+		},
+		{
+			"id": "weather",
+			"label": "Weather and sky"
+		},
+		{
+			"id": "sound",
+			"label": "Sounds"
+		},
+		{
+			"id": "places",
+			"label": "Places"
+		},
+		{
+			"id": "fantasy",
+			"label": "Fantasy and lore"
+		},
+		{
+			"id": "characters",
+			"label": "Characters"
+		},
+		{
+			"id": "creatures",
+			"label": "Creatures"
+		},
+		{
+			"id": "weapons",
+			"label": "Weapons"
+		},
+		{
+			"id": "scifi",
+			"label": "Sci-fi"
+		},
+		{
+			"id": "industry",
+			"label": "Industry"
+		},
+		{
+			"id": "chess",
+			"label": "Chess"
+		},
+		{
+			"id": "brand",
+			"label": "Brand"
+		}
+	],
+	"icons": {
+		"activity": {
+			"label": "Activity",
+			"group": "body",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"alien": {
+			"label": "Alien",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"anchor": {
+			"label": "Anchor",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "anchor"
+		},
+		"apps": {
+			"label": "Apps",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"archive": {
+			"label": "Archive",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"arrow-up-right": {
+			"label": "Arrow up right",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"open"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"astronaut": {
+			"label": "Astronaut",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "orbit"
+		},
+		"atom": {
+			"label": "Atom",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "atom"
+		},
+		"axe": {
+			"label": "Battle axe",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [
+				"axe",
+				"fantasy and gothic"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "axe"
+		},
+		"backpack": {
+			"label": "Backpack",
+			"group": "things",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "backpack"
+		},
+		"badge": {
+			"label": "Badge",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"noir"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "badge"
+		},
+		"bag": {
+			"label": "Bag",
+			"group": "things",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"banner": {
+			"label": "Banner",
+			"group": "writing",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "flag"
+		},
+		"bat": {
+			"label": "Bat",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "moon"
+		},
+		"bell": {
+			"label": "Bell",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"bird": {
+			"label": "Bird",
+			"group": "nature",
+			"aliases": [],
+			"tags": [
+				"birdsong",
+				"fantasy and gothic",
+				"raven"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"bolt": {
+			"label": "Bolt",
+			"group": "scifi",
+			"aliases": [
+				"zap"
+			],
+			"tags": [
+				"mini-goals",
+				"sci-fi and cyberpunk"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"book": {
+			"label": "Book",
+			"group": "work",
+			"aliases": [
+				"book-text"
+			],
+			"tags": [
+				"grimoire",
+				"writing"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"book-key": {
+			"label": "Locked book",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "book-key"
+		},
+		"book-marked": {
+			"label": "Bookmarked book",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "book-marked"
+		},
+		"book-open": {
+			"label": "Open book",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "book-open"
+		},
+		"book-user": {
+			"label": "Character book",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "book-user"
+		},
+		"bot": {
+			"label": "Small robot",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"ai assisted",
+				"robot",
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "bot"
+		},
+		"bow": {
+			"label": "Longbow",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [
+				"bow"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"bowl": {
+			"label": "Singing bowl",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"brain": {
+			"label": "Brain",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"eldritch"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "brain"
+		},
+		"breathe": {
+			"label": "Breathe",
+			"group": "body",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"briefcase": {
+			"label": "Briefcase",
+			"group": "work",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"cactus": {
+			"label": "Cactus",
+			"group": "nature",
+			"aliases": [],
+			"tags": [
+				"western"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"calendar-days": {
+			"label": "Calendar",
+			"group": "time",
+			"aliases": [],
+			"tags": [
+				"time"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "calendar-days"
+		},
+		"calendar-heart": {
+			"label": "Date",
+			"group": "people",
+			"aliases": [],
+			"tags": [
+				"romance"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "calendar-heart"
+		},
+		"candle": {
+			"label": "Candle",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": true
+			},
+			"lucide": "flame-kindling",
+			"standIn": true
+		},
+		"cart": {
+			"label": "Cart",
+			"group": "things",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"castle": {
+			"label": "Castle",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": true
+			}
+		},
+		"cat": {
+			"label": "Familiar",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "cat"
+		},
+		"chat": {
+			"label": "Chat",
+			"group": "work",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"check": {
+			"label": "Check",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"chess-bishop": {
+			"label": "Bishop",
+			"group": "chess",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "chess-bishop"
+		},
+		"chess-king": {
+			"label": "King",
+			"group": "chess",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "chess-king"
+		},
+		"chess-knight": {
+			"label": "Knight piece",
+			"group": "chess",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "chess-knight"
+		},
+		"chess-pawn": {
+			"label": "Pawn",
+			"group": "chess",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "chess-pawn"
+		},
+		"chess-queen": {
+			"label": "Queen",
+			"group": "chess",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "chess-queen"
+		},
+		"chess-rook": {
+			"label": "Rook",
+			"group": "chess",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "chess-rook"
+		},
+		"chessboard": {
+			"label": "Board",
+			"group": "chess",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "grid-3x3"
+		},
+		"chevron-down": {
+			"label": "Chevron down",
+			"group": "interface",
+			"aliases": [
+				"chevron"
+			],
+			"tags": [
+				"expand"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"chevron-left": {
+			"label": "Chevron left",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"back"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"chevron-right": {
+			"label": "Chevron right",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"next"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"chimes": {
+			"label": "Chimes",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"choir": {
+			"label": "Choir",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"church": {
+			"label": "Chapel",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "church"
+		},
+		"circle": {
+			"label": "Circle",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"to do"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"circuit-board": {
+			"label": "Circuit",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "circuit-board"
+		},
+		"city": {
+			"label": "City",
+			"group": "places",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "building-2"
+		},
+		"clock": {
+			"label": "Clock",
+			"group": "time",
+			"aliases": [],
+			"tags": [
+				"time"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"close": {
+			"label": "Close",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"cloud": {
+			"label": "Cloud",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"code": {
+			"label": "Code",
+			"group": "work",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"coffee": {
+			"label": "Coffee",
+			"group": "body",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"cog": {
+			"label": "Cog",
+			"group": "interface",
+			"aliases": [
+				"settings"
+			],
+			"tags": [
+				"dieselpunk",
+				"settings"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"coin": {
+			"label": "Coin",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "coins"
+		},
+		"comet": {
+			"label": "Comet",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "sparkle",
+			"standIn": true
+		},
+		"compass": {
+			"label": "Compass",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "compass"
+		},
+		"contact": {
+			"label": "Contact card",
+			"group": "people",
+			"aliases": [],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "contact"
+		},
+		"copy": {
+			"label": "Copy",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"corner-0": {
+			"label": "No rounding",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"corner-12": {
+			"label": "Large rounding",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"corner-4": {
+			"label": "Small rounding",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"cpu": {
+			"label": "Chip",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "cpu"
+		},
+		"crown": {
+			"label": "Crown",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": true
+			}
+		},
+		"dagger": {
+			"label": "Dagger",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "slice",
+			"standIn": true
+		},
+		"desktop": {
+			"label": "Desktop",
+			"group": "devices",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"devices": {
+			"label": "Devices",
+			"group": "devices",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"dice": {
+			"label": "Dice",
+			"group": "free-time",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"document": {
+			"label": "Document",
+			"group": "work",
+			"aliases": [
+				"file-text"
+			],
+			"tags": [
+				"page",
+				"writing"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"dragon": {
+			"label": "Dragon",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "flame"
+		},
+		"drama": {
+			"label": "Theatre masks",
+			"group": "people",
+			"aliases": [],
+			"tags": [
+				"boards and lore",
+				"masks"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "drama"
+		},
+		"drop": {
+			"label": "Drop",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"dumbbell": {
+			"label": "Dumbbell",
+			"group": "body",
+			"aliases": [
+				"exercise"
+			],
+			"tags": [
+				"fitness"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"earth": {
+			"label": "Earth",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "earth"
+		},
+		"edit": {
+			"label": "Edit",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"every": {
+			"label": "Repeat",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"every"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"export": {
+			"label": "Export",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"external": {
+			"label": "External link",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"open"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"eye": {
+			"label": "Eye",
+			"group": "body",
+			"aliases": [
+				"eyes"
+			],
+			"tags": [
+				"eldritch",
+				"eye break"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": true
+			}
+		},
+		"factory": {
+			"label": "Factory",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"dieselpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "factory"
+		},
+		"family-tree": {
+			"label": "Family tree",
+			"group": "charts",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "network"
+		},
+		"fence": {
+			"label": "Fence",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"western"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "fence"
+		},
+		"film": {
+			"label": "Film",
+			"group": "free-time",
+			"aliases": [],
+			"tags": [
+				"video"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"fingerprint": {
+			"label": "Fingerprint",
+			"group": "body",
+			"aliases": [],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"flame": {
+			"label": "Flame",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "flame"
+		},
+		"fleur-de-lis": {
+			"label": "Fleur-de-lis",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"flower": {
+			"label": "Flower",
+			"group": "nature",
+			"aliases": [],
+			"tags": [
+				"romance"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"fog": {
+			"label": "Fog",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"fuel": {
+			"label": "Fuel can",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"dieselpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "fuel"
+		},
+		"fullscreen": {
+			"label": "Full screen",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"gamepad": {
+			"label": "Gamepad",
+			"group": "free-time",
+			"aliases": [],
+			"tags": [
+				"gaming"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"gauge": {
+			"label": "Gauge",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"dieselpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "gauge"
+		},
+		"gem": {
+			"label": "Crystal",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic",
+				"gem"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "gem"
+		},
+		"ghost": {
+			"label": "Ghost",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"gift": {
+			"label": "Gift",
+			"group": "things",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"git-fork": {
+			"label": "Fork",
+			"group": "charts",
+			"aliases": [],
+			"tags": [
+				"trees and links"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "git-fork"
+		},
+		"globe": {
+			"label": "Globe",
+			"group": "work",
+			"aliases": [
+				"desk-globe"
+			],
+			"tags": [
+				"places",
+				"web"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"gothic-arch": {
+			"label": "Gothic arch",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"graduation": {
+			"label": "Graduation cap",
+			"group": "work",
+			"aliases": [],
+			"tags": [
+				"learning"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"gun": {
+			"label": "Pistol",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "crosshair",
+			"standIn": true
+		},
+		"halberd": {
+			"label": "Halberd",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "pickaxe"
+		},
+		"heart": {
+			"label": "Heart",
+			"group": "body",
+			"aliases": [],
+			"tags": [
+				"romance"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"heart-handshake": {
+			"label": "Bond",
+			"group": "people",
+			"aliases": [],
+			"tags": [
+				"trees and links"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "heart-handshake"
+		},
+		"helm": {
+			"label": "Helm",
+			"group": "characters",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "shield-half",
+			"standIn": true
+		},
+		"history": {
+			"label": "History",
+			"group": "time",
+			"aliases": [],
+			"tags": [
+				"time"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "history"
+		},
+		"home": {
+			"label": "Home",
+			"group": "people",
+			"aliases": [
+				"house"
+			],
+			"tags": [
+				"cottage"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"hood": {
+			"label": "Rogue",
+			"group": "characters",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "user-round",
+			"standIn": true
+		},
+		"hourglass": {
+			"label": "Hourglass",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [
+				"time"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "hourglass"
+		},
+		"inhale": {
+			"label": "Breathe in",
+			"group": "body",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"kanban": {
+			"label": "Columns",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "kanban"
+		},
+		"key": {
+			"label": "Key",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": true
+			},
+			"lucide": "key"
+		},
+		"keyboard": {
+			"label": "Typewriter keys",
+			"group": "devices",
+			"aliases": [],
+			"tags": [
+				"noir"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "keyboard"
+		},
+		"knight": {
+			"label": "Knight",
+			"group": "characters",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "swords"
+		},
+		"labyrinth": {
+			"label": "Labyrinth",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": true
+			}
+		},
+		"lamp-desk": {
+			"label": "Desk lamp",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"noir"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "lamp-desk"
+		},
+		"landmark": {
+			"label": "Landmark",
+			"group": "places",
+			"aliases": [
+				"public-domain"
+			],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "landmark"
+		},
+		"laptop": {
+			"label": "Laptop",
+			"group": "devices",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"lark": {
+			"label": "Skylark",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"layout-dashboard": {
+			"label": "Dashboard",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "layout-dashboard"
+		},
+		"layout-grid": {
+			"label": "Grid",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "layout-grid"
+		},
+		"leaf": {
+			"label": "Leaf",
+			"group": "nature",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"letter": {
+			"label": "Letter",
+			"group": "writing",
+			"aliases": [
+				"mail"
+			],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "mail"
+		},
+		"library": {
+			"label": "Library",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "library"
+		},
+		"lighthouse": {
+			"label": "Lighthouse",
+			"group": "places",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "tower-control",
+			"standIn": true
+		},
+		"list": {
+			"label": "List",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"lock": {
+			"label": "Lock",
+			"group": "interface",
+			"aliases": [
+				"padlock"
+			],
+			"tags": [
+				"locked"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"logo-loadout": {
+			"label": "Loadout",
+			"group": "brand",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"fixed": true
+		},
+		"logo-monitor": {
+			"label": "Monitor",
+			"group": "brand",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"fixed": true
+		},
+		"logo-warden": {
+			"label": "Warden",
+			"group": "brand",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"fixed": true
+		},
+		"map": {
+			"label": "Map",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "map"
+		},
+		"map-pin": {
+			"label": "Map pin",
+			"group": "places",
+			"aliases": [
+				"location",
+				"location-pin"
+			],
+			"tags": [
+				"location",
+				"pin",
+				"places"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"map-pinned": {
+			"label": "Pinned map",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "map-pinned"
+		},
+		"mask": {
+			"label": "Mask",
+			"group": "people",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "drama"
+		},
+		"maximize": {
+			"label": "Maximise",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"meal": {
+			"label": "Knife and fork",
+			"group": "body",
+			"aliases": [
+				"utensils"
+			],
+			"tags": [
+				"food"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"milestone": {
+			"label": "Milestone",
+			"group": "charts",
+			"aliases": [],
+			"tags": [
+				"time"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "milestone"
+		},
+		"minus": {
+			"label": "Minus",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"fewer"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"mobile": {
+			"label": "Mobile",
+			"group": "devices",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"money": {
+			"label": "Money",
+			"group": "things",
+			"aliases": [
+				"coins"
+			],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"moon": {
+			"label": "Moon",
+			"group": "weather",
+			"aliases": [],
+			"tags": [
+				"time"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": true
+			}
+		},
+		"moon-star": {
+			"label": "Moon and star",
+			"group": "weather",
+			"aliases": [
+				"moonstars"
+			],
+			"tags": [
+				"night",
+				"time"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": false,
+				"weird": true
+			}
+		},
+		"more": {
+			"label": "More",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"mountain": {
+			"label": "Mountain",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "mountain"
+		},
+		"move": {
+			"label": "Move",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"music": {
+			"label": "Music",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"mute": {
+			"label": "Mute",
+			"group": "sound",
+			"aliases": [],
+			"tags": [
+				"no sound"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"network": {
+			"label": "Tree chart",
+			"group": "charts",
+			"aliases": [],
+			"tags": [
+				"trees and links"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "network"
+		},
+		"newspaper": {
+			"label": "Newspaper",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"noir"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "newspaper"
+		},
+		"notebook-pen": {
+			"label": "Notebook",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "notebook-pen"
+		},
+		"octopus": {
+			"label": "Octopus",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [
+				"eldritch"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": true
+			}
+		},
+		"once": {
+			"label": "Once",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"orb": {
+			"label": "Crystal ball",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "circle-dot",
+			"standIn": true
+		},
+		"orbit": {
+			"label": "Orbit",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "orbit"
+		},
+		"org-chart": {
+			"label": "Organisation chart",
+			"group": "charts",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "building-2",
+			"standIn": true
+		},
+		"owl": {
+			"label": "Owl",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "bird"
+		},
+		"paintbrush": {
+			"label": "Paintbrush",
+			"group": "free-time",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "paintbrush"
+		},
+		"palette": {
+			"label": "Palette",
+			"group": "free-time",
+			"aliases": [],
+			"tags": [
+				"boards and lore",
+				"creative"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"pause": {
+			"label": "Pause",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"pen": {
+			"label": "Pen",
+			"group": "work",
+			"aliases": [],
+			"tags": [
+				"writing"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"person-female": {
+			"label": "Woman",
+			"group": "people",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "user-round",
+			"standIn": true
+		},
+		"person-male": {
+			"label": "Man",
+			"group": "people",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "user"
+		},
+		"pickaxe": {
+			"label": "Pickaxe",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"western"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "pickaxe"
+		},
+		"pigeon": {
+			"label": "Wood pigeon",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"pill": {
+			"label": "Pill",
+			"group": "body",
+			"aliases": [],
+			"tags": [
+				"health"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"pin": {
+			"label": "Pin",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"plane": {
+			"label": "Plane",
+			"group": "people",
+			"aliases": [],
+			"tags": [
+				"travel"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"planet": {
+			"label": "Planet",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"play": {
+			"label": "Play",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"start"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"plus": {
+			"label": "Plus",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"add"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"potion": {
+			"label": "Potion",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"power": {
+			"label": "Power",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"quill": {
+			"label": "Quill",
+			"group": "writing",
+			"aliases": [
+				"feather"
+			],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": true
+			},
+			"lucide": "feather"
+		},
+		"radar": {
+			"label": "Radar",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "radar"
+		},
+		"radiation": {
+			"label": "Radiation",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"dieselpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "radiation"
+		},
+		"rain": {
+			"label": "Rain",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"raygun": {
+			"label": "Raygun",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "bolt"
+		},
+		"refresh": {
+			"label": "Refresh",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"reorder": {
+			"label": "Reorder",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"reset": {
+			"label": "Reset",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"restore": {
+			"label": "Restore",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"ring": {
+			"label": "Ring",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "circle"
+		},
+		"ripple": {
+			"label": "Ripple",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"robot": {
+			"label": "Robot",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"automaton"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"rocket": {
+			"label": "Rocket",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"rose": {
+			"label": "Rose",
+			"group": "nature",
+			"aliases": [],
+			"tags": [
+				"romance"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "rose"
+		},
+		"rose-window": {
+			"label": "Rose window",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"route": {
+			"label": "Route",
+			"group": "charts",
+			"aliases": [],
+			"tags": [
+				"time"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "route"
+		},
+		"satellite": {
+			"label": "Satellite",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "satellite"
+		},
+		"schedule": {
+			"label": "Schedule",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"scroll": {
+			"label": "Scroll",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "scroll"
+		},
+		"scroll-text": {
+			"label": "Written scroll",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"writing"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "scroll-text"
+		},
+		"search": {
+			"label": "Magnifying glass",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"noir"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "search"
+		},
+		"send": {
+			"label": "Send",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"shell": {
+			"label": "Shell",
+			"group": "nature",
+			"aliases": [],
+			"tags": [
+				"eldritch"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "shell"
+		},
+		"shield": {
+			"label": "Shield",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": true,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"ship": {
+			"label": "Ship",
+			"group": "places",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "ship"
+		},
+		"shuffle": {
+			"label": "Shuffle",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"signpost": {
+			"label": "Signpost",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "signpost"
+		},
+		"skill-tree": {
+			"label": "Skill tree",
+			"group": "charts",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "sparkles"
+		},
+		"skull": {
+			"label": "Skull",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": true
+			},
+			"lucide": "skull"
+		},
+		"snake": {
+			"label": "Serpent",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "worm",
+			"standIn": true
+		},
+		"snooze": {
+			"label": "Snooze",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"snow": {
+			"label": "Snow",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"sound": {
+			"label": "Sound",
+			"group": "sound",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"sparkles": {
+			"label": "Sparkles",
+			"group": "free-time",
+			"aliases": [],
+			"tags": [
+				"eldritch"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"spider": {
+			"label": "Spider",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "bug",
+			"standIn": true
+		},
+		"sprout": {
+			"label": "Sprout",
+			"group": "nature",
+			"aliases": [],
+			"tags": [
+				"trees and links"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "sprout"
+		},
+		"squiggle": {
+			"label": "Squiggle",
+			"group": "sound",
+			"aliases": [],
+			"tags": [
+				"squish"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"staff": {
+			"label": "Staff",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "wand"
+		},
+		"star": {
+			"label": "Star",
+			"group": "weather",
+			"aliases": [],
+			"tags": [
+				"pixel star",
+				"sheriff star",
+				"western"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "star"
+		},
+		"starship": {
+			"label": "Starship",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "navigation",
+			"standIn": true
+		},
+		"sticky-note": {
+			"label": "Sticky note",
+			"group": "writing",
+			"aliases": [],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "sticky-note"
+		},
+		"stop": {
+			"label": "Stop",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"storm": {
+			"label": "Storm",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"sun": {
+			"label": "Sun",
+			"group": "weather",
+			"aliases": [],
+			"tags": [
+				"time"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"sunrise": {
+			"label": "Sunrise",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"sunset": {
+			"label": "Sunset",
+			"group": "weather",
+			"aliases": [],
+			"tags": [
+				"western"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"sword": {
+			"label": "Sword",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"swords": {
+			"label": "Crossed swords",
+			"group": "fantasy",
+			"aliases": [],
+			"tags": [
+				"fantasy and gothic"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "swords"
+		},
+		"tablet": {
+			"label": "Tablet",
+			"group": "devices",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"tag": {
+			"label": "Tag",
+			"group": "things",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"tech-tree": {
+			"label": "Tech tree",
+			"group": "charts",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "cpu"
+		},
+		"telescope": {
+			"label": "Telescope",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "telescope"
+		},
+		"tent": {
+			"label": "Camp",
+			"group": "places",
+			"aliases": [],
+			"tags": [
+				"places",
+				"tent"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "tent"
+		},
+		"terminal": {
+			"label": "Terminal",
+			"group": "devices",
+			"aliases": [],
+			"tags": [
+				"sci-fi and cyberpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "terminal"
+		},
+		"tower": {
+			"label": "Tower",
+			"group": "places",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "landmark"
+		},
+		"train-front": {
+			"label": "Steam train",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"western"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "train-front"
+		},
+		"trash": {
+			"label": "Trash",
+			"group": "interface",
+			"aliases": [],
+			"tags": [
+				"delete"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"tree": {
+			"label": "Tree",
+			"group": "nature",
+			"aliases": [
+				"tree-deciduous"
+			],
+			"tags": [
+				"forest",
+				"trees and links"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "tree-deciduous"
+		},
+		"tree-pine": {
+			"label": "Pine",
+			"group": "nature",
+			"aliases": [],
+			"tags": [
+				"trees and links"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "tree-pine"
+		},
+		"trident": {
+			"label": "Trident",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "anchor"
+		},
+		"trophy": {
+			"label": "Trophy",
+			"group": "free-time",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"truck": {
+			"label": "Truck",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"dieselpunk"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "truck"
+		},
+		"tv": {
+			"label": "TV",
+			"group": "devices",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"ufo": {
+			"label": "UFO",
+			"group": "scifi",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"user": {
+			"label": "Person",
+			"group": "people",
+			"aliases": [
+				"person"
+			],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"users": {
+			"label": "People",
+			"group": "people",
+			"aliases": [
+				"people"
+			],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		},
+		"venetian-mask": {
+			"label": "Masquerade mask",
+			"group": "people",
+			"aliases": [],
+			"tags": [
+				"boards and lore"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "venetian-mask"
+		},
+		"wand": {
+			"label": "Wand",
+			"group": "fantasy",
+			"aliases": [
+				"wand-sparkles"
+			],
+			"tags": [
+				"fantasy and gothic",
+				"magic"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"warhammer": {
+			"label": "War pick",
+			"group": "weapons",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "hammer",
+			"standIn": true
+		},
+		"warning": {
+			"label": "Warning",
+			"group": "interface",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"water": {
+			"label": "Water",
+			"group": "body",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"waves": {
+			"label": "Waves",
+			"group": "weather",
+			"aliases": [
+				"wave"
+			],
+			"tags": [
+				"places"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": true
+			}
+		},
+		"weather": {
+			"label": "Weather",
+			"group": "weather",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			}
+		},
+		"witch": {
+			"label": "Witch",
+			"group": "characters",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "wand"
+		},
+		"wizard": {
+			"label": "Wizard",
+			"group": "characters",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"standIn": "wand"
+		},
+		"wolf": {
+			"label": "Wolf",
+			"group": "creatures",
+			"aliases": [],
+			"tags": [],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			},
+			"lucide": "dog",
+			"standIn": true
+		},
+		"workflow": {
+			"label": "Flow chart",
+			"group": "charts",
+			"aliases": [],
+			"tags": [
+				"trees and links"
+			],
+			"source": "lucide",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": false,
+				"weird": false
+			},
+			"lucide": "workflow"
+		},
+		"wrench": {
+			"label": "Wrench",
+			"group": "industry",
+			"aliases": [],
+			"tags": [
+				"dieselpunk",
+				"tools"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"elegant": false,
+				"pixel": true,
+				"weird": false
+			}
+		}
+	},
+	"aliases": {
+		"book-text": "book",
+		"chevron": "chevron-down",
+		"coins": "money",
+		"desk-globe": "globe",
+		"exercise": "dumbbell",
+		"eyes": "eye",
+		"feather": "quill",
+		"file-text": "document",
+		"house": "home",
+		"location": "map-pin",
+		"location-pin": "map-pin",
+		"mail": "letter",
+		"moonstars": "moon-star",
+		"padlock": "lock",
+		"people": "users",
+		"person": "user",
+		"public-domain": "landmark",
+		"settings": "cog",
+		"tree-deciduous": "tree",
+		"utensils": "meal",
+		"wand-sparkles": "wand",
+		"wave": "waves",
+		"zap": "bolt"
+	}
+}

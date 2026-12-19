@@ -1,0 +1,23 @@
+# EditorConfig: indent with tabs, shown 2 columns wide (https://editorconfig.org)
+root = true
+
+# ===== All files ===== #
+[*]
+indent_style = tab
+indent_size = 2
+tab_width = 2
+
+# ===== YAML (tabs aren't allowed) ===== #
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# ===== Third-party and built files: leave as they are ===== #
+[{vendor/**,node_modules/**,slick/**,*.min.js,*.min.css}]
+indent_style = unset
+indent_size = unset
+
+# ===== Generated files: written by scripts/build-icons.ts ===== #
+[{dist/**,package/src/generated/**}]
+indent_style = unset
+indent_size = unset

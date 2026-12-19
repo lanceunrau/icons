@@ -1,0 +1,63 @@
+# ============================================================================
+#  Themes
+# ----------------------------------------------------------------------------
+#  Every theme draws the same icon names in its own style. Line themes are SVG
+#  files on a 24x24 grid in icons/<id>/<name>.svg; the pixel theme is 16x16
+#  tone grids in icons/pixel/<name>.txt.
+#
+#  fallback: how a theme draws an icon it has no file for. Every fallback is
+#  the Modern drawing, restroked with the values given here, so no icon is
+#  ever blank. The manifest marks those icons drawn: false.
+# ============================================================================
+
+# ===== Modern: the base set, every icon has a Modern drawing ===== #
+- id: modern
+  name: Modern
+  subtitle: Clean modern line icons
+  aliases: [smooth]
+  kind: line
+  grid: 24
+  stroke: 1.75
+  linecap: round
+  linejoin: round
+
+# ===== Elegant: fine engraved line ===== #
+- id: elegant
+  name: Elegant
+  subtitle: Fine engraved line art
+  kind: line
+  grid: 24
+  stroke: 1.2
+  linecap: round
+  linejoin: round
+  fallback:
+    stroke: 1.2
+
+# ===== Pixel: 16x16 sprites, tones are opacities of currentColor ===== #
+- id: pixel
+  name: Pixel
+  subtitle: Retro 16x16 pixel art
+  kind: pixel
+  grid: 16
+  tones:
+    "#": 1
+    "=": 0.7
+    "+": 0.42
+    "-": 0.14
+  fallback:
+    stroke: 2.4
+    linecap: square
+    linejoin: miter
+    shapeRendering: crispEdges
+
+# ===== Weird: soft round organic line ===== #
+- id: weird
+  name: Weird
+  subtitle: Eerie organic line art
+  kind: line
+  grid: 24
+  stroke: 1.5
+  linecap: round
+  linejoin: round
+  fallback:
+    stroke: 1.5

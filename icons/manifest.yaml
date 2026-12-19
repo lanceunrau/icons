@@ -1,0 +1,1122 @@
+# ============================================================================
+#  Icon manifest
+# ----------------------------------------------------------------------------
+#  One entry per canonical icon name. Which themes draw an icon is not listed
+#  here: the build reads it from the files in icons/<theme>/. See README.md.
+#
+#  label     Name shown in pickers and the viewer
+#  group     One of the groups below
+#  aliases   Other names that resolve to this icon (old ids keep working)
+#  tags      Extra search words
+#  lucide    The Modern file is a copy of this Lucide icon (ISC, see
+#            icons/LICENSE-lucide.txt). Remove it once you redraw the icon.
+#  standIn   true: the Modern drawing is a placeholder for a different thing.
+#            <name>: no Modern file; draw that icon's Modern shape instead.
+#  fixed     Brand mark: every theme draws the Modern file unchanged
+# ============================================================================
+
+version: 0.1.0
+fallback: apps
+
+# ===== Groups ===== #
+groups:
+  - id: interface
+    label: Interface
+  - id: things
+    label: Lists and things
+  - id: devices
+    label: Devices
+  - id: work
+    label: Work and learning
+  - id: writing
+    label: Writing
+  - id: time
+    label: Time
+  - id: charts
+    label: Charts and links
+  - id: people
+    label: People
+  - id: body
+    label: Breaks and body
+  - id: free-time
+    label: Free time
+  - id: nature
+    label: Nature
+  - id: weather
+    label: Weather and sky
+  - id: sound
+    label: Sounds
+  - id: places
+    label: Places
+  - id: fantasy
+    label: Fantasy and lore
+  - id: characters
+    label: Characters
+  - id: creatures
+    label: Creatures
+  - id: weapons
+    label: Weapons
+  - id: scifi
+    label: Sci-fi
+  - id: industry
+    label: Industry
+  - id: chess
+    label: Chess
+  - id: brand
+    label: Brand
+
+# ===== Icons ===== #
+icons:
+  activity:
+    label: Activity
+    group: body
+  alien:
+    label: Alien
+    group: scifi
+  anchor:
+    label: Anchor
+    group: places
+    tags: [places]
+    lucide: anchor
+  apps:
+    label: Apps
+    group: interface
+  archive:
+    label: Archive
+    group: interface
+  arrow-up-right:
+    label: Arrow up right
+    group: interface
+    tags: [open]
+  astronaut:
+    label: Astronaut
+    group: scifi
+    standIn: orbit
+  atom:
+    label: Atom
+    group: scifi
+    tags: [sci-fi and cyberpunk]
+    lucide: atom
+  axe:
+    label: Battle axe
+    group: weapons
+    tags: [axe, fantasy and gothic]
+    lucide: axe
+  backpack:
+    label: Backpack
+    group: things
+    tags: [places]
+    lucide: backpack
+  badge:
+    label: Badge
+    group: industry
+    tags: [noir]
+    lucide: badge
+  bag:
+    label: Bag
+    group: things
+  banner:
+    label: Banner
+    group: writing
+    lucide: flag
+  bat:
+    label: Bat
+    group: creatures
+    standIn: moon
+  bell:
+    label: Bell
+    group: sound
+  bird:
+    label: Bird
+    group: nature
+    tags: [birdsong, fantasy and gothic, raven]
+  bolt:
+    label: Bolt
+    group: scifi
+    aliases: [zap]
+    tags: [mini-goals, sci-fi and cyberpunk]
+  book:
+    label: Book
+    group: work
+    aliases: [book-text]
+    tags: [grimoire, writing]
+  book-key:
+    label: Locked book
+    group: writing
+    tags: [boards and lore]
+    lucide: book-key
+  book-marked:
+    label: Bookmarked book
+    group: writing
+    tags: [writing]
+    lucide: book-marked
+  book-open:
+    label: Open book
+    group: writing
+    tags: [writing]
+    lucide: book-open
+  book-user:
+    label: Character book
+    group: writing
+    tags: [boards and lore]
+    lucide: book-user
+  bot:
+    label: Small robot
+    group: scifi
+    tags: [ai assisted, robot, sci-fi and cyberpunk]
+    lucide: bot
+  bow:
+    label: Longbow
+    group: weapons
+    tags: [bow]
+  bowl:
+    label: Singing bowl
+    group: sound
+  brain:
+    label: Brain
+    group: scifi
+    tags: [eldritch]
+    lucide: brain
+  breathe:
+    label: Breathe
+    group: body
+  briefcase:
+    label: Briefcase
+    group: work
+  cactus:
+    label: Cactus
+    group: nature
+    tags: [western]
+  calendar-days:
+    label: Calendar
+    group: time
+    tags: [time]
+    lucide: calendar-days
+  calendar-heart:
+    label: Date
+    group: people
+    tags: [romance]
+    lucide: calendar-heart
+  candle:
+    label: Candle
+    group: fantasy
+    lucide: flame-kindling
+    standIn: true
+  cart:
+    label: Cart
+    group: things
+  castle:
+    label: Castle
+    group: places
+    tags: [places]
+  cat:
+    label: Familiar
+    group: creatures
+    lucide: cat
+  chat:
+    label: Chat
+    group: work
+  check:
+    label: Check
+    group: interface
+  chess-bishop:
+    label: Bishop
+    group: chess
+    lucide: chess-bishop
+  chess-king:
+    label: King
+    group: chess
+    lucide: chess-king
+  chess-knight:
+    label: Knight piece
+    group: chess
+    lucide: chess-knight
+  chess-pawn:
+    label: Pawn
+    group: chess
+    lucide: chess-pawn
+  chess-queen:
+    label: Queen
+    group: chess
+    lucide: chess-queen
+  chess-rook:
+    label: Rook
+    group: chess
+    lucide: chess-rook
+  chessboard:
+    label: Board
+    group: chess
+    lucide: grid-3x3
+  chevron-down:
+    label: Chevron down
+    group: interface
+    aliases: [chevron]
+    tags: [expand]
+  chevron-left:
+    label: Chevron left
+    group: interface
+    tags: [back]
+  chevron-right:
+    label: Chevron right
+    group: interface
+    tags: [next]
+  chimes:
+    label: Chimes
+    group: sound
+  choir:
+    label: Choir
+    group: sound
+  church:
+    label: Chapel
+    group: places
+    tags: [places]
+    lucide: church
+  circle:
+    label: Circle
+    group: interface
+    tags: [to do]
+  circuit-board:
+    label: Circuit
+    group: scifi
+    tags: [sci-fi and cyberpunk]
+    lucide: circuit-board
+  city:
+    label: City
+    group: places
+    lucide: building-2
+  clock:
+    label: Clock
+    group: time
+    tags: [time]
+  close:
+    label: Close
+    group: interface
+  cloud:
+    label: Cloud
+    group: weather
+  code:
+    label: Code
+    group: work
+  coffee:
+    label: Coffee
+    group: body
+  cog:
+    label: Cog
+    group: interface
+    aliases: [settings]
+    tags: [dieselpunk, settings]
+  coin:
+    label: Coin
+    group: fantasy
+    lucide: coins
+  comet:
+    label: Comet
+    group: weather
+    lucide: sparkle
+    standIn: true
+  compass:
+    label: Compass
+    group: places
+    tags: [places]
+    lucide: compass
+  contact:
+    label: Contact card
+    group: people
+    tags: [boards and lore]
+    lucide: contact
+  copy:
+    label: Copy
+    group: interface
+  corner-0:
+    label: No rounding
+    group: interface
+  corner-12:
+    label: Large rounding
+    group: interface
+  corner-4:
+    label: Small rounding
+    group: interface
+  cpu:
+    label: Chip
+    group: scifi
+    tags: [sci-fi and cyberpunk]
+    lucide: cpu
+  crown:
+    label: Crown
+    group: characters
+    tags: [fantasy and gothic]
+  dagger:
+    label: Dagger
+    group: weapons
+    lucide: slice
+    standIn: true
+  desktop:
+    label: Desktop
+    group: devices
+  devices:
+    label: Devices
+    group: devices
+  dice:
+    label: Dice
+    group: free-time
+  document:
+    label: Document
+    group: work
+    aliases: [file-text]
+    tags: [page, writing]
+  dragon:
+    label: Dragon
+    group: creatures
+    standIn: flame
+  drama:
+    label: Theatre masks
+    group: people
+    tags: [boards and lore, masks]
+    lucide: drama
+  drop:
+    label: Drop
+    group: weather
+  dumbbell:
+    label: Dumbbell
+    group: body
+    aliases: [exercise]
+    tags: [fitness]
+  earth:
+    label: Earth
+    group: places
+    tags: [places]
+    lucide: earth
+  edit:
+    label: Edit
+    group: interface
+  every:
+    label: Repeat
+    group: interface
+    tags: [every]
+  export:
+    label: Export
+    group: interface
+  external:
+    label: External link
+    group: interface
+    tags: [open]
+  eye:
+    label: Eye
+    group: body
+    aliases: [eyes]
+    tags: [eldritch, eye break]
+  factory:
+    label: Factory
+    group: industry
+    tags: [dieselpunk]
+    lucide: factory
+  family-tree:
+    label: Family tree
+    group: charts
+    lucide: network
+  fence:
+    label: Fence
+    group: industry
+    tags: [western]
+    lucide: fence
+  film:
+    label: Film
+    group: free-time
+    tags: [video]
+  fingerprint:
+    label: Fingerprint
+    group: body
+    tags: [boards and lore]
+  flame:
+    label: Flame
+    group: fantasy
+    tags: [fantasy and gothic]
+    lucide: flame
+  fleur-de-lis:
+    label: Fleur-de-lis
+    group: fantasy
+    tags: [fantasy and gothic]
+  flower:
+    label: Flower
+    group: nature
+    tags: [romance]
+  fog:
+    label: Fog
+    group: weather
+  fuel:
+    label: Fuel can
+    group: industry
+    tags: [dieselpunk]
+    lucide: fuel
+  fullscreen:
+    label: Full screen
+    group: interface
+  gamepad:
+    label: Gamepad
+    group: free-time
+    tags: [gaming]
+  gauge:
+    label: Gauge
+    group: industry
+    tags: [dieselpunk]
+    lucide: gauge
+  gem:
+    label: Crystal
+    group: fantasy
+    tags: [fantasy and gothic, gem]
+    lucide: gem
+  ghost:
+    label: Ghost
+    group: creatures
+    tags: [fantasy and gothic]
+  gift:
+    label: Gift
+    group: things
+  git-fork:
+    label: Fork
+    group: charts
+    tags: [trees and links]
+    lucide: git-fork
+  globe:
+    label: Globe
+    group: work
+    aliases: [desk-globe]
+    tags: [places, web]
+  gothic-arch:
+    label: Gothic arch
+    group: places
+    tags: [places]
+  graduation:
+    label: Graduation cap
+    group: work
+    tags: [learning]
+  gun:
+    label: Pistol
+    group: weapons
+    lucide: crosshair
+    standIn: true
+  halberd:
+    label: Halberd
+    group: weapons
+    standIn: pickaxe
+  heart:
+    label: Heart
+    group: body
+    tags: [romance]
+  heart-handshake:
+    label: Bond
+    group: people
+    tags: [trees and links]
+    lucide: heart-handshake
+  helm:
+    label: Helm
+    group: characters
+    lucide: shield-half
+    standIn: true
+  history:
+    label: History
+    group: time
+    tags: [time]
+    lucide: history
+  home:
+    label: Home
+    group: people
+    aliases: [house]
+    tags: [cottage]
+  hood:
+    label: Rogue
+    group: characters
+    lucide: user-round
+    standIn: true
+  hourglass:
+    label: Hourglass
+    group: fantasy
+    tags: [time]
+    lucide: hourglass
+  inhale:
+    label: Breathe in
+    group: body
+  kanban:
+    label: Columns
+    group: writing
+    tags: [boards and lore]
+    lucide: kanban
+  key:
+    label: Key
+    group: fantasy
+    tags: [fantasy and gothic]
+    lucide: key
+  keyboard:
+    label: Typewriter keys
+    group: devices
+    tags: [noir]
+    lucide: keyboard
+  knight:
+    label: Knight
+    group: characters
+    standIn: swords
+  labyrinth:
+    label: Labyrinth
+    group: places
+    tags: [places]
+  lamp-desk:
+    label: Desk lamp
+    group: industry
+    tags: [noir]
+    lucide: lamp-desk
+  landmark:
+    label: Landmark
+    group: places
+    aliases: [public-domain]
+    tags: [places]
+    lucide: landmark
+  laptop:
+    label: Laptop
+    group: devices
+  lark:
+    label: Skylark
+    group: sound
+  layout-dashboard:
+    label: Dashboard
+    group: writing
+    tags: [writing]
+    lucide: layout-dashboard
+  layout-grid:
+    label: Grid
+    group: writing
+    tags: [boards and lore]
+    lucide: layout-grid
+  leaf:
+    label: Leaf
+    group: nature
+  letter:
+    label: Letter
+    group: writing
+    aliases: [mail]
+    tags: [writing]
+    lucide: mail
+  library:
+    label: Library
+    group: writing
+    tags: [writing]
+    lucide: library
+  lighthouse:
+    label: Lighthouse
+    group: places
+    lucide: tower-control
+    standIn: true
+  list:
+    label: List
+    group: interface
+  lock:
+    label: Lock
+    group: interface
+    aliases: [padlock]
+    tags: [locked]
+  logo-loadout:
+    label: Loadout
+    group: brand
+    fixed: true
+  logo-monitor:
+    label: Monitor
+    group: brand
+    fixed: true
+  logo-warden:
+    label: Warden
+    group: brand
+    fixed: true
+  map:
+    label: Map
+    group: places
+    tags: [places]
+    lucide: map
+  map-pin:
+    label: Map pin
+    group: places
+    aliases: [location, location-pin]
+    tags: [location, pin, places]
+  map-pinned:
+    label: Pinned map
+    group: places
+    tags: [places]
+    lucide: map-pinned
+  mask:
+    label: Mask
+    group: people
+    standIn: drama
+  maximize:
+    label: Maximise
+    group: interface
+  meal:
+    label: Knife and fork
+    group: body
+    aliases: [utensils]
+    tags: [food]
+  milestone:
+    label: Milestone
+    group: charts
+    tags: [time]
+    lucide: milestone
+  minus:
+    label: Minus
+    group: interface
+    tags: [fewer]
+  mobile:
+    label: Mobile
+    group: devices
+  money:
+    label: Money
+    group: things
+    aliases: [coins]
+  moon:
+    label: Moon
+    group: weather
+    tags: [time]
+  moon-star:
+    label: Moon and star
+    group: weather
+    aliases: [moonstars]
+    tags: [night, time]
+  more:
+    label: More
+    group: interface
+  mountain:
+    label: Mountain
+    group: places
+    tags: [places]
+    lucide: mountain
+  move:
+    label: Move
+    group: interface
+  music:
+    label: Music
+    group: sound
+  mute:
+    label: Mute
+    group: sound
+    tags: [no sound]
+  network:
+    label: Tree chart
+    group: charts
+    tags: [trees and links]
+    lucide: network
+  newspaper:
+    label: Newspaper
+    group: industry
+    tags: [noir]
+    lucide: newspaper
+  notebook-pen:
+    label: Notebook
+    group: writing
+    tags: [writing]
+    lucide: notebook-pen
+  octopus:
+    label: Octopus
+    group: creatures
+    tags: [eldritch]
+  once:
+    label: Once
+    group: interface
+  orb:
+    label: Crystal ball
+    group: fantasy
+    lucide: circle-dot
+    standIn: true
+  orbit:
+    label: Orbit
+    group: scifi
+    tags: [sci-fi and cyberpunk]
+    lucide: orbit
+  org-chart:
+    label: Organisation chart
+    group: charts
+    lucide: building-2
+    standIn: true
+  owl:
+    label: Owl
+    group: creatures
+    standIn: bird
+  paintbrush:
+    label: Paintbrush
+    group: free-time
+    lucide: paintbrush
+  palette:
+    label: Palette
+    group: free-time
+    tags: [boards and lore, creative]
+  pause:
+    label: Pause
+    group: interface
+  pen:
+    label: Pen
+    group: work
+    tags: [writing]
+  person-female:
+    label: Woman
+    group: people
+    lucide: user-round
+    standIn: true
+  person-male:
+    label: Man
+    group: people
+    standIn: user
+  pickaxe:
+    label: Pickaxe
+    group: industry
+    tags: [western]
+    lucide: pickaxe
+  pigeon:
+    label: Wood pigeon
+    group: sound
+  pill:
+    label: Pill
+    group: body
+    tags: [health]
+  pin:
+    label: Pin
+    group: interface
+  plane:
+    label: Plane
+    group: people
+    tags: [travel]
+  planet:
+    label: Planet
+    group: weather
+  play:
+    label: Play
+    group: interface
+    tags: [start]
+  plus:
+    label: Plus
+    group: interface
+    tags: [add]
+  potion:
+    label: Potion
+    group: fantasy
+  power:
+    label: Power
+    group: interface
+  quill:
+    label: Quill
+    group: writing
+    aliases: [feather]
+    tags: [writing]
+    lucide: feather
+  radar:
+    label: Radar
+    group: scifi
+    tags: [sci-fi and cyberpunk]
+    lucide: radar
+  radiation:
+    label: Radiation
+    group: scifi
+    tags: [dieselpunk]
+    lucide: radiation
+  rain:
+    label: Rain
+    group: weather
+  raygun:
+    label: Raygun
+    group: scifi
+    standIn: bolt
+  refresh:
+    label: Refresh
+    group: interface
+  reorder:
+    label: Reorder
+    group: interface
+  reset:
+    label: Reset
+    group: interface
+  restore:
+    label: Restore
+    group: interface
+  ring:
+    label: Ring
+    group: fantasy
+    standIn: circle
+  ripple:
+    label: Ripple
+    group: sound
+  robot:
+    label: Robot
+    group: scifi
+    tags: [automaton]
+  rocket:
+    label: Rocket
+    group: scifi
+    tags: [sci-fi and cyberpunk]
+  rose:
+    label: Rose
+    group: nature
+    tags: [romance]
+    lucide: rose
+  rose-window:
+    label: Rose window
+    group: places
+    tags: [places]
+  route:
+    label: Route
+    group: charts
+    tags: [time]
+    lucide: route
+  satellite:
+    label: Satellite
+    group: scifi
+    tags: [sci-fi and cyberpunk]
+    lucide: satellite
+  schedule:
+    label: Schedule
+    group: interface
+  scroll:
+    label: Scroll
+    group: fantasy
+    tags: [writing]
+    lucide: scroll
+  scroll-text:
+    label: Written scroll
+    group: writing
+    tags: [writing]
+    lucide: scroll-text
+  search:
+    label: Magnifying glass
+    group: interface
+    tags: [noir]
+    lucide: search
+  send:
+    label: Send
+    group: interface
+  shell:
+    label: Shell
+    group: nature
+    tags: [eldritch]
+    lucide: shell
+  shield:
+    label: Shield
+    group: weapons
+    tags: [fantasy and gothic]
+  ship:
+    label: Ship
+    group: places
+    lucide: ship
+  shuffle:
+    label: Shuffle
+    group: interface
+  signpost:
+    label: Signpost
+    group: places
+    tags: [places]
+    lucide: signpost
+  skill-tree:
+    label: Skill tree
+    group: charts
+    standIn: sparkles
+  skull:
+    label: Skull
+    group: characters
+    tags: [fantasy and gothic]
+    lucide: skull
+  snake:
+    label: Serpent
+    group: creatures
+    lucide: worm
+    standIn: true
+  snooze:
+    label: Snooze
+    group: interface
+  snow:
+    label: Snow
+    group: weather
+  sound:
+    label: Sound
+    group: sound
+  sparkles:
+    label: Sparkles
+    group: free-time
+    tags: [eldritch]
+  spider:
+    label: Spider
+    group: creatures
+    lucide: bug
+    standIn: true
+  sprout:
+    label: Sprout
+    group: nature
+    tags: [trees and links]
+    lucide: sprout
+  squiggle:
+    label: Squiggle
+    group: sound
+    tags: [squish]
+  staff:
+    label: Staff
+    group: fantasy
+    standIn: wand
+  star:
+    label: Star
+    group: weather
+    tags: [pixel star, sheriff star, western]
+    lucide: star
+  starship:
+    label: Starship
+    group: scifi
+    lucide: navigation
+    standIn: true
+  sticky-note:
+    label: Sticky note
+    group: writing
+    tags: [boards and lore]
+    lucide: sticky-note
+  stop:
+    label: Stop
+    group: interface
+  storm:
+    label: Storm
+    group: weather
+  sun:
+    label: Sun
+    group: weather
+    tags: [time]
+  sunrise:
+    label: Sunrise
+    group: weather
+  sunset:
+    label: Sunset
+    group: weather
+    tags: [western]
+  sword:
+    label: Sword
+    group: weapons
+    tags: [fantasy and gothic]
+  swords:
+    label: Crossed swords
+    group: fantasy
+    tags: [fantasy and gothic]
+    lucide: swords
+  tablet:
+    label: Tablet
+    group: devices
+  tag:
+    label: Tag
+    group: things
+  tech-tree:
+    label: Tech tree
+    group: charts
+    standIn: cpu
+  telescope:
+    label: Telescope
+    group: scifi
+    tags: [sci-fi and cyberpunk]
+    lucide: telescope
+  tent:
+    label: Camp
+    group: places
+    tags: [places, tent]
+    lucide: tent
+  terminal:
+    label: Terminal
+    group: devices
+    tags: [sci-fi and cyberpunk]
+    lucide: terminal
+  tower:
+    label: Tower
+    group: places
+    standIn: landmark
+  train-front:
+    label: Steam train
+    group: industry
+    tags: [western]
+    lucide: train-front
+  trash:
+    label: Trash
+    group: interface
+    tags: [delete]
+  tree:
+    label: Tree
+    group: nature
+    aliases: [tree-deciduous]
+    tags: [forest, trees and links]
+    lucide: tree-deciduous
+  tree-pine:
+    label: Pine
+    group: nature
+    tags: [trees and links]
+    lucide: tree-pine
+  trident:
+    label: Trident
+    group: weapons
+    standIn: anchor
+  trophy:
+    label: Trophy
+    group: free-time
+  truck:
+    label: Truck
+    group: industry
+    tags: [dieselpunk]
+    lucide: truck
+  tv:
+    label: TV
+    group: devices
+  ufo:
+    label: UFO
+    group: scifi
+  user:
+    label: Person
+    group: people
+    aliases: [person]
+  users:
+    label: People
+    group: people
+    aliases: [people]
+    tags: [boards and lore]
+  venetian-mask:
+    label: Masquerade mask
+    group: people
+    tags: [boards and lore]
+    lucide: venetian-mask
+  wand:
+    label: Wand
+    group: fantasy
+    aliases: [wand-sparkles]
+    tags: [fantasy and gothic, magic]
+  warhammer:
+    label: War pick
+    group: weapons
+    lucide: hammer
+    standIn: true
+  warning:
+    label: Warning
+    group: interface
+  water:
+    label: Water
+    group: body
+  waves:
+    label: Waves
+    group: weather
+    aliases: [wave]
+    tags: [places]
+  weather:
+    label: Weather
+    group: weather
+  witch:
+    label: Witch
+    group: characters
+    standIn: wand
+  wizard:
+    label: Wizard
+    group: characters
+    standIn: wand
+  wolf:
+    label: Wolf
+    group: creatures
+    lucide: dog
+    standIn: true
+  workflow:
+    label: Flow chart
+    group: charts
+    tags: [trees and links]
+    lucide: workflow
+  wrench:
+    label: Wrench
+    group: industry
+    tags: [dieselpunk, tools]
