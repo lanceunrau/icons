@@ -66,6 +66,7 @@ export function SizeColour({ view, onChange }: Props) {
 					max={SIZE_MAX}
 					step={2}
 					value={view.size}
+					style={{ "--fill": `${((view.size - SIZE_MIN) / (SIZE_MAX - SIZE_MIN)) * 100}%` } as React.CSSProperties}
 					onChange={(e) => onChange({ size: Number(e.target.value) })}
 				/>
 				<output>{view.size}px</output>

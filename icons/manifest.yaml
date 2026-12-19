@@ -381,6 +381,10 @@ icons:
     group: body
     aliases: [exercise]
     tags: [fitness]
+  dwarf:
+    label: Dwarf
+    group: characters
+    tags: [fantasy, race]
   earth:
     label: Earth
     group: places
@@ -389,6 +393,10 @@ icons:
   edit:
     label: Edit
     group: interface
+  elf:
+    label: Elf
+    group: characters
+    tags: [fantasy, race]
   every:
     label: Repeat
     group: interface
@@ -410,6 +418,10 @@ icons:
     group: industry
     tags: [dieselpunk]
     lucide: factory
+  fairy:
+    label: Fairy
+    group: characters
+    tags: [fantasy, race]
   family-tree:
     label: Family tree
     group: charts
@@ -482,6 +494,10 @@ icons:
     group: work
     aliases: [desk-globe]
     tags: [places, web]
+  goblin:
+    label: Goblin
+    group: characters
+    tags: [fantasy, race]
   gothic-arch:
     label: Gothic arch
     group: places
@@ -499,6 +515,10 @@ icons:
     label: Halberd
     group: weapons
     standIn: pickaxe
+  halfling:
+    label: Halfling
+    group: characters
+    tags: [fantasy, race]
   heart:
     label: Heart
     group: body
@@ -554,7 +574,7 @@ icons:
   knight:
     label: Knight
     group: characters
-    standIn: swords
+    tags: [fantasy]
   labyrinth:
     label: Labyrinth
     group: places
@@ -727,6 +747,10 @@ icons:
     group: scifi
     tags: [sci-fi and cyberpunk]
     lucide: orbit
+  orc:
+    label: Orc
+    group: characters
+    tags: [fantasy, race]
   org-chart:
     label: Organisation chart
     group: charts
@@ -1022,11 +1046,11 @@ icons:
     label: Tower
     group: places
     standIn: landmark
-  train-front:
+  train:
     label: Steam train
     group: industry
-    tags: [western]
-    lucide: train-front
+    aliases: [train-front]
+    tags: [western, locomotive]
   trash:
     label: Trash
     group: interface
@@ -1046,6 +1070,10 @@ icons:
     label: Trident
     group: weapons
     standIn: anchor
+  troll:
+    label: Troll
+    group: characters
+    tags: [fantasy, race]
   trophy:
     label: Trophy
     group: free-time
@@ -1101,11 +1129,11 @@ icons:
   witch:
     label: Witch
     group: characters
-    standIn: wand
+    tags: [fantasy]
   wizard:
     label: Wizard
     group: characters
-    standIn: wand
+    tags: [fantasy]
   wolf:
     label: Wolf
     group: creatures

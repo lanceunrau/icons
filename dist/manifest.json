@@ -1297,6 +1297,22 @@
 				"weird": true
 			}
 		},
+		"dwarf": {
+			"label": "Dwarf",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy",
+				"race"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"classic": false,
+				"pixel": true,
+				"weird": true
+			}
+		},
 		"earth": {
 			"label": "Earth",
 			"group": "places",
@@ -1318,6 +1334,22 @@
 			"group": "interface",
 			"aliases": [],
 			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"classic": false,
+				"pixel": true,
+				"weird": true
+			}
+		},
+		"elf": {
+			"label": "Elf",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy",
+				"race"
+			],
 			"source": "own",
 			"themes": {
 				"modern": true,
@@ -1402,6 +1434,22 @@
 				"weird": true
 			},
 			"lucide": "factory"
+		},
+		"fairy": {
+			"label": "Fairy",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy",
+				"race"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"classic": false,
+				"pixel": true,
+				"weird": true
+			}
 		},
 		"family-tree": {
 			"label": "Family tree",
@@ -1661,6 +1709,22 @@
 				"weird": true
 			}
 		},
+		"goblin": {
+			"label": "Goblin",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy",
+				"race"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"classic": false,
+				"pixel": true,
+				"weird": true
+			}
+		},
 		"gothic-arch": {
 			"label": "Gothic arch",
 			"group": "places",
@@ -1719,6 +1783,22 @@
 				"weird": true
 			},
 			"standIn": "pickaxe"
+		},
+		"halfling": {
+			"label": "Halfling",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy",
+				"race"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"classic": false,
+				"pixel": true,
+				"weird": true
+			}
 		},
 		"heart": {
 			"label": "Heart",
@@ -1895,15 +1975,16 @@
 			"label": "Knight",
 			"group": "characters",
 			"aliases": [],
-			"tags": [],
-			"source": "lucide",
+			"tags": [
+				"fantasy"
+			],
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "swords"
+			}
 		},
 		"labyrinth": {
 			"label": "Labyrinth",
@@ -2510,6 +2591,22 @@
 				"weird": true
 			},
 			"lucide": "orbit"
+		},
+		"orc": {
+			"label": "Orc",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy",
+				"race"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"classic": false,
+				"pixel": true,
+				"weird": true
+			}
 		},
 		"org-chart": {
 			"label": "Organisation chart",
@@ -3576,21 +3673,23 @@
 			},
 			"standIn": "landmark"
 		},
-		"train-front": {
+		"train": {
 			"label": "Steam train",
 			"group": "industry",
-			"aliases": [],
-			"tags": [
-				"western"
+			"aliases": [
+				"train-front"
 			],
-			"source": "lucide",
+			"tags": [
+				"western",
+				"locomotive"
+			],
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "train-front"
+			}
 		},
 		"trash": {
 			"label": "Trash",
@@ -3655,6 +3754,22 @@
 				"weird": true
 			},
 			"standIn": "anchor"
+		},
+		"troll": {
+			"label": "Troll",
+			"group": "characters",
+			"aliases": [],
+			"tags": [
+				"fantasy",
+				"race"
+			],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"classic": false,
+				"pixel": true,
+				"weird": true
+			}
 		},
 		"trophy": {
 			"label": "Trophy",
@@ -3852,29 +3967,31 @@
 			"label": "Witch",
 			"group": "characters",
 			"aliases": [],
-			"tags": [],
+			"tags": [
+				"fantasy"
+			],
 			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "wand"
+			}
 		},
 		"wizard": {
 			"label": "Wizard",
 			"group": "characters",
 			"aliases": [],
-			"tags": [],
+			"tags": [
+				"fantasy"
+			],
 			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "wand"
+			}
 		},
 		"wolf": {
 			"label": "Wolf",
@@ -3943,6 +4060,7 @@
 		"person": "user",
 		"public-domain": "landmark",
 		"settings": "cog",
+		"train-front": "train",
 		"tree-deciduous": "tree",
 		"utensils": "meal",
 		"wand-sparkles": "wand",
