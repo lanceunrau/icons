@@ -18,9 +18,11 @@ export interface ViewSettings {
 	theme: ThemeId;
 	size: number;
 	color: string;
+	/** Show each tile's name under its icon */
+	labels: boolean;
 }
 
-export const DEFAULT_VIEW: ViewSettings = { theme: "modern", size: 32, color: "" };
+export const DEFAULT_VIEW: ViewSettings = { theme: "modern", size: 32, color: "", labels: true };
 export const SIZE_MIN = 12;
 export const SIZE_MAX = 96;
 
@@ -33,6 +35,7 @@ export function readView(params: Params): ViewSettings {
 		theme: normaliseTheme(params.get("theme")) ?? DEFAULT_VIEW.theme,
 		size: Number.isFinite(size) && size >= SIZE_MIN && size <= SIZE_MAX ? Math.round(size) : DEFAULT_VIEW.size,
 		color: /^#[0-9a-f]{6}$/i.test(color) ? color : "",
+		labels: params.get("labels") !== "off",
 	};
 }
 
@@ -42,6 +45,7 @@ export function viewQuery(view: ViewSettings, extra: Record<string, string> = {}
 	if (view.theme !== DEFAULT_VIEW.theme) q.set("theme", view.theme);
 	if (view.size !== DEFAULT_VIEW.size) q.set("size", String(view.size));
 	if (view.color) q.set("color", view.color);
+	if (!view.labels) q.set("labels", "off");
 	for (const [k, v] of Object.entries(extra)) if (v) q.set(k, v);
 	const s = q.toString();
 	return s ? `?${s}` : "";

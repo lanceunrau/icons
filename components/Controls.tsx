@@ -71,6 +71,16 @@ export function SizeColour({ view, onChange }: Props) {
 				/>
 				<output>{view.size}px</output>
 			</label>
+			<label className="toggle">
+				<input
+					type="checkbox"
+					role="switch"
+					checked={view.labels}
+					onChange={(e) => onChange({ labels: e.target.checked })}
+				/>
+				<span className="toggle-track" aria-hidden="true" />
+				<span>Labels</span>
+			</label>
 			<div className="colour">
 				<span>Colour</span>
 				<SwatchPicker selected={view.color} label="Icon colour" onPick={(hex) => onChange({ color: hex })} />

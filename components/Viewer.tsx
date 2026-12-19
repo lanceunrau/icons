@@ -123,7 +123,13 @@ export function Viewer() {
 						<h2 id={`group-${s.id}`}>
 							{s.label} <span className="group-count">{s.names.length}</span>
 						</h2>
-						<ul className="grid" style={{ color: view.color || undefined, ["--tile" as string]: `${Math.max(96, view.size + 48)}px` }}>
+						<ul
+							className={view.labels ? "grid" : "grid compact"}
+							style={{
+								color: view.color || undefined,
+								["--tile" as string]: `${view.labels ? Math.max(96, view.size + 48) : Math.max(52, view.size + 26)}px`,
+							}}
+						>
 							{s.names.map((name) => {
 								const e = manifest.icons[name];
 								return (
@@ -133,10 +139,11 @@ export function Viewer() {
 											scroll={false}
 											className={name === selected ? "tile on" : "tile"}
 											title={e.label}
+											aria-label={view.labels ? undefined : name}
 											aria-current={name === selected ? "true" : undefined}
 										>
 											<Icon name={name} theme={view.theme} size={view.size} />
-											<span className="tile-name">{name}</span>
+											{view.labels && <span className="tile-name">{name}</span>}
 											<Marks marks={marksFor(e, view.theme)} />
 										</Link>
 									</li>
