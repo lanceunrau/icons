@@ -9,7 +9,7 @@ export function Footer() {
 		<footer className="site-footer">
 			<h2>Other icon libraries</h2>
 			<p className="footer-lead">
-				For reference only: nothing here is copied into this library except Lucide. &ldquo;Open&rdquo; means free to use in commercial
+				For reference only: nothing here is copied into this library. &ldquo;Open&rdquo; means free to use in commercial
 				projects and to modify. Licences checked December 2026; read each one before you use it.
 			</p>
 			<table className="references">
@@ -40,7 +40,7 @@ export function Footer() {
 				</tbody>
 			</table>
 			<p className="footer-small">
-				Icons drawn for Warden, Loadout, Monitor and Quire. Modern drawings marked L are from Lucide (ISC).{" "}
+				Icons drawn for Warden, Loadout, Monitor and Quire.{" "}
 				<a href="https://github.com/lanceunrau/icons">Source on GitHub</a>.
 			</p>
 		</footer>

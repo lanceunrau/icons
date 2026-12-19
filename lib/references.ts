@@ -1,8 +1,7 @@
 // ============================================================================
 //  Other icon libraries, for the footer's reference section
 // ----------------------------------------------------------------------------
-//  Links only: nothing from these sets is copied into this library except
-//  Lucide (see icons/LICENSE-lucide.txt). Licences checked December 2026
+//  Links only: nothing from these sets is copied into this library. Licences checked December 2026
 //  against each project's site and its npm package. Re-check before relying
 //  on one; licences change (Remix Icon changed its own in 2026).
 // ============================================================================
@@ -20,7 +19,7 @@ export interface Reference {
 
 // ---- Open source, permissive: commercial use and changes allowed ----
 export const REFERENCES: Reference[] = [
-	{ name: "Lucide", url: "https://lucide.dev", licence: "ISC", commercial: true, modify: true, note: "Keep the licence notice. Used here for some Modern drawings." },
+	{ name: "Lucide", url: "https://lucide.dev", licence: "ISC", commercial: true, modify: true, note: "Keep the licence notice. Modern started from it; every icon is now our own drawing." },
 	{ name: "Feather", url: "https://feathericons.com", licence: "MIT", commercial: true, modify: true, note: "The set Lucide grew from. Keep the licence notice." },
 	{ name: "Heroicons", url: "https://heroicons.com", licence: "MIT", commercial: true, modify: true, note: "From the Tailwind CSS team." },
 	{ name: "Phosphor", url: "https://phosphoricons.com", licence: "MIT", commercial: true, modify: true, note: "Several weights, from thin to duotone." },

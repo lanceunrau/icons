@@ -245,8 +245,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "orbit"
+			}
 		},
 		"atom": {
 			"label": "Atom",
@@ -346,8 +345,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "moon"
+			}
 		},
 		"bell": {
 			"label": "Bell",
@@ -611,15 +609,13 @@
 			"group": "fantasy",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": true,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "flame-kindling",
-			"standIn": true
+			}
 		},
 		"cart": {
 			"label": "Cart",
@@ -1013,15 +1009,13 @@
 			"group": "weather",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "sparkle",
-			"standIn": true
+			}
 		},
 		"compass": {
 			"label": "Compass",
@@ -1140,15 +1134,13 @@
 			"group": "weapons",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "slice",
-			"standIn": true
+			}
 		},
 		"desktop": {
 			"label": "Desktop",
@@ -1218,8 +1210,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "flame"
+			}
 		},
 		"drama": {
 			"label": "Theatre masks",
@@ -1721,15 +1712,13 @@
 			"group": "weapons",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "crosshair",
-			"standIn": true
+			}
 		},
 		"halberd": {
 			"label": "Halberd",
@@ -1742,8 +1731,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "pickaxe"
+			}
 		},
 		"halfling": {
 			"label": "Halfling",
@@ -1796,15 +1784,13 @@
 			"group": "characters",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "shield-half",
-			"standIn": true
+			}
 		},
 		"history": {
 			"label": "History",
@@ -1843,15 +1829,13 @@
 			"group": "characters",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "user-round",
-			"standIn": true
+			}
 		},
 		"hourglass": {
 			"label": "Hourglass",
@@ -2094,15 +2078,13 @@
 			"group": "places",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "tower-control",
-			"standIn": true
+			}
 		},
 		"list": {
 			"label": "List",
@@ -2237,8 +2219,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "drama"
+			}
 		},
 		"maximize": {
 			"label": "Maximise",
@@ -2508,15 +2489,13 @@
 			"group": "fantasy",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "circle-dot",
-			"standIn": true
+			}
 		},
 		"orbit": {
 			"label": "Orbit",
@@ -2554,15 +2533,13 @@
 			"group": "charts",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "building-2",
-			"standIn": true
+			}
 		},
 		"owl": {
 			"label": "Owl",
@@ -2575,8 +2552,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "bird"
+			}
 		},
 		"paintbrush": {
 			"label": "Paintbrush",
@@ -2640,15 +2616,13 @@
 			"group": "people",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "user-round",
-			"standIn": true
+			}
 		},
 		"person-male": {
 			"label": "Man",
@@ -2661,8 +2635,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "user"
+			}
 		},
 		"pickaxe": {
 			"label": "Pickaxe",
@@ -2875,8 +2848,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "bolt"
+			}
 		},
 		"refresh": {
 			"label": "Refresh",
@@ -2941,8 +2913,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "circle"
+			}
 		},
 		"ripple": {
 			"label": "Ripple",
@@ -3200,8 +3171,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "sparkles"
+			}
 		},
 		"skull": {
 			"label": "Skull",
@@ -3223,15 +3193,13 @@
 			"group": "creatures",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "worm",
-			"standIn": true
+			}
 		},
 		"snooze": {
 			"label": "Snooze",
@@ -3292,15 +3260,13 @@
 			"group": "creatures",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "bug",
-			"standIn": true
+			}
 		},
 		"sprout": {
 			"label": "Sprout",
@@ -3343,8 +3309,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "wand"
+			}
 		},
 		"star": {
 			"label": "Star",
@@ -3368,15 +3333,13 @@
 			"group": "scifi",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "navigation",
-			"standIn": true
+			}
 		},
 		"sticky-note": {
 			"label": "Sticky note",
@@ -3529,8 +3492,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "cpu"
+			}
 		},
 		"telescope": {
 			"label": "Telescope",
@@ -3589,8 +3551,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "landmark"
+			}
 		},
 		"train": {
 			"label": "Steam train",
@@ -3669,8 +3630,7 @@
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"standIn": "anchor"
+			}
 		},
 		"troll": {
 			"label": "Troll",
@@ -3812,15 +3772,13 @@
 			"group": "weapons",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "hammer",
-			"standIn": true
+			}
 		},
 		"warning": {
 			"label": "Warning",
@@ -3913,15 +3871,13 @@
 			"group": "creatures",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "dog",
-			"standIn": true
+			}
 		},
 		"workflow": {
 			"label": "Flow chart",

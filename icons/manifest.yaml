@@ -90,7 +90,6 @@ icons:
   astronaut:
     label: Astronaut
     group: scifi
-    standIn: orbit
   atom:
     label: Atom
     group: scifi
@@ -116,7 +115,6 @@ icons:
   bat:
     label: Bat
     group: creatures
-    standIn: moon
   bell:
     label: Bell
     group: sound
@@ -186,8 +184,6 @@ icons:
   candle:
     label: Candle
     group: fantasy
-    lucide: flame-kindling
-    standIn: true
   cart:
     label: Cart
     group: things
@@ -286,8 +282,6 @@ icons:
   comet:
     label: Comet
     group: weather
-    lucide: sparkle
-    standIn: true
   compass:
     label: Compass
     group: places
@@ -319,8 +313,6 @@ icons:
   dagger:
     label: Dagger
     group: weapons
-    lucide: slice
-    standIn: true
   desktop:
     label: Desktop
     group: devices
@@ -338,7 +330,6 @@ icons:
   dragon:
     label: Dragon
     group: creatures
-    standIn: flame
   drama:
     label: Theatre masks
     group: people
@@ -470,12 +461,9 @@ icons:
   gun:
     label: Pistol
     group: weapons
-    lucide: crosshair
-    standIn: true
   halberd:
     label: Halberd
     group: weapons
-    standIn: pickaxe
   halfling:
     label: Halfling
     group: characters
@@ -491,8 +479,6 @@ icons:
   helm:
     label: Helm
     group: characters
-    lucide: shield-half
-    standIn: true
   history:
     label: History
     group: time
@@ -505,8 +491,6 @@ icons:
   hood:
     label: Rogue
     group: characters
-    lucide: user-round
-    standIn: true
   hourglass:
     label: Hourglass
     group: fantasy
@@ -572,8 +556,6 @@ icons:
   lighthouse:
     label: Lighthouse
     group: places
-    lucide: tower-control
-    standIn: true
   list:
     label: List
     group: interface
@@ -610,7 +592,6 @@ icons:
   mask:
     label: Mask
     group: people
-    standIn: drama
   maximize:
     label: Maximise
     group: interface
@@ -682,8 +663,6 @@ icons:
   orb:
     label: Crystal ball
     group: fantasy
-    lucide: circle-dot
-    standIn: true
   orbit:
     label: Orbit
     group: scifi
@@ -695,12 +674,9 @@ icons:
   org-chart:
     label: Organisation chart
     group: charts
-    lucide: building-2
-    standIn: true
   owl:
     label: Owl
     group: creatures
-    standIn: bird
   paintbrush:
     label: Paintbrush
     group: free-time
@@ -718,12 +694,9 @@ icons:
   person-female:
     label: Woman
     group: people
-    lucide: user-round
-    standIn: true
   person-male:
     label: Man
     group: people
-    standIn: user
   pickaxe:
     label: Pickaxe
     group: industry
@@ -778,7 +751,6 @@ icons:
   raygun:
     label: Raygun
     group: scifi
-    standIn: bolt
   refresh:
     label: Refresh
     group: interface
@@ -794,7 +766,6 @@ icons:
   ring:
     label: Ring
     group: fantasy
-    standIn: circle
   ripple:
     label: Ripple
     group: sound
@@ -861,7 +832,6 @@ icons:
   skill-tree:
     label: Skill tree
     group: charts
-    standIn: sparkles
   skull:
     label: Skull
     group: characters
@@ -869,8 +839,6 @@ icons:
   snake:
     label: Serpent
     group: creatures
-    lucide: worm
-    standIn: true
   snooze:
     label: Snooze
     group: interface
@@ -887,8 +855,6 @@ icons:
   spider:
     label: Spider
     group: creatures
-    lucide: bug
-    standIn: true
   sprout:
     label: Sprout
     group: nature
@@ -900,7 +866,6 @@ icons:
   staff:
     label: Staff
     group: fantasy
-    standIn: wand
   star:
     label: Star
     group: weather
@@ -908,8 +873,6 @@ icons:
   starship:
     label: Starship
     group: scifi
-    lucide: navigation
-    standIn: true
   sticky-note:
     label: Sticky note
     group: writing
@@ -948,7 +911,6 @@ icons:
   tech-tree:
     label: Tech tree
     group: charts
-    standIn: cpu
   telescope:
     label: Telescope
     group: scifi
@@ -964,7 +926,6 @@ icons:
   tower:
     label: Tower
     group: places
-    standIn: landmark
   train:
     label: Steam train
     group: industry
@@ -986,7 +947,6 @@ icons:
   trident:
     label: Trident
     group: weapons
-    standIn: anchor
   troll:
     label: Troll
     group: characters
@@ -1025,8 +985,6 @@ icons:
   warhammer:
     label: War pick
     group: weapons
-    lucide: hammer
-    standIn: true
   warning:
     label: Warning
     group: interface
@@ -1052,8 +1010,6 @@ icons:
   wolf:
     label: Wolf
     group: creatures
-    lucide: dog
-    standIn: true
   workflow:
     label: Flow chart
     group: charts

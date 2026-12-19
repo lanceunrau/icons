@@ -137,23 +137,20 @@ Add a file with the same name to that theme's folder:
 - Weird: `icons/weird/<name>.svg`, 24×24, a solid silhouette in `currentColor`
   with details cut out as holes (wind holes the opposite way, so they show
   under the nonzero fill rule). Keep cut-outs at least 1.5 units wide so they
-  read at 16px. The first set was traced from the Modern shapes and roughened;
-  a traced file whose Modern shape came from Lucide keeps a Lucide note at the
-  top. Hand-drawn replacements are welcome: drop the note when nothing of the
-  Lucide shape is left.
+  read at 16px. Most were traced from the Modern shapes and roughened;
+  hand-drawn replacements are welcome.
 - Pixel: `icons/pixel/<name>.txt`, 12 rows of 12 characters, `#` for a filled
   pixel and `.` for empty. Each pixel is drawn 2×2 on the 24 grid, flat, one
   colour, with a 1-pixel outline style like the rest of the set.
 
 The manifest needs no change: which themes draw an icon is read from the files.
 
-### Replace a Lucide copy or a stand-in
+### Lucide
 
-About 100 Modern drawings are copies of Lucide icons (the viewer marks them
-**L**), and some are **stand-ins** that show a different thing (`bat` shows a
-moon). To make one yours, overwrite `icons/modern/<name>.svg` with your drawing
-(delete the Lucide comment at its top) and remove `lucide:` and `standIn:` from
-its manifest entry. The viewer's filter lists every one left.
+Every Modern icon is now our own drawing: none are copied from Lucide and none
+are stand-ins. The build still supports both (a Lucide note in the file plus a
+`lucide:` field, or `standIn:`), and `icons/LICENSE-lucide.txt` stays, in case
+a Lucide shape is ever copied in again.
 
 ### Rename an icon
 

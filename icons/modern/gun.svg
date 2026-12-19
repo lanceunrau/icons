@@ -1,8 +1,5 @@
-<!-- Shape from Lucide 1.88.0 ("crosshair"), ISC licence: see icons/LICENSE-lucide.txt -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-	<circle cx="12" cy="12" r="10"/>
-	<line x1="22" x2="18" y1="12" y2="12"/>
-	<line x1="6" x2="2" y1="12" y2="12"/>
-	<line x1="12" x2="12" y1="6" y2="2"/>
-	<line x1="12" x2="12" y1="22" y2="18"/>
+	<path d="M21 6.5H7a2 2 0 0 0-2 2V10l-2.5 9.5h4L8.5 13H12l1-3h8Z"/>
+	<path d="M9 13c0 1.2.8 2 2 2"/>
+	<path d="M7 6.5 6 4.5"/>
 </svg>
