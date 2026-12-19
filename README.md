@@ -46,7 +46,7 @@ Sprites hold canonical names only, so resolve aliases with the manifest first.
 ### The package (TypeScript, no dependencies)
 
 ```sh
-npm i github:lanceunrau/icons#v0.1.0   # a tag, or #master
+npm i github:lanceunrau/icons#master   # or a release tag such as #v0.1.0, once tagged
 ```
 
 ```ts
