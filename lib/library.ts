@@ -20,9 +20,11 @@ export interface ViewSettings {
 	color: string;
 	/** Show each tile's name under its icon */
 	labels: boolean;
+	/** Split the grid into one section per group */
+	groups: boolean;
 }
 
-export const DEFAULT_VIEW: ViewSettings = { theme: "modern", size: 32, color: "", labels: true };
+export const DEFAULT_VIEW: ViewSettings = { theme: "modern", size: 32, color: "", labels: true, groups: true };
 export const SIZE_MIN = 12;
 export const SIZE_MAX = 96;
 
@@ -36,6 +38,7 @@ export function readView(params: Params): ViewSettings {
 		size: Number.isFinite(size) && size >= SIZE_MIN && size <= SIZE_MAX ? Math.round(size) : DEFAULT_VIEW.size,
 		color: /^#[0-9a-f]{6}$/i.test(color) ? color : "",
 		labels: params.get("labels") !== "off",
+		groups: params.get("groups") !== "off",
 	};
 }
 
@@ -46,6 +49,7 @@ export function viewQuery(view: ViewSettings, extra: Record<string, string> = {}
 	if (view.size !== DEFAULT_VIEW.size) q.set("size", String(view.size));
 	if (view.color) q.set("color", view.color);
 	if (!view.labels) q.set("labels", "off");
+	if (!view.groups) q.set("groups", "off");
 	for (const [k, v] of Object.entries(extra)) if (v) q.set(k, v);
 	const s = q.toString();
 	return s ? `?${s}` : "";

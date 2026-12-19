@@ -60,13 +60,17 @@ export function Viewer() {
 		});
 	}, [q, group, filter, view.theme]);
 
-	// ---- One section per group, in the manifest's group order ----
+	// ---- One section per group, in the manifest's group order (or one untitled section) ----
 	const sections = useMemo(
 		() =>
-			manifest.groups
-				.map((g) => ({ ...g, names: shown.filter((n) => manifest.icons[n].group === g.id) }))
-				.filter((g) => g.names.length > 0),
-		[shown],
+			view.groups
+				? manifest.groups
+						.map((g) => ({ ...g, names: shown.filter((n) => manifest.icons[n].group === g.id) }))
+						.filter((g) => g.names.length > 0)
+				: shown.length
+					? [{ id: "all", label: "", names: shown }]
+					: [],
+		[shown, view.groups],
 	);
 
 	return (
@@ -110,10 +114,12 @@ export function Viewer() {
 				{/* ---- Sections ---- */}
 				{sections.length === 0 && <p className="empty">No icons match.</p>}
 				{sections.map((s) => (
-					<section key={s.id} className="group-section" aria-labelledby={`group-${s.id}`}>
-						<h2 id={`group-${s.id}`}>
-							{s.label} <span className="group-count">{s.names.length}</span>
-						</h2>
+					<section key={s.id} className="group-section" aria-labelledby={s.label ? `group-${s.id}` : undefined}>
+						{s.label && (
+							<h2 id={`group-${s.id}`}>
+								{s.label} <span className="group-count">{s.names.length}</span>
+							</h2>
+						)}
 						<ul
 							className={view.labels ? "grid" : "grid compact"}
 							style={{

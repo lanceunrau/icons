@@ -77,7 +77,6 @@ icons:
     label: Anchor
     group: places
     tags: [places]
-    lucide: anchor
   apps:
     label: Apps
     group: interface
@@ -96,29 +95,24 @@ icons:
     label: Atom
     group: scifi
     tags: [sci-fi and cyberpunk]
-    lucide: atom
   axe:
     label: Battle axe
     group: weapons
     tags: [axe, fantasy and gothic]
-    lucide: axe
   backpack:
     label: Backpack
     group: things
     tags: [places]
-    lucide: backpack
   badge:
     label: Badge
     group: industry
     tags: [noir]
-    lucide: badge
   bag:
     label: Bag
     group: things
   banner:
     label: Banner
     group: writing
-    lucide: flag
   bat:
     label: Bat
     group: creatures
@@ -144,27 +138,22 @@ icons:
     label: Locked book
     group: writing
     tags: [boards and lore]
-    lucide: book-key
   book-marked:
     label: Bookmarked book
     group: writing
     tags: [writing]
-    lucide: book-marked
   book-open:
     label: Open book
     group: writing
     tags: [writing]
-    lucide: book-open
   book-user:
     label: Character book
     group: writing
     tags: [boards and lore]
-    lucide: book-user
   bot:
     label: Small robot
     group: scifi
     tags: [ai assisted, robot, sci-fi and cyberpunk]
-    lucide: bot
   bow:
     label: Longbow
     group: weapons
@@ -176,7 +165,6 @@ icons:
     label: Brain
     group: scifi
     tags: [eldritch]
-    lucide: brain
   breathe:
     label: Breathe
     group: body
@@ -191,12 +179,10 @@ icons:
     label: Calendar
     group: time
     tags: [time]
-    lucide: calendar-days
   calendar-heart:
     label: Date
     group: people
     tags: [romance]
-    lucide: calendar-heart
   candle:
     label: Candle
     group: fantasy
@@ -212,7 +198,6 @@ icons:
   cat:
     label: Familiar
     group: creatures
-    lucide: cat
   chat:
     label: Chat
     group: work
@@ -222,23 +207,18 @@ icons:
   chess-bishop:
     label: Bishop
     group: chess
-    lucide: chess-bishop
   chess-king:
     label: King
     group: chess
-    lucide: chess-king
   chess-knight:
     label: Knight piece
     group: chess
-    lucide: chess-knight
   chess-pawn:
     label: Pawn
     group: chess
-    lucide: chess-pawn
   chess-queen:
     label: Queen
     group: chess
-    lucide: chess-queen
   chess-rook:
     label: Rook
     group: chess

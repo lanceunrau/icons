@@ -185,14 +185,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "anchor"
+			}
 		},
 		"apps": {
 			"label": "Apps",
@@ -256,14 +255,13 @@
 			"tags": [
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "atom"
+			}
 		},
 		"axe": {
 			"label": "Battle axe",
@@ -273,14 +271,13 @@
 				"axe",
 				"fantasy and gothic"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "axe"
+			}
 		},
 		"backpack": {
 			"label": "Backpack",
@@ -289,14 +286,13 @@
 			"tags": [
 				"places"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "backpack"
+			}
 		},
 		"badge": {
 			"label": "Badge",
@@ -305,14 +301,13 @@
 			"tags": [
 				"noir"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "badge"
+			}
 		},
 		"bag": {
 			"label": "Bag",
@@ -332,14 +327,13 @@
 			"group": "writing",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "flag"
+			}
 		},
 		"bat": {
 			"label": "Bat",
@@ -428,14 +422,13 @@
 			"tags": [
 				"boards and lore"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "book-key"
+			}
 		},
 		"book-marked": {
 			"label": "Bookmarked book",
@@ -444,14 +437,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "book-marked"
+			}
 		},
 		"book-open": {
 			"label": "Open book",
@@ -460,14 +452,13 @@
 			"tags": [
 				"writing"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "book-open"
+			}
 		},
 		"book-user": {
 			"label": "Character book",
@@ -476,14 +467,13 @@
 			"tags": [
 				"boards and lore"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "book-user"
+			}
 		},
 		"bot": {
 			"label": "Small robot",
@@ -494,14 +484,13 @@
 				"robot",
 				"sci-fi and cyberpunk"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "bot"
+			}
 		},
 		"bow": {
 			"label": "Longbow",
@@ -538,14 +527,13 @@
 			"tags": [
 				"eldritch"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "brain"
+			}
 		},
 		"breathe": {
 			"label": "Breathe",
@@ -595,14 +583,13 @@
 			"tags": [
 				"time"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "calendar-days"
+			}
 		},
 		"calendar-heart": {
 			"label": "Date",
@@ -611,14 +598,13 @@
 			"tags": [
 				"romance"
 			],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "calendar-heart"
+			}
 		},
 		"candle": {
 			"label": "Candle",
@@ -668,14 +654,13 @@
 			"group": "creatures",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "cat"
+			}
 		},
 		"chat": {
 			"label": "Chat",
@@ -708,70 +693,65 @@
 			"group": "chess",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "chess-bishop"
+			}
 		},
 		"chess-king": {
 			"label": "King",
 			"group": "chess",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "chess-king"
+			}
 		},
 		"chess-knight": {
 			"label": "Knight piece",
 			"group": "chess",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "chess-knight"
+			}
 		},
 		"chess-pawn": {
 			"label": "Pawn",
 			"group": "chess",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "chess-pawn"
+			}
 		},
 		"chess-queen": {
 			"label": "Queen",
 			"group": "chess",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
 				"pixel": true,
 				"weird": true
-			},
-			"lucide": "chess-queen"
+			}
 		},
 		"chess-rook": {
 			"label": "Rook",
@@ -3746,7 +3726,7 @@
 			"group": "weapons",
 			"aliases": [],
 			"tags": [],
-			"source": "lucide",
+			"source": "own",
 			"themes": {
 				"modern": true,
 				"classic": false,
