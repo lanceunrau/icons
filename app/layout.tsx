@@ -4,14 +4,16 @@
 
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Footer } from "@/components/Footer";
 import { SchemeSwitch, SCHEME_SCRIPT } from "@/components/SchemeSwitch";
+import { SiteNav } from "@/components/SiteNav";
+import "@/ui/tokens.css";
+import "@/ui/controls.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-	title: { default: "Icons", template: "%s · Icons" },
-	description: "Lance's shared icon library: one set of names, drawn by four themes.",
-	metadataBase: new URL("https://icons.lanceunrau.com"),
+	title: { default: "Foundry", template: "%s · Foundry" },
+	description: "Lance's shared visual library: icons, controls, colors and type.",
+	metadataBase: new URL("https://foundry.lanceunrau.com"),
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -24,17 +26,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 			<body>
 				<header className="site-header">
 					<Link href="/" className="site-title">
-						Icons
+						Foundry
 					</Link>
+					<SiteNav />
 					<div className="site-actions">
-						<a className="site-link" href="https://github.com/lanceunrau/icons">
+						<a className="site-link" href="https://github.com/lanceunrau/foundry">
 							GitHub
 						</a>
 						<SchemeSwitch />
 					</div>
 				</header>
 				<main>{children}</main>
-				<Footer />
 			</body>
 		</html>
 	);

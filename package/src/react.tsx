@@ -1,5 +1,5 @@
 // ============================================================================
-//  @lanceunrau/icons/react: <Icon name="sword" theme="pixel" />
+//  @lanceunrau/foundry/react: <Icon name="sword" theme="pixel" />
 // ----------------------------------------------------------------------------
 //  A thin wrapper over resolveIcon. React is an optional peer dependency of
 //  the package; nothing else is imported.

@@ -41,7 +41,7 @@ export function Footer() {
 			</table>
 			<p className="footer-small">
 				Icons drawn for Warden, Loadout, Monitor and Quire.{" "}
-				<a href="https://github.com/lanceunrau/icons">Source on GitHub</a>.
+				<a href="https://github.com/lanceunrau/foundry">Source on GitHub</a>.
 			</p>
 		</footer>
 	);

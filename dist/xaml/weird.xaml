@@ -1,4 +1,4 @@
-<!-- @lanceunrau/icons, theme Weird. Some shapes are from Lucide (lucide.dev), ISC licence: see LICENSE-lucide.txt -->
+<!-- @lanceunrau/foundry, theme Weird. Some shapes are from Lucide (lucide.dev), ISC licence: see LICENSE-lucide.txt -->
 <!-- Define a Brush resource named IconBrush (e.g. your text colour) before merging this dictionary. -->
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"

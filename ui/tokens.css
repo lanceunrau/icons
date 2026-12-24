@@ -1,0 +1,166 @@
+/* ==========================================================================
+   Foundry tokens: sizes, corners, outlines, colours and type
+   --------------------------------------------------------------------------
+   Sizes, corners and outlines follow the ui/ rules in lanceunrau/dotfiles
+   (start with ui/shared.md); change them there first. Those rules leave
+   colour and type values to each app: the ones here are Foundry's defaults,
+   and an app overrides them by setting the same names after this file.
+   ========================================================================== */
+
+/* ==========================================================================
+   Sizes
+   ========================================================================== */
+:root {
+	/* ---- Controls: buttons, tabs, dropdowns, date fields, text inputs ---- */
+	--button-height: 48px;
+	--button-height-small: 40px;
+	--control-height: var(--button-height);
+
+	/* ---- Header: taller on phones, with a 48px menu button ---- */
+	--header-height: 60px;
+	--header-height-phone: 64px;
+}
+
+/* ---- Settings and similar pages: every control 40px ---- */
+.small-controls {
+	--control-height: var(--button-height-small);
+}
+
+/* ==========================================================================
+   Sizes that change on touch screens
+   --------------------------------------------------------------------------
+   data-pointer="mouse" or "touch" pins one set, to show both on one page.
+   Keep the two touch blocks below the same.
+   ========================================================================== */
+
+/* ---- Mouse ---- */
+:root,
+[data-pointer="mouse"] {
+	--option-height: 40px;
+	--calendar-width: 280px;
+	--calendar-day: 30px;
+	--calendar-arrow: 28px;
+	--calendar-link: 28px;
+	--tap-size: 0px;
+	--font-size-control: 14px;
+}
+
+/* ---- Touch: a touch screen ---- */
+@media (pointer: coarse) {
+	:root {
+		--option-height: 48px;
+		--calendar-width: 336px;
+		--calendar-day: 40px;
+		--calendar-arrow: 48px;
+		--calendar-link: 40px;
+		--tap-size: 48px;
+		--font-size-control: 16px;
+	}
+}
+
+/* ---- Touch: pinned ---- */
+[data-pointer="touch"] {
+	--option-height: 48px;
+	--calendar-width: 336px;
+	--calendar-day: 40px;
+	--calendar-arrow: 48px;
+	--calendar-link: 40px;
+	--tap-size: 48px;
+	--font-size-control: 16px;
+}
+
+/* ==========================================================================
+   Corners, outlines and motion
+   ========================================================================== */
+:root {
+	/* ---- Corners ---- */
+	--radius-control: 8px;
+	--radius: 12px;
+	--radius-day: 6px;
+	--radius-round: 999px;
+
+	/* ---- Outlines ---- */
+	--outline-width: 1px;
+	--select-width: 2px;
+	--focus-width: 2px;
+	--focus-offset: 2px;
+
+	/* ---- Motion: background, border, colour, opacity and shadow only ---- */
+	--fade: 0.2s;
+}
+
+/* ==========================================================================
+   Colours: light-dark(light, dark)
+   --------------------------------------------------------------------------
+   Follows the system, or data-scheme="light" / "dark" on any element. The
+   colours are set again on each such element, because some CSS builds turn
+   light-dark() into variables that only resolve where they're declared.
+   ========================================================================== */
+:root {
+	color-scheme: light dark;
+}
+
+:root,
+[data-scheme] {
+	/* ---- Surfaces ---- */
+	--page: light-dark(#f6f7f8, #111316);
+	--surface-opaque: light-dark(#ffffff, #1a1d21);
+	--surface-stroke: light-dark(#d8dee4, #2d3239);
+	--surface-shadow: light-dark(rgb(0 0 0 / 0.14), rgb(0 0 0 / 0.5));
+	--layer-fill: light-dark(#f0f2f4, #23272d);
+
+	/* ---- Text ---- */
+	--text: light-dark(#1f2328, #e6e8eb);
+	--text-secondary: light-dark(#656d76, #949ba4);
+	--text-tertiary: light-dark(#6e7781, #878f98);
+
+	/* ---- Controls: lighter on hover, darker while pressed ---- */
+	--control-fill: light-dark(#f6f8fa, #23272d);
+	--control-fill-hover: light-dark(#ffffff, #2b3037);
+	--control-fill-pressed: light-dark(#e9edf1, #1d2025);
+	--control-stroke: light-dark(#c3cad1, #434a53);
+	--subtle-fill-hover: light-dark(#eceff2, #2b3037);
+
+	/* ---- Accent ---- */
+	--accent: light-dark(#3b5bdb, #7d97ff);
+	--on-accent: light-dark(#ffffff, #10152b);
+	--accent-text: light-dark(#3b5bdb, #9bafff);
+	--accent-tint: light-dark(#e7ecff, #22294a);
+	--select-line: var(--accent);
+
+	/* ---- Error: delete and other last steps ---- */
+	--error: light-dark(#c92a2a, #ff8787);
+	--on-error: light-dark(#ffffff, #2b0b0b);
+
+	/* ---- Focus ring: outer ring, then the contrasting inner one ---- */
+	--focus-stroke: light-dark(#1f2328, #ffffff);
+	--focus-stroke-inner: light-dark(#ffffff, #111316);
+}
+
+/* ---- One scheme, for the page or any part of it ---- */
+[data-scheme="light"] {
+	color-scheme: light;
+}
+
+[data-scheme="dark"] {
+	color-scheme: dark;
+}
+
+/* ==========================================================================
+   Type
+   ========================================================================== */
+:root {
+	--font: system-ui, -apple-system, "Segoe UI", Inter, sans-serif;
+	--font-mono: ui-monospace, "Cascadia Code", Menlo, monospace;
+
+	/* ---- Sizes ---- */
+	--font-size-tiny: 11px;
+	--font-size-small: 13px;
+	--font-size-body: 14px;
+	--font-size-heading: 18px;
+	--font-size-title: 22px;
+
+	/* ---- Weights ---- */
+	--font-weight: 400;
+	--font-weight-strong: 600;
+}

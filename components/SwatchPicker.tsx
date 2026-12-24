@@ -9,23 +9,12 @@
 // ============================================================================
 
 import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import { PALETTE } from "@/lib/palette";
 import { Icon } from "@/package/src/react.tsx";
 
 // ============================================================================
 //  Config
 // ============================================================================
-
-/** The shared swatches (Warden BRAND.md › Swatches) */
-const PALETTE = [
-	{ name: "Crimson", hex: "#A52A3C" },
-	{ name: "Umber", hex: "#866440" },
-	{ name: "Olive", hex: "#717C40" },
-	{ name: "Jade", hex: "#3F8C73" },
-	{ name: "Slate", hex: "#5A7590" },
-	{ name: "Mauve", hex: "#A07D98" },
-	{ name: "Obsidian", hex: "#3A3A3C" },
-	{ name: "Snow", hex: "#E9ECEE" },
-];
 
 const MAX_RECENT = 4;
 const RECENT_KEY = "icons.recentColours";
@@ -285,10 +274,10 @@ export function SwatchPicker({ selected, label, onPick }: Props) {
 							/>
 						</div>
 						<div className="actions">
-							<button className="btn" type="button" onClick={close}>
+							<button className="btn btn--small" type="button" onClick={close}>
 								Cancel
 							</button>
-							<button className="btn primary" type="button" onClick={done}>
+							<button className="btn btn--primary btn--small" type="button" onClick={done}>
 								Done
 							</button>
 						</div>

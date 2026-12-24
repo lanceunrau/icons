@@ -1,9 +1,9 @@
 // ============================================================================
-//  @lanceunrau/icons
+//  @lanceunrau/foundry
 // ----------------------------------------------------------------------------
 //  One set of icon names, drawn by several themes. An app picks a theme and
 //  every icon follows it. No dependencies and no framework: this returns SVG
-//  markup. The React component lives in "@lanceunrau/icons/react".
+//  markup. The React component lives in "@lanceunrau/foundry/react".
 //
 //    resolveIcon("sword", "pixel").svg      -> "<svg ...>...</svg>"
 //    resolveIcon("pixel:sword").drawn       -> true (pinned to Pixel)

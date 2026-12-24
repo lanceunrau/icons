@@ -6,6 +6,7 @@
 // ============================================================================
 
 import { Suspense } from "react";
+import { Footer } from "@/components/Footer";
 import { Viewer } from "@/components/Viewer";
 
 export default function ViewerLayout({ children }: { children: React.ReactNode }) {
@@ -15,6 +16,7 @@ export default function ViewerLayout({ children }: { children: React.ReactNode }
 				<Viewer />
 			</Suspense>
 			{children}
+			<Footer />
 		</>
 	);
 }

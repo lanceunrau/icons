@@ -29,7 +29,7 @@ function CopyButton({ label, text }: { label: string; text: string }) {
 		}
 	};
 	return (
-		<button type="button" className="button" onClick={copy}>
+		<button type="button" className="btn btn--small" onClick={copy}>
 			{done ? "Copied" : label}
 		</button>
 	);
@@ -149,7 +149,7 @@ export function IconSidebar({ name, view, order, query, onChange }: Props) {
 				<CopyButton label={`Copy ${pinned}`} text={pinned} />
 				<CopyButton label="Copy SVG" text={svg} />
 				<CopyButton label="Copy React" text={react} />
-				<button type="button" className="button" onClick={() => download(`${name}-${view.theme}.svg`, svg)}>
+				<button type="button" className="btn btn--small" onClick={() => download(`${name}-${view.theme}.svg`, svg)}>
 					Download SVG
 				</button>
 			</div>

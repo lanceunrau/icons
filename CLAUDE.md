@@ -1,7 +1,8 @@
-# Working on the icon library
+# Working on Foundry
 
-The shared icon library for Warden, Loadout, Monitor and Quire, plus its viewer
-at icons.lanceunrau.com. A solo project; these rules are for any Claude session.
+The shared visual library for Lance's apps: the icons (Warden, Loadout, Monitor
+and Quire), the control tokens and the basic controls, plus the site that shows
+them at foundry.lanceunrau.com. A solo project; these rules are for any Claude session.
 
 ## Git
 
@@ -26,6 +27,17 @@ at icons.lanceunrau.com. A solo project; these rules are for any Claude session.
   manifest.
 - Don't edit `dist/` or `package/src/generated/` by hand: `npm run icons`
   writes them.
+
+## Tokens and controls
+
+- `ui/tokens.css` holds the sizes, corners, outlines, colors and type;
+  `ui/controls.css` styles the controls; `package/src/controls/` has the React
+  components. Sizes, corners and outlines follow `ui/` in `lanceunrau/dotfiles`:
+  change the rule there first. Where a rule is marked **Open**, ask Lance.
+- One component per kind of control. The Controls page shows the real ones, so
+  don't draw a copy for it.
+- A token has a mouse and a touch value only where the rules give two. Keep the
+  two touch blocks in `ui/tokens.css` the same.
 
 ## Third-party shapes
 

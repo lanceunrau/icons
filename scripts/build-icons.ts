@@ -282,7 +282,7 @@ for (const theme of themes) {
 			.join(" ");
 		symbols.push(`<symbol id="${name}" ${attrs}>${rendered.body}</symbol>`);
 	}
-	const note = "<!-- @lanceunrau/icons. Some shapes are from Lucide (lucide.dev), ISC licence: see LICENSE-lucide.txt -->";
+	const note = "<!-- @lanceunrau/foundry. Some shapes are from Lucide (lucide.dev), ISC licence: see LICENSE-lucide.txt -->";
 	writeFileSync(
 		join(dir, "sprite.svg"),
 		`${note}\n<svg xmlns="http://www.w3.org/2000/svg" style="display:none">\n${symbols.join("\n")}\n</svg>\n`,
@@ -374,7 +374,7 @@ mkdirSync(join(DIST, "xaml"), { recursive: true });
 const xamlWarnings: string[] = [];
 for (const theme of themes) {
 	const lines: string[] = [
-		"<!-- @lanceunrau/icons, theme " + theme.name + ". Some shapes are from Lucide (lucide.dev), ISC licence: see LICENSE-lucide.txt -->",
+		"<!-- @lanceunrau/foundry, theme " + theme.name + ". Some shapes are from Lucide (lucide.dev), ISC licence: see LICENSE-lucide.txt -->",
 		"<!-- Define a Brush resource named IconBrush (e.g. your text colour) before merging this dictionary. -->",
 		'<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"',
 		'                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"',

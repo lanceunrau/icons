@@ -1,12 +1,23 @@
-# Icons
+# Foundry
 
-The shared icon library for Warden, Loadout, Monitor and Quire. Every icon has
-one name (`sword`, `bell`, `chevron-right`), and each **theme** draws that name
-in its own style. An app picks a theme and every icon follows it.
+The shared visual library for Lance's apps: icons, plus the basic controls
+(buttons, tabs, dropdowns, date pickers) and the sizes and colors behind them.
 
-Viewer: **[icons.lanceunrau.com](https://icons.lanceunrau.com)**. Icons are shown
-in one section per group; the theme tabs at the top redraw every icon, and a
-switch in the header picks light or dark. Clicking an icon opens it in a
+Site: **[foundry.lanceunrau.com](https://foundry.lanceunrau.com)**, with a page
+each for [icons](https://foundry.lanceunrau.com),
+[controls](https://foundry.lanceunrau.com/controls), and
+[colors and type](https://foundry.lanceunrau.com/colors-and-type).
+
+---
+
+## Icons
+
+The icons for Warden, Loadout, Monitor and Quire. Every icon has one name
+(`sword`, `bell`, `chevron-right`), and each **theme** draws that name in its
+own style. An app picks a theme and every icon follows it.
+
+On the site, icons are shown in one section per group; the theme tabs at the top
+redraw every icon, and a switch in the header picks light or dark. Clicking an icon opens it in a
 right-hand sidebar (its own shareable URL, `/icon/<name>`) to compare it across
 themes, preview sizes, copy it or download it. The footer lists other icon
 libraries and their licences, for reference.
@@ -49,11 +60,11 @@ Sprites hold canonical names only, so resolve aliases with the manifest first.
 ### The package (TypeScript, no dependencies)
 
 ```sh
-npm i github:lanceunrau/icons#master   # or a release tag such as #v0.1.0, once tagged
+npm i github:lanceunrau/foundry#master   # or a release tag such as #v0.1.0, once tagged
 ```
 
 ```ts
-import { resolveIcon, iconSvg, canonicalName, manifest } from "@lanceunrau/icons";
+import { resolveIcon, iconSvg, canonicalName, manifest } from "@lanceunrau/foundry";
 
 iconSvg("sword", "pixel", 20);            // "<svg ...>...</svg>"
 const icon = resolveIcon("pixel:feather"); // { name: "quill", theme: "pixel", drawn: true, svg, attrs, body, ... }
@@ -63,7 +74,7 @@ canonicalName("settings");                // "cog"
 React (React is an optional peer dependency):
 
 ```tsx
-import { Icon } from "@lanceunrau/icons/react";
+import { Icon } from "@lanceunrau/foundry/react";
 
 <Icon name="sword" theme={theme} size={20} />
 ```
@@ -77,7 +88,7 @@ at build time and load `<name>.svg` as today. `dist/manifest.json` replaces
 
 ### Quire (Next.js)
 
-Use `<Icon>` from `@lanceunrau/icons/react` with Quire's effective theme (the
+Use `<Icon>` from `@lanceunrau/foundry/react` with Quire's effective theme (the
 saved global choice, or the project's override) as `theme`. Stored ids like
 `pixel:sword` and `smooth:sword` resolve unchanged. Interface icons can use the
 same component, so the CSS restyling in `_icons.less` is no longer needed.
@@ -108,6 +119,36 @@ Each icon comes two ways:
 `icon.<name>.image` keeps filled details (a bird's eye, the dots in `more`),
 pixel art and Weird's solid shapes; the `Geometry` holds the stroked parts only. Brand logos aren't in
 the XAML; use their SVGs.
+
+---
+
+## Tokens and controls
+
+The rules are in [`ui/` in dotfiles](https://github.com/lanceunrau/dotfiles/tree/master/ui);
+this is what they look like built.
+
+| File | What it is |
+| --- | --- |
+| `ui/tokens.css` | Sizes, corners, outlines, colors and type, as CSS variables |
+| `ui/controls.css` | The controls' styles (plain classes: `.btn`, `.tab`, `.dropdown__trigger`…) |
+| `package/src/controls/` | React components: `Button`, `IconButton`, `Tabs`, `Segments`, `Dropdown`, `DateField` |
+
+Load the two stylesheets once, in this order, then use the components:
+
+```tsx
+import "@lanceunrau/foundry/tokens.css";
+import "@lanceunrau/foundry/controls.css";
+import { Button, DateField } from "@lanceunrau/foundry/controls";
+
+<Button icon="check">Save changes</Button>
+<DateField label="Due" value={due} onChange={setDue} />   // "2026-12-24", or "" for no date
+```
+
+- The rules leave colors to each app. The ones here are defaults: set the same
+  variable names after `tokens.css` to use an app's own.
+- Put `class="small-controls"` on a Settings page to make its controls 40px.
+- Light and dark follow the system, or `data-scheme="light"` / `"dark"` on any
+  element. Touch sizes follow the screen, or `data-pointer="mouse"` / `"touch"`.
 
 ---
 
@@ -181,12 +222,13 @@ Layout:
 ```
 icons/           sources: themes.yaml, manifest.yaml, one folder per theme
 scripts/         build-icons.ts (sources -> dist/ and package/src/generated/)
+ui/              tokens.css and controls.css
 package/src/     the TypeScript package (compiled to dist/package/)
-app/, components/, lib/   the viewer (Next.js App Router)
+app/, components/, lib/   the site (Next.js App Router)
 dist/            built files, committed
 ```
 
-The viewer deploys on Vercel with the Next.js preset; `prebuild` runs the icon
+The site deploys on Vercel with the Next.js preset; `prebuild` runs the icon
 build, so the site always shows the current sources.
 
 ## Licences

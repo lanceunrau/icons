@@ -1,0 +1,428 @@
+/* ==========================================================================
+   Foundry controls: buttons, tabs, dropdowns and date pickers
+   --------------------------------------------------------------------------
+   Load after tokens.css. Rules: ui/ in lanceunrau/dotfiles. The React
+   components in package/src/controls/ use these classes.
+   ========================================================================== */
+
+/* ==========================================================================
+   Focus: one ring for every control, keyboard only
+   ========================================================================== */
+:focus-visible {
+	outline: var(--focus-width) solid var(--focus-stroke);
+	outline-offset: var(--focus-offset);
+	box-shadow: inset 0 0 0 1px var(--focus-stroke-inner);
+}
+
+/* ==========================================================================
+   Shared
+   ========================================================================== */
+.btn,
+.icon-btn,
+.tab,
+.segment,
+.dropdown__trigger,
+.calendar__day,
+.calendar__link {
+	box-sizing: border-box;
+	font: inherit;
+	font-size: var(--font-size-control);
+	color: var(--text);
+	cursor: pointer;
+	transition-duration: var(--fade);
+	transition-property: background-color, border-color, color, opacity, box-shadow;
+}
+
+/* ---- Disabled: faded, still shown ---- */
+.btn:disabled,
+.icon-btn:disabled,
+.tab:disabled,
+.segment:disabled,
+.dropdown__trigger:disabled,
+.calendar__link:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 9px;
+	min-height: var(--control-height);
+	padding: 0 14px;
+	border: var(--outline-width) solid var(--control-stroke);
+	border-radius: var(--radius-control);
+	background: var(--control-fill);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.btn:hover:enabled {
+	background: var(--control-fill-hover);
+}
+
+.btn:active:enabled {
+	background: var(--control-fill-pressed);
+}
+
+/* ---- Action buttons: icon, thin divider, label ---- */
+.btn__divider {
+	width: 1px;
+	height: 14px;
+	background: currentColor;
+	opacity: 0.3;
+}
+
+/* ---- Small ---- */
+.btn--small {
+	min-height: var(--button-height-small);
+	padding: 0 12px;
+}
+
+/* ---- Primary, and the last step of a delete: filled and round ---- */
+.btn--primary,
+.btn--danger-confirm {
+	--fill: var(--accent);
+	padding: 0 16px;
+	border: 0;
+	border-radius: var(--radius-round);
+	background: var(--fill);
+	color: var(--on-accent);
+	font-weight: var(--font-weight-strong);
+}
+
+.btn--danger-confirm {
+	--fill: var(--error);
+	color: var(--on-error);
+}
+
+.btn--primary:hover:enabled,
+.btn--danger-confirm:hover:enabled {
+	background: color-mix(in oklab, var(--fill) 90%, white);
+}
+
+.btn--primary:active:enabled,
+.btn--danger-confirm:active:enabled {
+	background: color-mix(in oklab, var(--fill) 88%, black);
+}
+
+/* ---- Danger: filled red on hover ---- */
+.btn--danger {
+	color: var(--error);
+}
+
+.btn--danger:hover:enabled {
+	border-color: var(--error);
+	background: var(--error);
+	color: var(--on-error);
+}
+
+.btn--danger:active:enabled {
+	background: color-mix(in oklab, var(--error) 88%, black);
+}
+
+/* ---- On/off action, while on ---- */
+.btn[aria-pressed="true"] {
+	border-color: var(--accent);
+	background: var(--accent-tint);
+	color: var(--accent-text);
+}
+
+/* ---- Icon only: bare until hovered, 48px tap area on touch ---- */
+.icon-btn {
+	position: relative;
+	display: inline-grid;
+	place-items: center;
+	flex: none;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 0;
+	border-radius: var(--radius-control);
+	background: transparent;
+}
+
+.icon-btn::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: max(100%, var(--tap-size));
+	height: max(100%, var(--tap-size));
+	translate: -50% -50%;
+}
+
+.icon-btn:hover:enabled {
+	background: var(--subtle-fill-hover);
+}
+
+/* ==========================================================================
+   Tabs
+   ========================================================================== */
+
+/* ---- The row scrolls sideways; its padding leaves room for the focus ring ---- */
+.tabs {
+	display: flex;
+	gap: 4px;
+	margin: -4px;
+	padding: 4px;
+	overflow-x: auto;
+	scrollbar-width: thin;
+}
+
+.tab {
+	flex: none;
+	min-height: var(--control-height);
+	padding: 0 14px;
+	border: 0;
+	border-radius: var(--radius-control);
+	background: transparent;
+	color: var(--text-secondary);
+	white-space: nowrap;
+}
+
+.tab:hover:enabled {
+	background: var(--subtle-fill-hover);
+}
+
+.tab[aria-selected="true"] {
+	box-shadow: inset 0 0 0 var(--select-width) var(--select-line);
+	color: var(--text);
+	font-weight: var(--font-weight-strong);
+}
+
+/* ---- Segmented choice: a 40px round track ---- */
+.segments {
+	box-sizing: border-box;
+	display: inline-flex;
+	height: var(--button-height-small);
+	padding: 2px;
+	border: var(--outline-width) solid var(--control-stroke);
+	border-radius: var(--radius-round);
+	background: var(--layer-fill);
+}
+
+.segment {
+	padding: 0 14px;
+	border: 0;
+	border-radius: var(--radius-round);
+	background: transparent;
+	color: var(--text-secondary);
+}
+
+.segment:hover:enabled {
+	color: var(--text);
+}
+
+.segment[aria-checked="true"] {
+	background: var(--accent);
+	color: var(--on-accent);
+	font-weight: var(--font-weight-strong);
+}
+
+/* ==========================================================================
+   Menu surface: dropdown lists and calendars
+   ========================================================================== */
+.menu-surface {
+	box-sizing: border-box;
+	padding: 4px;
+	border: var(--outline-width) solid var(--surface-stroke);
+	border-radius: var(--radius);
+	background: var(--surface-opaque);
+	box-shadow: 0 8px 16px var(--surface-shadow);
+	color: var(--text);
+}
+
+/* ---- In the top layer: placed by usePopover ---- */
+.menu-surface[popover] {
+	position: fixed;
+	inset: auto;
+	max-width: calc(100vw - 16px);
+	margin: 0;
+	overflow: visible;
+}
+
+/* ==========================================================================
+   Dropdowns (date fields use the same trigger)
+   ========================================================================== */
+.dropdown__trigger {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-width: 180px;
+	max-width: 100%;
+	min-height: var(--control-height);
+	padding: 0 10px 0 12px;
+	border: var(--outline-width) solid var(--control-stroke);
+	border-radius: var(--radius-control);
+	background: var(--control-fill);
+	text-align: left;
+}
+
+.dropdown__trigger:hover:enabled {
+	background: var(--control-fill-hover);
+}
+
+.dropdown__trigger[aria-expanded="true"] {
+	border-color: var(--accent);
+}
+
+.dropdown__label {
+	flex: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.dropdown__label--empty {
+	color: var(--text-tertiary);
+}
+
+.dropdown__chevron {
+	flex: none;
+	color: var(--text-secondary);
+}
+
+/* ---- The list ---- */
+.dropdown__list {
+	max-height: 288px;
+	overflow-y: auto;
+	border-radius: var(--radius-control);
+	outline: none;
+}
+
+.dropdown__list:focus-visible {
+	box-shadow: none;
+}
+
+.dropdown__heading {
+	padding: 8px 12px 4px;
+	color: var(--text-secondary);
+	font-size: var(--font-size-small);
+	font-weight: var(--font-weight-strong);
+}
+
+.dropdown__option {
+	box-sizing: border-box;
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-height: var(--option-height);
+	padding: 0 36px 0 12px;
+	border-radius: var(--radius-control);
+	font-size: var(--font-size-control);
+	cursor: pointer;
+}
+
+.dropdown__option--active {
+	background: var(--subtle-fill-hover);
+}
+
+.dropdown__check {
+	position: absolute;
+	right: 12px;
+	color: var(--accent-text);
+}
+
+/* ==========================================================================
+   Date pickers
+   ========================================================================== */
+.date-field__value {
+	font-variant-numeric: tabular-nums;
+}
+
+.calendar {
+	width: var(--calendar-width);
+	max-width: 100%;
+	padding: 10px;
+}
+
+/* ---- Month and arrows ---- */
+.calendar__head,
+.calendar__foot {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.calendar__title {
+	font-size: var(--font-size-control);
+	font-weight: var(--font-weight-strong);
+}
+
+.calendar__arrow {
+	width: var(--calendar-arrow);
+	height: var(--calendar-arrow);
+}
+
+/* ---- Weekdays and days ---- */
+.calendar__week {
+	display: grid;
+	grid-template-columns: repeat(7, var(--calendar-day));
+	justify-content: space-between;
+	margin-top: 4px;
+}
+
+.calendar__weekday {
+	color: var(--text-tertiary);
+	font-size: var(--font-size-tiny);
+	line-height: 24px;
+	text-align: center;
+}
+
+.calendar__day {
+	width: 100%;
+	height: var(--calendar-day);
+	padding: 0;
+	border: var(--outline-width) solid transparent;
+	border-radius: var(--radius-day);
+	background: var(--control-fill);
+	font-variant-numeric: tabular-nums;
+}
+
+.calendar__day:hover {
+	background: var(--subtle-fill-hover);
+}
+
+.calendar__day--outside {
+	color: var(--text-tertiary);
+}
+
+.calendar__day[aria-current="date"] {
+	border-color: var(--accent);
+}
+
+.calendar__day--chosen,
+.calendar__day--chosen:hover {
+	background: var(--accent);
+	color: var(--on-accent);
+	font-weight: var(--font-weight-strong);
+}
+
+.calendar__day[aria-disabled="true"] {
+	opacity: 0.3;
+	cursor: default;
+}
+
+/* ---- Today and Clear ---- */
+.calendar__foot {
+	margin-top: 6px;
+}
+
+.calendar__link {
+	min-height: var(--calendar-link);
+	padding: 0 6px;
+	border: 0;
+	border-radius: var(--radius-day);
+	background: none;
+	color: var(--accent-text);
+}
+
+.calendar__link:hover:enabled {
+	text-decoration: underline;
+}
