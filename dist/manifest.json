@@ -2116,6 +2116,20 @@
 				"weird": true
 			}
 		},
+		"logo-foundry": {
+			"label": "Foundry",
+			"group": "brand",
+			"aliases": [],
+			"tags": [],
+			"source": "own",
+			"themes": {
+				"modern": true,
+				"classic": false,
+				"pixel": false,
+				"weird": false
+			},
+			"fixed": true
+		},
 		"logo-loadout": {
 			"label": "Loadout",
 			"group": "brand",

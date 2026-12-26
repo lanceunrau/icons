@@ -564,6 +564,10 @@ icons:
     group: interface
     aliases: [padlock]
     tags: [locked]
+  logo-foundry:
+    label: Foundry
+    group: brand
+    fixed: true
   logo-loadout:
     label: Loadout
     group: brand

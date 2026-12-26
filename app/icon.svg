@@ -1,0 +1,8 @@
+<!-- Browser tab icon: the logo-foundry shape, light on dark browsers. Keep the path the same as icons/modern/logo-foundry.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+	<style>
+		path { stroke: #1f2328; }
+		@media (prefers-color-scheme: dark) { path { stroke: #e6e8eb; } }
+	</style>
+	<path d="M8 4.8H22.2V9.3C18.8 9.6 16.8 10.9 16.8 12.8 16.8 14.4 18 15.4 20.2 15.8V19.5H16.4C15.9 18.2 14.8 17.5 13.4 17.5S10.9 18.2 10.4 19.5H6.6V15.8C8.8 15.4 10 14.4 10 12.8 10 11.9 9.5 11.4 8.6 11.3 4.9 10.9 2.5 9.5 1.8 7H8Z"/>
+</svg>

@@ -74,6 +74,9 @@ h2 {
 }
 
 .site-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
 	color: var(--text);
 	font-size: 18px;
 	font-weight: 650;
