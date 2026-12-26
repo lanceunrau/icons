@@ -16,12 +16,17 @@
 	--button-height-small: 40px;
 	--control-height: var(--button-height);
 
+	/* ---- Choices: the radio or checkbox mark, and the switch ---- */
+	--choice-mark: 20px;
+	--switch-width: 40px;
+	--switch-height: 24px;
+
 	/* ---- Header: taller on phones, with a 48px menu button ---- */
 	--header-height: 60px;
 	--header-height-phone: 64px;
 }
 
-/* ---- Settings and similar pages: every control 40px ---- */
+/* ---- The small version: on one control, or around a whole area ---- */
 .small-controls {
 	--control-height: var(--button-height-small);
 }
@@ -77,11 +82,12 @@
 	--radius-control: 8px;
 	--radius: 12px;
 	--radius-day: 6px;
+	--radius-check: 4px;
 	--radius-round: 999px;
+	--tab-flare: 10px;
 
 	/* ---- Outlines ---- */
 	--outline-width: 1px;
-	--select-width: 2px;
 	--focus-width: 2px;
 	--focus-offset: 2px;
 
@@ -126,7 +132,6 @@
 	--on-accent: light-dark(#ffffff, #10152b);
 	--accent-text: light-dark(#3b5bdb, #9bafff);
 	--accent-tint: light-dark(#e7ecff, #22294a);
-	--select-line: var(--accent);
 
 	/* ---- Error: delete and other last steps ---- */
 	--error: light-dark(#c92a2a, #ff8787);

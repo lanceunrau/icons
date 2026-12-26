@@ -4,16 +4,30 @@
 //  Demos for the Controls page: the shared components, working
 // ============================================================================
 
-import { useState } from "react";
-import { Button, Calendar, DateField, Dropdown, IconButton, OptionList, Segments, Tabs } from "@/package/src/controls/index.ts";
+import { useId, useState } from "react";
+import {
+	Button,
+	ButtonGroup,
+	Calendar,
+	Checkbox,
+	DateField,
+	Dropdown,
+	IconButton,
+	OptionList,
+	RadioGroup,
+	Segments,
+	Switch,
+	Tabs,
+	ToggleGroup,
+} from "@/package/src/controls/index.ts";
 
 // ----------------------------------------------------------------------------
 //  A labelled row
 // ----------------------------------------------------------------------------
 
-function Row({ label, small, children }: { label: string; small?: boolean; children: React.ReactNode }) {
+function Row({ label, children }: { label: string; children: React.ReactNode }) {
 	return (
-		<div className={small ? "small-controls" : undefined}>
+		<div>
 			<p className="demo-label">{label}</p>
 			<div className="demo-row">{children}</div>
 		</div>
@@ -70,26 +84,134 @@ export function ButtonDemo() {
 //  Tabs
 // ----------------------------------------------------------------------------
 
-const TABS = ["Overview", "Activity", "Files", "Members", "History"].map((label) => ({ id: label.toLowerCase(), label }));
-const VIEWS = ["Day", "Week", "Month"].map((label) => ({ id: label.toLowerCase(), label }));
+const LOREM: Record<string, string> = {
+	Overview:
+		"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.",
+	Activity: "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+	Files: "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+	Members: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.",
+	History: "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.",
+};
+const TABS = Object.keys(LOREM).map((label) => ({ id: label, label }));
+
+function SampleSection({ title }: { title: string }) {
+	return (
+		<>
+			<h3 className="sample-title">{title}</h3>
+			<p className="sample-text">{LOREM[title]}</p>
+		</>
+	);
+}
 
 export function TabDemo() {
-	const [tab, setTab] = useState("overview");
-	const [setting, setSetting] = useState("overview");
-	const [view, setView] = useState("week");
+	const [tab, setTab] = useState("Overview");
+	const [small, setSmall] = useState("Activity");
 	return (
 		<div className="demo">
 			<div>
 				<p className="demo-label">Tabs, 48px</p>
-				<Tabs label="Sections" choices={TABS} value={tab} onChange={setTab} />
+				<Tabs label="Sections" choices={TABS} value={tab} onChange={setTab}>
+					<SampleSection title={tab} />
+				</Tabs>
 			</div>
-			<div className="small-controls">
-				<p className="demo-label">In Settings, 40px</p>
-				<Tabs label="Settings sections" choices={TABS.slice(0, 3)} value={setting} onChange={setSetting} />
+			<div>
+				<p className="demo-label">Small, 40px</p>
+				<Tabs small label="Small sections" choices={TABS.slice(0, 3)} value={small} onChange={setSmall}>
+					<SampleSection title={small} />
+				</Tabs>
 			</div>
+		</div>
+	);
+}
+
+// ----------------------------------------------------------------------------
+//  Choices
+// ----------------------------------------------------------------------------
+
+const VIEWS = ["Day", "Week", "Month"].map((label) => ({ id: label, label }));
+const LAYOUTS = [
+	{ id: "grid", label: "Grid", icon: "layout-grid" },
+	{ id: "list", label: "List", icon: "list" },
+];
+const DAYS = ["Mon", "Tue", "Wed", "Thu"].map((label) => ({ id: label, label }));
+const SORTS = [
+	{ id: "name", label: "Name" },
+	{ id: "newest", label: "Newest first" },
+	{ id: "rating", label: "Rating", disabled: true },
+];
+const PLANS = [
+	{ id: "daily", label: "Every day", hint: "Lorem ipsum dolor sit amet" },
+	{ id: "weekly", label: "Once a week", hint: "Consectetur adipiscing elit" },
+];
+const EXTRAS = ["Icons", "Colors"];
+
+export function ChoiceDemo() {
+	const [range, setRange] = useState("Week");
+	const [layout, setLayout] = useState("grid");
+	const [days, setDays] = useState(["Mon", "Wed"]);
+	const [view, setView] = useState("Week");
+	const [sort, setSort] = useState("name");
+	const [plan, setPlan] = useState("daily");
+	const [extras, setExtras] = useState(["Icons"]);
+	const [sync, setSync] = useState(true);
+	const [sound, setSound] = useState(false);
+	return (
+		<div className="demo">
+			{/* ---- Button groups ---- */}
+			<Row label="Button group: choose one">
+				<ButtonGroup label="Range" choices={VIEWS} value={range} onChange={setRange} />
+			</Row>
+			<Row label="Button group: choose any">
+				<ToggleGroup label="Days" choices={DAYS} value={days} onChange={setDays} />
+			</Row>
+			<Row label="Small, 40px, with icons">
+				<ButtonGroup small label="Layout" choices={LAYOUTS} value={layout} onChange={setLayout} />
+				<ButtonGroup small label="Layout, icons only" choices={LAYOUTS.map((l) => ({ ...l, iconOnly: true }))} value={layout} onChange={setLayout} />
+			</Row>
 			<Row label="Segmented choice, 40px">
 				<Segments label="View" choices={VIEWS} value={view} onChange={setView} />
 			</Row>
+
+			{/* ---- Radio buttons ---- */}
+			<div>
+				<p className="demo-label">Radio buttons</p>
+				<RadioGroup small label="Sort by" choices={SORTS} value={sort} onChange={setSort} />
+			</div>
+			<div>
+				<p className="demo-label">Radio cards</p>
+				<RadioGroup cards label="How often" choices={PLANS} value={plan} onChange={setPlan} />
+			</div>
+
+			{/* ---- Checkboxes: the first one stands for the rest ---- */}
+			<div>
+				<p className="demo-label">Checkboxes</p>
+				<div className="choices">
+					<Checkbox
+						small
+						label="Everything"
+						checked={extras.length === EXTRAS.length}
+						mixed={extras.length > 0 && extras.length < EXTRAS.length}
+						onChange={(on) => setExtras(on ? EXTRAS : [])}
+					/>
+					{EXTRAS.map((name) => (
+						<Checkbox
+							key={name}
+							small
+							label={name}
+							checked={extras.includes(name)}
+							onChange={(on) => setExtras(on ? [...extras, name] : extras.filter((e) => e !== name))}
+						/>
+					))}
+				</div>
+			</div>
+
+			{/* ---- Switches ---- */}
+			<div>
+				<p className="demo-label">Switches</p>
+				<Switch label="Sync" hint="Lorem ipsum dolor sit amet" checked={sync} onChange={setSync} />
+				<Switch label="Sounds" checked={sound} onChange={setSound} />
+				<Switch label="Not available" checked={false} disabled onChange={() => {}} />
+			</div>
 		</div>
 	);
 }
@@ -108,20 +230,20 @@ const OPTIONS = [
 export function DropdownDemo() {
 	const [first, setFirst] = useState("sword");
 	const [second, setSecond] = useState("");
-	const [setting, setSetting] = useState("bell");
+	const [small, setSmall] = useState("bell");
 	return (
 		<div className="demo">
 			<Row label="Chosen, and nothing chosen yet">
 				<Dropdown label="Icon" options={OPTIONS} value={first} onChange={setFirst} />
 				<Dropdown label="Second icon" placeholder="Choose an icon" options={OPTIONS} value={second} onChange={setSecond} />
 			</Row>
-			<Row label="In Settings, 40px" small>
-				<Dropdown label="Settings icon" options={OPTIONS} value={setting} onChange={setSetting} />
+			<Row label="Small, 40px">
+				<Dropdown small label="Small icon" options={OPTIONS} value={small} onChange={setSmall} />
 			</Row>
 			<div>
-				<p className="demo-label">The list</p>
-				<div className="menu-surface">
-					<OptionList label="Icon list" options={OPTIONS} value={first} onPick={setFirst} />
+				<p className="demo-label">How the open list looks</p>
+				<div className="menu-surface" inert>
+					<OptionList id={useId()} label="Icon list" options={OPTIONS} value={first} active={1} />
 				</div>
 			</div>
 		</div>
@@ -135,15 +257,15 @@ export function DropdownDemo() {
 export function DateDemo() {
 	const [date, setDate] = useState("2026-12-24");
 	const [due, setDue] = useState("");
-	const [setting, setSetting] = useState("2027-01-04");
+	const [small, setSmall] = useState("2027-01-04");
 	return (
 		<div className="demo">
 			<Row label="With a date, and without">
 				<DateField label="Start" value={date} onChange={setDate} />
 				<DateField label="Due" value={due} onChange={setDue} />
 			</Row>
-			<Row label="In Settings, 40px" small>
-				<DateField label="Settings date" value={setting} required onChange={setSetting} />
+			<Row label="Small, 40px">
+				<DateField small label="Small date" value={small} required onChange={setSmall} />
 			</Row>
 			<div>
 				<p className="demo-label">The calendar (nothing before 7 December)</p>

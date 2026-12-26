@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Foundry controls: buttons, tabs, dropdowns and date pickers
+   Foundry controls: buttons, tabs, choices, dropdowns and date pickers
    --------------------------------------------------------------------------
    Load after tokens.css. Rules: ui/ in lanceunrau/dotfiles. The React
    components in package/src/controls/ use these classes.
@@ -164,35 +164,96 @@
    Tabs
    ========================================================================== */
 
-/* ---- The row scrolls sideways; its padding leaves room for the focus ring ---- */
-.tabs {
+/* ---- The row: overlaps the box's top outline, and scrolls sideways if it
+   doesn't fit. The first tab lines up with the box's left edge; the right
+   margin keeps tabs clear of the box's round corner. ---- */
+.tabs__row {
+	position: relative;
+	z-index: 1;
 	display: flex;
 	gap: 4px;
-	margin: -4px;
-	padding: 4px;
-	overflow-x: auto;
-	scrollbar-width: thin;
+	margin: 0 var(--radius) calc(-1 * var(--outline-width)) 0;
+	padding: 0 var(--tab-flare) 0 0;
+	overflow: auto hidden;
+	scrollbar-width: none;
 }
 
 .tab {
+	position: relative;
 	flex: none;
-	min-height: var(--control-height);
+	min-height: calc(var(--control-height) + var(--outline-width));
 	padding: 0 14px;
-	border: 0;
-	border-radius: var(--radius-control);
+	border: var(--outline-width) solid transparent;
+	border-bottom: 0;
+	border-radius: var(--radius-control) var(--radius-control) 0 0;
 	background: transparent;
 	color: var(--text-secondary);
 	white-space: nowrap;
+	transition-property: color, opacity;
 }
 
 .tab:hover:enabled {
-	background: var(--subtle-fill-hover);
+	color: var(--text);
 }
 
+/* ---- The ring sits inside, where the scrolling row can't clip it ---- */
+.tab:focus-visible {
+	outline-offset: calc(-3 * var(--focus-width));
+	box-shadow: none;
+}
+
+/* ---- Selected: the same outline and fill as the box, open at the bottom ---- */
 .tab[aria-selected="true"] {
-	box-shadow: inset 0 0 0 var(--select-width) var(--select-line);
+	z-index: 1;
+	border-color: var(--surface-stroke);
+	background: var(--surface-opaque);
 	color: var(--text);
 	font-weight: var(--font-weight-strong);
+}
+
+/* ---- Bottom corners: curve out into the box (--tab-flare: 0px for a plain join) ---- */
+.tab[aria-selected="true"]::before,
+.tab[aria-selected="true"]::after {
+	--curve: calc(var(--tab-flare) - var(--outline-width));
+	content: "";
+	position: absolute;
+	bottom: 0;
+	width: var(--tab-flare);
+	height: var(--tab-flare);
+	background: radial-gradient(
+		circle at var(--curve-from) 0,
+		transparent calc(var(--curve) - 0.5px),
+		var(--surface-stroke) var(--curve),
+		var(--surface-stroke) calc(var(--tab-flare) - 0.5px),
+		var(--surface-opaque) var(--tab-flare)
+	);
+}
+
+.tab[aria-selected="true"]::before {
+	--curve-from: 0;
+	right: 100%;
+}
+
+.tab[aria-selected="true"]::after {
+	--curve-from: 100%;
+	left: 100%;
+}
+
+/* ---- The box ---- */
+.tabs__panel {
+	padding: 16px;
+	border: var(--outline-width) solid var(--surface-stroke);
+	border-radius: var(--radius);
+	background: var(--surface-opaque);
+}
+
+/* ---- First tab selected: it and the box share one straight left side ---- */
+.tab:first-child[aria-selected="true"]::before {
+	content: none;
+}
+
+.tabs:has(> .tabs__row > .tab:first-child[aria-selected="true"]) > .tabs__panel {
+	border-top-left-radius: 0;
 }
 
 /* ---- Segmented choice: a 40px round track ---- */
@@ -222,6 +283,215 @@
 	background: var(--accent);
 	color: var(--on-accent);
 	font-weight: var(--font-weight-strong);
+}
+
+/* ==========================================================================
+   Choices: radio buttons, checkboxes, switches and button groups
+   ========================================================================== */
+
+/* ---- One choice: the whole row can be clicked ---- */
+.choices {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+}
+
+.choice {
+	box-sizing: border-box;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	min-height: var(--control-height);
+	max-width: 100%;
+	padding: 6px 0;
+	color: var(--text);
+	font-size: var(--font-size-control);
+	cursor: pointer;
+}
+
+.choice:has(input:disabled) {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.choice__text {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+	line-height: 1.35;
+}
+
+.choice__hint {
+	color: var(--text-secondary);
+	font-size: var(--font-size-small);
+}
+
+/* ---- The mark: a darker outline than a button's, as nothing else shows it ---- */
+.choice__mark,
+.switch {
+	appearance: none;
+	box-sizing: border-box;
+	flex: none;
+	margin: 0;
+	border: var(--outline-width) solid var(--text-tertiary);
+	background: var(--surface-opaque);
+	cursor: inherit;
+	transition: background-color var(--fade), border-color var(--fade);
+}
+
+.choice__mark {
+	display: grid;
+	place-items: center;
+	width: var(--choice-mark);
+	height: var(--choice-mark);
+	border-radius: var(--radius-check);
+}
+
+.choice:hover .choice__mark:enabled:not(:checked, :indeterminate) {
+	border-color: var(--text);
+}
+
+.choice__mark:checked,
+.choice__mark:indeterminate:not([type="radio"]),
+.switch:checked {
+	border-color: var(--accent);
+	background: var(--accent);
+}
+
+/* ---- Radio: a dot ---- */
+.choice__mark--radio {
+	border-radius: var(--radius-round);
+}
+
+.choice__mark--radio:checked::before {
+	content: "";
+	width: 8px;
+	height: 8px;
+	border-radius: var(--radius-round);
+	background: var(--on-accent);
+}
+
+/* ---- Checkbox: a tick, or a dash for some ---- */
+.choice__box {
+	display: grid;
+	flex: none;
+	place-items: center;
+}
+
+.choice__box > * {
+	grid-area: 1 / 1;
+}
+
+.choice__box > svg {
+	color: var(--on-accent);
+	pointer-events: none;
+	visibility: hidden;
+}
+
+.choice__mark:checked + svg,
+.choice__mark:indeterminate + svg {
+	visibility: visible;
+}
+
+/* ---- Cards: each radio in its own box, the chosen one outlined ---- */
+.choices--cards {
+	align-items: stretch;
+	gap: 8px;
+}
+
+.choice--card {
+	padding: 10px 14px;
+	border: var(--outline-width) solid var(--control-stroke);
+	border-radius: var(--radius-control);
+	background: var(--control-fill);
+	transition: background-color var(--fade), border-color var(--fade);
+}
+
+.choice--card:hover:not(:has(input:disabled)) {
+	background: var(--control-fill-hover);
+}
+
+.choice--card:has(input:checked) {
+	border-color: var(--accent);
+	background: var(--accent-tint);
+}
+
+/* ---- Switch: label on the left, track on the right ---- */
+.choice--switch {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.switch {
+	display: flex;
+	align-items: center;
+	width: var(--switch-width);
+	height: var(--switch-height);
+	padding: 0 3px;
+	border-radius: var(--radius-round);
+}
+
+.switch::before {
+	content: "";
+	width: 16px;
+	height: 16px;
+	border-radius: var(--radius-round);
+	background: var(--text-tertiary);
+	transition: translate var(--fade), background-color var(--fade);
+}
+
+.switch:checked::before {
+	background: var(--on-accent);
+	translate: calc(var(--switch-width) - 24px) 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.switch::before {
+		transition: none;
+	}
+}
+
+/* ---- Button group: neighbours share one outline, 8px corners at the ends ---- */
+.btn-group {
+	display: inline-flex;
+	max-width: 100%;
+}
+
+.btn-group > .btn {
+	position: relative;
+	border-radius: 0;
+}
+
+.btn-group > .btn:not(:first-child) {
+	margin-left: calc(-1 * var(--outline-width));
+}
+
+.btn-group > .btn:first-child {
+	border-start-start-radius: var(--radius-control);
+	border-end-start-radius: var(--radius-control);
+}
+
+.btn-group > .btn:last-child {
+	border-start-end-radius: var(--radius-control);
+	border-end-end-radius: var(--radius-control);
+}
+
+/* ---- Chosen: the same look as an on/off button that is on ---- */
+.btn-group > .btn[aria-checked="true"] {
+	border-color: var(--accent);
+	background: var(--accent-tint);
+	color: var(--accent-text);
+}
+
+/* ---- Its whole outline, and the focus ring, sit above the neighbours ---- */
+.btn-group > .btn:is([aria-checked="true"], [aria-pressed="true"]) {
+	z-index: 1;
+}
+
+.btn-group > .btn:focus-visible {
+	z-index: 2;
 }
 
 /* ==========================================================================
@@ -263,7 +533,7 @@
 	text-align: left;
 }
 
-.dropdown__trigger:hover:enabled {
+.dropdown__trigger:hover:not(:disabled, :has(:disabled)) {
 	background: var(--control-fill-hover);
 }
 
@@ -282,6 +552,43 @@
 	color: var(--text-tertiary);
 }
 
+/* ---- Dropdowns: the field is the search box, so focus is an accent outline ---- */
+.dropdown__trigger--search:focus-within {
+	border-color: var(--accent);
+}
+
+.dropdown__trigger--search:has(:disabled) {
+	opacity: 0.4;
+}
+
+.dropdown__input {
+	flex: 1;
+	width: 0;
+	min-width: 0;
+	height: 100%;
+	padding: 0;
+	border: 0;
+	outline: none;
+	background: none;
+	color: inherit;
+	font: inherit;
+	text-overflow: ellipsis;
+	cursor: inherit;
+}
+
+.dropdown__input:focus-visible {
+	box-shadow: none;
+}
+
+.dropdown__input::placeholder {
+	color: var(--text-tertiary);
+	opacity: 1;
+}
+
+.dropdown__input[aria-expanded="true"] {
+	cursor: text;
+}
+
 .dropdown__chevron {
 	flex: none;
 	color: var(--text-secondary);
@@ -289,14 +596,16 @@
 
 /* ---- The list ---- */
 .dropdown__list {
-	max-height: 288px;
+	max-height: min(288px, var(--menu-room, 288px) - 10px);
 	overflow-y: auto;
 	border-radius: var(--radius-control);
-	outline: none;
 }
 
-.dropdown__list:focus-visible {
-	box-shadow: none;
+.dropdown__none {
+	margin: 0;
+	padding: 10px 12px;
+	color: var(--text-secondary);
+	font-size: var(--font-size-control);
 }
 
 .dropdown__heading {
@@ -425,4 +734,16 @@
 
 .calendar__link:hover:enabled {
 	text-decoration: underline;
+}
+
+/* ==========================================================================
+   For screen readers only
+   ========================================================================== */
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
 }

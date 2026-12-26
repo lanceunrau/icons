@@ -2,9 +2,12 @@
 
 // ============================================================================
 //  Dropdown: choose one from a list
+// ----------------------------------------------------------------------------
+//  Opening it turns the field into a search box; typing narrows the options.
+//  Focus stays in the field the whole time.
 // ============================================================================
 
-import { useId, useState, type KeyboardEvent } from "react";
+import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { Icon } from "../react.tsx";
 import { usePopover } from "./usePopover.ts";
 
@@ -18,54 +21,42 @@ export interface Option {
 }
 
 // ============================================================================
+//  Search: every word typed, in any order, ignoring case and accents
+// ============================================================================
+
+const plain = (text: string) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+
+function search(options: readonly Option[], query: string): readonly Option[] {
+	const typed = plain(query);
+	if (!typed) return options;
+	const words = typed.split(/\s+/);
+	return options.filter((o) => words.every((w) => plain(o.label).includes(w)));
+}
+
+/** The option to highlight: the first that starts with what's typed, or the first */
+function bestMatch(found: readonly Option[], query: string): number {
+	return Math.max(0, found.findIndex((o) => plain(o.label).startsWith(plain(query))));
+}
+
+// ============================================================================
 //  The list
 // ============================================================================
 
 export interface OptionListProps {
+	id: string;
 	options: readonly Option[];
 	value: string;
+	/** Index of the highlighted option */
+	active: number;
 	/** Names the list for screen readers */
 	label: string;
-	onPick: (value: string) => void;
+	onActive?: (index: number) => void;
+	onPick?: (value: string) => void;
 }
 
-export function OptionList({ options, value, label, onPick }: OptionListProps) {
-	const id = useId();
-	const [active, setActive] = useState(() => Math.max(0, options.findIndex((o) => o.value === value)));
-	const optionId = (i: number) => `${id}-${i}`;
-
-	// ---- Keyboard: arrows move, Enter picks, a letter jumps ----
-	function moveTo(i: number) {
-		const to = Math.max(0, Math.min(options.length - 1, i));
-		setActive(to);
-		document.getElementById(optionId(to))?.scrollIntoView({ block: "nearest" });
-	}
-
-	function onKey(e: KeyboardEvent) {
-		if (e.ctrlKey || e.metaKey || e.altKey) return;
-		if (e.key === "ArrowDown") moveTo(active + 1);
-		else if (e.key === "ArrowUp") moveTo(active - 1);
-		else if (e.key === "Home") moveTo(0);
-		else if (e.key === "End") moveTo(options.length - 1);
-		else if (e.key === "Enter" || e.key === " ") {
-			if (options[active]) onPick(options[active].value);
-		} else if (e.key.length === 1) {
-			const hit = options.findIndex((o) => o.label.toLowerCase().startsWith(e.key.toLowerCase()));
-			if (hit >= 0) moveTo(hit);
-		} else return;
-		e.preventDefault();
-	}
-
+export function OptionList({ id, options, value, active, label, onActive, onPick }: OptionListProps) {
 	return (
-		<div
-			className="dropdown__list"
-			role="listbox"
-			tabIndex={0}
-			aria-label={label}
-			aria-activedescendant={options.length ? optionId(active) : undefined}
-			data-autofocus
-			onKeyDown={onKey}
-		>
+		<div id={id} className="dropdown__list" role="listbox" aria-label={label}>
 			{options.map((o, i) => (
 				<div key={o.value} role="presentation">
 					{/* ---- Group heading, above the group's first option ---- */}
@@ -75,12 +66,12 @@ export function OptionList({ options, value, label, onPick }: OptionListProps) {
 						</div>
 					)}
 					<div
-						id={optionId(i)}
+						id={`${id}-${i}`}
 						role="option"
 						aria-selected={o.value === value}
 						className={i === active ? "dropdown__option dropdown__option--active" : "dropdown__option"}
-						onPointerMove={() => setActive(i)}
-						onClick={() => onPick(o.value)}
+						onPointerMove={() => onActive?.(i)}
+						onClick={() => onPick?.(o.value)}
 					>
 						{o.icon && <Icon name={o.icon} size={16} />}
 						{o.label}
@@ -103,49 +94,108 @@ export interface DropdownProps {
 	/** Names the field for screen readers */
 	label: string;
 	placeholder?: string;
+	/** The small version: 40px */
+	small?: boolean;
 	disabled?: boolean;
 	onChange: (value: string) => void;
 }
 
-export function Dropdown({ options, value, label, placeholder = "Choose", disabled, onChange }: DropdownProps) {
-	const { open, setOpen, close, trigger, panel, onKeyDown, onBlur } = usePopover();
+export function Dropdown({ options, value, label, placeholder = "Choose", small, disabled, onChange }: DropdownProps) {
+	const { open, setOpen, trigger, panel } = usePopover<HTMLLabelElement>();
+	const input = useRef<HTMLInputElement>(null);
+	const listId = useId();
+	const [query, setQuery] = useState("");
+	const [active, setActive] = useState(0);
+
 	const chosen = options.find((o) => o.value === value);
+	const found = search(options, query);
+	const icon = open ? "search" : chosen?.icon;
+
+	// ---- Open, close and pick ----
+	function show(text = "") {
+		setQuery(text);
+		setActive(text ? bestMatch(search(options, text), text) : Math.max(0, options.findIndex((o) => o.value === value)));
+		setOpen(true);
+	}
+
+	function pick(picked: string) {
+		setOpen(false);
+		onChange(picked);
+		// On a phone, leaving the field puts the keyboard away
+		if (window.matchMedia("(pointer: coarse)").matches) input.current?.blur();
+	}
+
+	// ---- Closed with focus: its text is selected, so typing starts a new search ----
+	useEffect(() => {
+		if (!open && document.activeElement === input.current) input.current?.select();
+	}, [open, value]);
+
+	// ---- Keyboard: arrows move, Enter picks, Escape closes ----
+	function moveTo(index: number) {
+		setActive(index);
+		document.getElementById(`${listId}-${index}`)?.scrollIntoView({ block: "nearest" });
+	}
+
+	function onKey(e: KeyboardEvent) {
+		if (e.nativeEvent.isComposing) return;
+		if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+			e.preventDefault();
+			if (!open) show();
+			else if (found.length) moveTo((active + (e.key === "ArrowDown" ? 1 : -1) + found.length) % found.length);
+		} else if (e.key === "Enter") {
+			e.preventDefault();
+			if (!open) show();
+			else if (found[active]) pick(found[active].value);
+		} else if (e.key === "Escape" && open) {
+			e.preventDefault();
+			e.stopPropagation();
+			setOpen(false);
+		}
+	}
 
 	return (
 		<>
-			{/* ---- Trigger: Enter and Space click it, arrows open it too ---- */}
-			<button
-				ref={trigger}
-				type="button"
-				className="dropdown__trigger"
-				aria-haspopup="listbox"
-				aria-expanded={open}
-				aria-label={`${label}: ${chosen?.label ?? placeholder}`}
-				disabled={disabled}
-				onClick={() => setOpen(!open)}
-				onKeyDown={(e) => {
-					if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
-					e.preventDefault();
-					setOpen(true);
-				}}
-			>
-				{chosen?.icon && <Icon name={chosen.icon} size={16} />}
-				<span className={chosen ? "dropdown__label" : "dropdown__label dropdown__label--empty"}>{chosen?.label ?? placeholder}</span>
+			{/* ---- Field: shows the choice, or the search while open ---- */}
+			<label ref={trigger} className={small ? "dropdown__trigger dropdown__trigger--search small-controls" : "dropdown__trigger dropdown__trigger--search"}>
+				{icon && <Icon name={icon} size={16} />}
+				<input
+					ref={input}
+					type="text"
+					role="combobox"
+					className="dropdown__input"
+					aria-label={label}
+					aria-expanded={open}
+					aria-controls={open ? listId : undefined}
+					aria-autocomplete="list"
+					aria-activedescendant={open && found[active] ? `${listId}-${active}` : undefined}
+					autoComplete="off"
+					autoCorrect="off"
+					spellCheck={false}
+					disabled={disabled}
+					value={open ? query : (chosen?.label ?? "")}
+					placeholder={open ? "Search" : placeholder}
+					onClick={() => {
+						if (!open) show();
+					}}
+					onFocus={(e) => e.target.select()}
+					onBlur={() => setOpen(false)}
+					onKeyDown={onKey}
+					onChange={(e) => show(e.target.value)}
+				/>
 				<Icon name="chevron-down" size={14} className="dropdown__chevron" />
-			</button>
+			</label>
 
-			{/* ---- List ---- */}
+			{/* ---- List: pressing it must not take focus from the field ---- */}
 			{open && (
-				<div ref={panel} popover="manual" className="menu-surface" onKeyDown={onKeyDown} onBlur={onBlur}>
-					<OptionList
-						options={options}
-						value={value}
-						label={label}
-						onPick={(v) => {
-							onChange(v);
-							close();
-						}}
-					/>
+				<div ref={panel} popover="manual" className="menu-surface" onMouseDown={(e) => e.preventDefault()}>
+					{found.length > 0 ? (
+						<OptionList id={listId} options={found} value={value} active={active} label={label} onActive={setActive} onPick={pick} />
+					) : (
+						<p className="dropdown__none">No matches</p>
+					)}
+					<span role="status" className="visually-hidden">
+						{query && `${found.length} found`}
+					</span>
 				</div>
 			)}
 		</>

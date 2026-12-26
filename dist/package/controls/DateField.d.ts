@@ -12,7 +12,9 @@ export interface DateFieldProps extends Omit<CalendarProps, "onPick"> {
     /** Names the field for screen readers */
     label: string;
     placeholder?: string;
+    /** The small version: 40px */
+    small?: boolean;
     disabled?: boolean;
     onChange: (value: string) => void;
 }
-export declare function DateField({ value, label, placeholder, disabled, onChange, ...limits }: DateFieldProps): import("react").JSX.Element;
+export declare function DateField({ value, label, placeholder, small, disabled, onChange, ...limits }: DateFieldProps): import("react").JSX.Element;

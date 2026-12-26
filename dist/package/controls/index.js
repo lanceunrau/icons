@@ -6,5 +6,6 @@
 // ============================================================================
 export { Button, IconButton } from "./Button.js";
 export { Segments, Tabs } from "./Tabs.js";
+export { ButtonGroup, Checkbox, RadioGroup, Switch, ToggleGroup, } from "./Choices.js";
 export { Dropdown, OptionList } from "./Dropdown.js";
 export { Calendar, DateField } from "./DateField.js";

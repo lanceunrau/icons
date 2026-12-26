@@ -1,9 +1,9 @@
 // ============================================================================
-//  Controls: the shared buttons, tabs, dropdowns and date pickers
+//  Controls: the shared buttons, tabs, choices, dropdowns and date pickers
 // ============================================================================
 
 import type { Metadata } from "next";
-import { ButtonDemo, DateDemo, DropdownDemo, TabDemo } from "@/components/ControlDemos";
+import { ButtonDemo, ChoiceDemo, DateDemo, DropdownDemo, TabDemo } from "@/components/ControlDemos";
 import { Panels } from "@/components/Panels";
 import { sizeOf } from "@/lib/tokens";
 
@@ -15,14 +15,16 @@ export const metadata: Metadata = { title: "Controls" };
 
 const SIZES = [
 	{ label: "Buttons, tabs, dropdowns, date fields", token: "--button-height" },
-	{ label: "The same in Settings, and small buttons", token: "--button-height-small" },
+	{ label: "The small version of each", token: "--button-height-small" },
 	{ label: "Dropdown options", token: "--option-height" },
 	{ label: "Calendar days", token: "--calendar-day" },
 	{ label: "Calendar month arrows", token: "--calendar-arrow" },
+	{ label: "Radio button and checkbox marks", token: "--choice-mark" },
 	{ label: "Control corners", token: "--radius-control" },
+	{ label: "Checkbox corners", token: "--radius-check" },
 	{ label: "Card and menu corners", token: "--radius" },
 	{ label: "Outline", token: "--outline-width" },
-	{ label: "Selected tab outline", token: "--select-width" },
+	{ label: "Curve where a tab meets its box", token: "--tab-flare" },
 	{ label: "Focus ring", token: "--focus-width" },
 ];
 
@@ -35,7 +37,7 @@ export default function ControlsPage() {
 		<div className="guide">
 			<h1>Controls</h1>
 			<p className="guide-lead">
-				The buttons, tabs, dropdowns and date pickers every app shares. They all work: try them with the mouse and the keyboard. Phone panels use the
+				The buttons, tabs, choices, dropdowns and date pickers every app shares. They all work: try them with the mouse and the keyboard. Phone panels use the
 				touch sizes.
 			</p>
 
@@ -84,14 +86,21 @@ export default function ControlsPage() {
 			</section>
 			<section className="guide-section">
 				<h2>Tabs</h2>
-				<p>The selected tab is outlined. A row that doesn&apos;t fit scrolls sideways. Two to four options that switch a view use the segmented choice.</p>
+				<p>The selected tab and its content are one shape. A row that doesn&apos;t fit scrolls sideways.</p>
 				<Panels>
 					<TabDemo />
 				</Panels>
 			</section>
 			<section className="guide-section">
+				<h2>Choices</h2>
+				<p>For a few options that all stay in view. Longer lists use a dropdown. Switches take effect at once; checkboxes wait for the form to be saved.</p>
+				<Panels>
+					<ChoiceDemo />
+				</Panels>
+			</section>
+			<section className="guide-section">
 				<h2>Dropdowns</h2>
-				<p>For choosing one from a list. The outline turns the accent color while the list is open.</p>
+				<p>For choosing one from a list. Click one and start typing to search it.</p>
 				<Panels>
 					<DropdownDemo />
 				</Panels>

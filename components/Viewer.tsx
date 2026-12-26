@@ -7,6 +7,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useMemo } from "react";
+import { Dropdown } from "@/package/src/controls/index.ts";
 import { Icon } from "@/package/src/react.tsx";
 import { fallbackNote, iconNames, isFallback, manifest, viewQuery } from "@/lib/library";
 import { SizeColour, ThemeTabs } from "./Controls";
@@ -18,10 +19,12 @@ import { useView } from "./useView";
 // ----------------------------------------------------------------------------
 
 const FILTERS = [
-	{ id: "", label: "All icons" },
-	{ id: "drawn", label: "Drawn in this theme" },
-	{ id: "missing", label: "Not drawn in this theme" },
+	{ value: "", label: "All icons" },
+	{ value: "drawn", label: "Drawn in this theme" },
+	{ value: "missing", label: "Not drawn in this theme" },
 ];
+
+const GROUPS = [{ value: "", label: "All groups" }, ...manifest.groups.map((g) => ({ value: g.id, label: g.label }))];
 
 const EXTRA_KEYS = ["q", "group", "filter"];
 
@@ -88,21 +91,8 @@ export function Viewer() {
 						value={q}
 						onChange={(e) => update({}, { q: e.target.value })}
 					/>
-					<select value={group} onChange={(e) => update({}, { group: e.target.value })} aria-label="Group">
-						<option value="">All groups</option>
-						{manifest.groups.map((g) => (
-							<option key={g.id} value={g.id}>
-								{g.label}
-							</option>
-						))}
-					</select>
-					<select value={filter} onChange={(e) => update({}, { filter: e.target.value })} aria-label="Filter">
-						{FILTERS.map((f) => (
-							<option key={f.id} value={f.id}>
-								{f.label}
-							</option>
-						))}
-					</select>
+					<Dropdown label="Group" options={GROUPS} value={group} onChange={(id) => update({}, { group: id })} />
+					<Dropdown label="Filter" options={FILTERS} value={filter} onChange={(id) => update({}, { filter: id })} />
 					<SizeColour view={view} onChange={update} />
 				</div>
 

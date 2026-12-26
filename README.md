@@ -1,7 +1,7 @@
 # Foundry
 
 The shared visual library for Lance's apps: icons, plus the basic controls
-(buttons, tabs, dropdowns, date pickers) and the sizes and colors behind them.
+(buttons, tabs, choices, dropdowns, date pickers) and the sizes and colors behind them.
 
 Site: **[foundry.lanceunrau.com](https://foundry.lanceunrau.com)**, with a page
 each for [icons](https://foundry.lanceunrau.com),
@@ -131,7 +131,7 @@ this is what they look like built.
 | --- | --- |
 | `ui/tokens.css` | Sizes, corners, outlines, colors and type, as CSS variables |
 | `ui/controls.css` | The controls' styles (plain classes: `.btn`, `.tab`, `.dropdown__trigger`…) |
-| `package/src/controls/` | React components: `Button`, `IconButton`, `Tabs`, `Segments`, `Dropdown`, `DateField` |
+| `package/src/controls/` | React components: `Button`, `IconButton`, `Tabs`, `Segments`, `ButtonGroup`, `ToggleGroup`, `RadioGroup`, `Checkbox`, `Switch`, `Dropdown`, `DateField` |
 
 Load the two stylesheets once, in this order, then use the components:
 
@@ -146,7 +146,12 @@ import { Button, DateField } from "@lanceunrau/foundry/controls";
 
 - The rules leave colors to each app. The ones here are defaults: set the same
   variable names after `tokens.css` to use an app's own.
-- Put `class="small-controls"` on a Settings page to make its controls 40px.
+- Every control has a small version, 40px tall: pass `small`, or put
+  `class="small-controls"` around a whole area.
+- `Tabs` takes the selected tab's content as its children and draws both as one
+  shape. `--tab-flare` sets the curve where they meet (`0px` for none).
+- `ButtonGroup` chooses one and `ToggleGroup` any number, as joined buttons with
+  8px corners. `RadioGroup` takes `cards` to put each option in its own box.
 - Light and dark follow the system, or `data-scheme="light"` / `"dark"` on any
   element. Touch sizes follow the screen, or `data-pointer="mouse"` / `"touch"`.
 

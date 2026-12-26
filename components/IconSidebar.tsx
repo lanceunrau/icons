@@ -77,7 +77,7 @@ export function IconSidebar({ name, view, order, query, onChange }: Props) {
 	// ---- Keyboard: Escape closes, arrows step ----
 	useEffect(() => {
 		const onKey = (e: KeyboardEvent) => {
-			if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
+			if (e.target instanceof HTMLInputElement) return;
 			if (e.key === "Escape") router.push(`/${query}`, { scroll: false });
 			if (e.key === "ArrowLeft") router.push(`/icon/${prev}${query}`, { scroll: false });
 			if (e.key === "ArrowRight") router.push(`/icon/${next}${query}`, { scroll: false });

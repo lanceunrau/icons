@@ -10,17 +10,25 @@ import { useEffect, useRef, useState } from "react";
 const GAP = 4;
 const EDGE = 8;
 // ----------------------------------------------------------------------------
-//  Placement
+//  Placement: --menu-room tells the panel how tall it can be, which also keeps
+//  it clear of a phone's on-screen keyboard
 // ----------------------------------------------------------------------------
-function place(trigger, panel) {
+function place(trigger, panel, keepSide = false) {
     const t = trigger.getBoundingClientRect();
+    const view = window.visualViewport;
+    const top = (view?.offsetTop ?? 0) + EDGE;
+    const bottom = (view ? view.offsetTop + view.height : window.innerHeight) - EDGE;
+    const below = bottom - t.bottom - GAP;
+    const above = t.top - GAP - top;
+    // ---- Measure at full size, then pick a side ----
     panel.style.minWidth = `${Math.min(t.width, window.innerWidth - EDGE * 2)}px`;
-    const { offsetWidth: width, offsetHeight: height } = panel;
-    const below = t.bottom + GAP;
-    const above = t.top - GAP - height;
-    const fitsBelow = below + height <= window.innerHeight - EDGE;
-    panel.style.top = `${fitsBelow || above < EDGE ? below : above}px`;
-    panel.style.left = `${Math.max(EDGE, Math.min(t.left, window.innerWidth - width - EDGE))}px`;
+    panel.style.removeProperty("--menu-room");
+    if (!keepSide || !panel.dataset.side)
+        panel.dataset.side = panel.offsetHeight <= below || below >= above ? "below" : "above";
+    const isBelow = panel.dataset.side === "below";
+    panel.style.setProperty("--menu-room", `${Math.max(120, isBelow ? below : above)}px`);
+    panel.style.top = `${isBelow ? t.bottom + GAP : t.top - GAP - panel.offsetHeight}px`;
+    panel.style.left = `${Math.max(EDGE, Math.min(t.left, window.innerWidth - panel.offsetWidth - EDGE))}px`;
 }
 // ----------------------------------------------------------------------------
 //  Hook
@@ -41,20 +49,26 @@ export function usePopover() {
         p.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: "nearest" });
         // ---- Follow the trigger; a press outside closes ----
         const follow = () => place(t, p);
+        const onScroll = (e) => {
+            if (!p.contains(e.target))
+                follow();
+        };
         const onDown = (e) => {
             const target = e.target;
             if (!t.contains(target) && !p.contains(target))
                 setOpen(false);
         };
-        const resized = new ResizeObserver(follow);
+        const resized = new ResizeObserver(() => place(t, p, true));
         resized.observe(p);
-        window.addEventListener("scroll", follow, true);
+        window.addEventListener("scroll", onScroll, true);
         window.addEventListener("resize", follow);
+        window.visualViewport?.addEventListener("resize", follow);
         document.addEventListener("pointerdown", onDown);
         return () => {
             resized.disconnect();
-            window.removeEventListener("scroll", follow, true);
+            window.removeEventListener("scroll", onScroll, true);
             window.removeEventListener("resize", follow);
+            window.visualViewport?.removeEventListener("resize", follow);
             document.removeEventListener("pointerdown", onDown);
         };
     }, [open]);

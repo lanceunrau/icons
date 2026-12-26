@@ -9,13 +9,23 @@ import type { NextConfig } from "next";
 import manifest from "./dist/manifest.json" with { type: "json" };
 
 const nextConfig: NextConfig = {
-	// ---- /icon/feather -> /icon/quill ----
 	async redirects() {
-		return Object.entries(manifest.aliases).map(([alias, name]) => ({
-			source: `/icon/${alias}`,
-			destination: `/icon/${name}`,
-			permanent: false,
-		}));
+		return [
+			// ---- The site's old address ----
+			{
+				source: "/:path*",
+				has: [{ type: "host" as const, value: "icons.lanceunrau.com" }],
+				destination: "https://foundry.lanceunrau.com/:path*",
+				permanent: true,
+			},
+
+			// ---- /icon/feather -> /icon/quill ----
+			...Object.entries(manifest.aliases).map(([alias, name]) => ({
+				source: `/icon/${alias}`,
+				destination: `/icon/${name}`,
+				permanent: false,
+			})),
+		];
 	},
 };
 

@@ -149,11 +149,13 @@ export interface DateFieldProps extends Omit<CalendarProps, "onPick"> {
 	/** Names the field for screen readers */
 	label: string;
 	placeholder?: string;
+	/** The small version: 40px */
+	small?: boolean;
 	disabled?: boolean;
 	onChange: (value: string) => void;
 }
 
-export function DateField({ value, label, placeholder = "No date", disabled, onChange, ...limits }: DateFieldProps) {
+export function DateField({ value, label, placeholder = "No date", small, disabled, onChange, ...limits }: DateFieldProps) {
 	const { open, setOpen, close, trigger, panel, onKeyDown, onBlur } = usePopover();
 	const locale = useLocale();
 	const text = value ? formatDate(value, locale, { day: "numeric", month: "short", year: "numeric" }) : placeholder;
@@ -164,7 +166,7 @@ export function DateField({ value, label, placeholder = "No date", disabled, onC
 			<button
 				ref={trigger}
 				type="button"
-				className="dropdown__trigger"
+				className={small ? "dropdown__trigger small-controls" : "dropdown__trigger"}
 				aria-haspopup="dialog"
 				aria-expanded={open}
 				aria-label={`${label}: ${text}`}

@@ -7,13 +7,17 @@ export interface Option {
     group?: string;
 }
 export interface OptionListProps {
+    id: string;
     options: readonly Option[];
     value: string;
+    /** Index of the highlighted option */
+    active: number;
     /** Names the list for screen readers */
     label: string;
-    onPick: (value: string) => void;
+    onActive?: (index: number) => void;
+    onPick?: (value: string) => void;
 }
-export declare function OptionList({ options, value, label, onPick }: OptionListProps): import("react").JSX.Element;
+export declare function OptionList({ id, options, value, active, label, onActive, onPick }: OptionListProps): import("react").JSX.Element;
 export interface DropdownProps {
     options: readonly Option[];
     /** The chosen option's value, or "" for none */
@@ -21,7 +25,9 @@ export interface DropdownProps {
     /** Names the field for screen readers */
     label: string;
     placeholder?: string;
+    /** The small version: 40px */
+    small?: boolean;
     disabled?: boolean;
     onChange: (value: string) => void;
 }
-export declare function Dropdown({ options, value, label, placeholder, disabled, onChange }: DropdownProps): import("react").JSX.Element;
+export declare function Dropdown({ options, value, label, placeholder, small, disabled, onChange }: DropdownProps): import("react").JSX.Element;

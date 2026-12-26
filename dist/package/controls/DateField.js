@@ -64,11 +64,11 @@ export function Calendar({ value, min = "", max = "", required, onPick }) {
                                     .filter(Boolean)
                                     .join(" "), "aria-label": formatDate(day, locale, { dateStyle: "full" }), "aria-current": day === today ? "date" : undefined, "aria-disabled": !allowed(day), tabIndex: day === at ? 0 : -1, "data-autofocus": day === at ? true : undefined, onClick: () => pick(day), children: Number(day.slice(8)) }) }, day))) }, week[0])))] }), _jsxs("div", { className: "calendar__foot", children: [_jsx("button", { type: "button", className: "calendar__link", disabled: !today || !allowed(today), onClick: () => pick(today), children: "Today" }), !required && (_jsx("button", { type: "button", className: "calendar__link", onClick: () => pick(""), children: "Clear" }))] })] }));
 }
-export function DateField({ value, label, placeholder = "No date", disabled, onChange, ...limits }) {
+export function DateField({ value, label, placeholder = "No date", small, disabled, onChange, ...limits }) {
     const { open, setOpen, close, trigger, panel, onKeyDown, onBlur } = usePopover();
     const locale = useLocale();
     const text = value ? formatDate(value, locale, { day: "numeric", month: "short", year: "numeric" }) : placeholder;
-    return (_jsxs(_Fragment, { children: [_jsxs("button", { ref: trigger, type: "button", className: "dropdown__trigger", "aria-haspopup": "dialog", "aria-expanded": open, "aria-label": `${label}: ${text}`, disabled: disabled, onClick: () => setOpen(!open), onKeyDown: (e) => {
+    return (_jsxs(_Fragment, { children: [_jsxs("button", { ref: trigger, type: "button", className: small ? "dropdown__trigger small-controls" : "dropdown__trigger", "aria-haspopup": "dialog", "aria-expanded": open, "aria-label": `${label}: ${text}`, disabled: disabled, onClick: () => setOpen(!open), onKeyDown: (e) => {
                     if (e.key !== "ArrowDown")
                         return;
                     e.preventDefault();
